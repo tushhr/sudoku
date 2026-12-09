@@ -1,0 +1,27 @@
+{
+  "slug": "the-greater-sudoku-9x9",
+  "name": "The Greater Sudoku 9x9",
+  "variant": "The Greater Sudoku",
+  "size": "9x9",
+  "variant_key": "thegreater",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each digit between adjacent cells is the larger of the digits in those two cells.",
+  "tags": [
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/kes-s7f-xiq",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZti9tGEP7uX7EsBFpYglarF0vfLpdLKCTXtHclBGMO2db53MheV5Z7jo/Lb88zs3K8kl1KC4Vie3f0aN53Z8ab7cx+3iod0NcMFXZ8Ij3kXzhM+BcwHqjbRVOVubh9KMXbuiyashY3rEBku0xc7YrluirVxbZ5sHUu3r3/SakPVTEtRSFmi/miEfe1XQotGisysVhhK4vpgyiX6+aLmJZVBVA00D6vFzOxsaCLxvE4+WK9Lot6I8pdMW2qL8KuoBwyzFLbxxfhpZjaartciWI1E2ZnhN021WJVzsTE7l6KF+Hrq6O6Sdk8liV4Z7/Dy1XDPmzEYsNOVEU9R4T2np9YAu/IQbspRfNoHftL9fObN+q+qDblYERZwm88GEktlQzx03L8Vbo8y68MZ+PB0/7X/Gl/l4/Gz2r/25EcHsmb/Anrdf4kTSbzkXwlVaRkIsdKRjEBmYQpUg+AOaD6ACQBAbEHRD2RlHUkHsA6PI6MdXhKM9YRHQEdsBJEeURYi6dW62EfCcOeJR0yz8UxQm00IUOPx7Atzx0d9WPS0YmtOO0jCWv2k+fya6SKD/mNOPTUQxK27iMp8yAb35HhCU/GmnEMByQO2B/PVqw5G55UbJjH0xwbjsuTStyJe1KJOy4PSY3pSOE2ab5Tnw53KlWyqFE2dzco2AYZ+X4WkOi9gdwblg55vcUlVXvD62teA15jXt8xzxXshGGmwgiOhKiGyKiQDoToOFVhiqMgOtVoM0ge0cNYhZQ2orNMGe1ksSsTOlnsykROFrsycStrQthKWltoXVQFRCcBbOGysK0IthAi2xoqEyD9pCcIYcvJYlfGOFnssOVkscNWK5ugPSatnwlipOvA+smWF1fq9GMH3eYhRR58f6gWmUbsaet/Cv/TNl7qzbqNVyNeujJMk89efnTrp4af2unE3o1LH3Qih1SaTCMPmmLBoX3ko7vkNeI14SNNqSsNBqMo5hHhf5L/F0LNtx1L17ZeFhWacPt8aetVWXvPaPp1KdGP5cZWd5ttfY9BIHPu5oqx1XY5gYgPVdauaaZ0wMV8Zevy7CsCy9n8HP/E1rOe9seiqjrA5o9tASd9aLqop1UXaupF55nLt4Msi+ahA0yKBvN887BYdzUhKV0HmqLrYvG56FlbHmN+HsidHMipXa7lYGTo7wTNuyzfX6j9W9fCD4NR7X/BwHuf769p3o0ktyB0D2YKQV45chgoWc8nP4RBpMRh+ZHkP7IUsV620yEAfe16fgTyE8h+k9t/yEf7WyVJwStWQKRc2j8RhHOQnhHCBGGOpJco96Yd561F6o0XHMfhxZlozDEaIp3fRPX9biMnv90x3737D5zOxs/uoPQ/+i/iz5B/NxH+tsXs2mK09dl6BHymJIGeLb0WP6k+4Cd1RgZPSw3omWoD2i84QKc1B/Ck7ID9ReWR1n7xkVf9+iNTJyVIpvwqHI0HTH0D",
+  "answer_key": {
+    "A": {
+      "row": 7,
+      "digits": "328475169"
+    },
+    "B": {
+      "column": 9,
+      "digits": "715862943"
+    }
+  },
+  "source": {
+    "booklet": "SM_202502_IB",
+    "date": "2025-02-28"
+  }
+}

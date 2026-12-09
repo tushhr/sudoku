@@ -1,0 +1,28 @@
+{
+  "slug": "sudokurve-9x9",
+  "name": "Sudokurve 9x9",
+  "variant": "Sudokurve",
+  "size": "9x9",
+  "variant_key": "sudokurve",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Some rows and columns are bent, marked by curved lines.",
+  "tags": [
+    "direction",
+    "irregular"
+  ],
+  "short_link": "https://logicmastersindia.com/s/yl4-17m-pme",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVZ/b9s4Fvzfn4IQ0P+IRqQoWTKwWKRpezigzXU3WRSFEQSKrSRCZNEnya3joP3snfdIx7SdxW2Bg215POabN/zxSParuX1YSRXLQppYxlLhZYBMHMssyfjj+Fhe1kNTTcQFx3RfK1GsC/FuXS6WTSVPV8O97Sbiw8d/y/thWPaTk5PG3tWzRdkPVdfX7bwuX8/s4qSpv1Ynv89sO1T98NvFRx1rHRv5qSlnlSjFvL6rB3Hb2YVQYrCiEHWLr6qc3YtqsRwexaxqGpBiuK/EXVfPRW+By8G1cfHlclmVXS+qdTkbmkdhW4gjhpt09tsrfSZmtlktWlG2c5GsE2FXQ1O31Vzc2PVr8Uq/xfvCLipq3nMrFwDcVeKmagcSWZTdA8XAFo3JXJBG/9qFn9sBA3YJn2Xbf6s68VA9iv7erhoSa4fS94I999s+zeuumg21bYW9ZaLsvOP6rrVd3d5B7lHclcte2O4or/zP+/fytmz6ajT1U3c1mkYqkpHGR0VXPyI379EPpour0dPmz8nT5noyvfouN3/tYL6DF5MnPM8nT1Fiosk0yiMok5qMkpSI8Y4wORHZjsg0EUVAJEQg+ZYYc4vTSBr8yQS3CLKMOW0YMiYi3RE5p012RMEaQYuCnQYaKo6JebPLq2JFDIZq14a9BTIqZp0gk4rZTNBDFbMbEzLFQZdUwsqhTsKWwyg33KFnkx36cQP+PAOYKMXT9QXTxSObyohX0fUFqnRAu+e+H/+DuPccrfl5ifmXm4Sfb/kZ8zPl5wdkyLBfaLiEFEEFWUCThTApYBow0SFMxzBOMNmHGCgKG8uUptBBozAxlAI7VAA1pgIwVWjrdBliOggiRQhdiozEHEswcWIpEvsGgM8NUpn5XjD0ibEz7qBJXAOltTQ03FucO0MKm2iIUxp4wmm8hzNanoRNcYDd4KoEDnLfHtjkvo3GOIR47KwpNZYZVdoz9t4U/GTej4JO5mMJ+7FXGidCgLOxb5PA5x7e9ksdYDd+lMvlxVJ6h8WiYyW1goDGfoSEWiMJYSTRBmYJm0TqFAKE07HU1CHCY8RSRwnniC18bFHIRLlYfMtE+1icK1phTjlXLjXVG2EsPU1VxLkyqTMMKmEsX037DOdCLO0onCuXCe0CpB9jBSsXi2+Z0OSzDmKN92ng0/hchnIF/TJe30Df+L4Y9CX0Y7x/LHtNtc0Y/o3vbw7N3Gvm0My9Zk6eg/GhRccYmrnXzKEZ9EvnW02Mf+H7UqAvBfUFk/aZd4Ezfhp+Zlz5YzoXRqNpYvjWoHT4VbgfwSv7B4yPCpXo6HI3DnFuu0XZ4Ajzv89s11Zd8BtHcldFOM2i3jbX/aq7xZUimvBZKJlrV4sbhIRUY+2Szs49kg/a6sW/iKzmdy+1v7Hd/ED9W9k0e0T/3xWuD3vUrO5mzT41dPXeb96h95hFOdzvETflgOtZf18v95UwKPsGhnLfYvlQHmRb7Pr8fRSto1GEe9syGk2x6jBpfF8oJptTufmXO5m2Fwu5+QMXho+T7f2Cbg3TiE8bHBR8ZKWA71yUJvozN9BAZ/6Ui4HP3fXBAH4BPDy6Np8m000iI8r4hgUIRgv7Fb6dI/oN1zfo2TQKxsb94/35jHTinf6C8eTZN6FD39Qz79vN7PWHnenL/5fp4uq7m5v4ly5v4c3gV895t4H/zx1h7evPdi+WIOgXqhDsi9Xm+aOCA39UWpTwuLrAvlBgYA9rDNRxmYE8qjRwf1NspHpYb+TqsOQo1VHVUaqw8KZXI0Y/AQ==",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "819452763"
+    },
+    "B": {
+      "row": 6,
+      "digits": "257136948"
+    }
+  },
+  "source": {
+    "booklet": "SM_202604_IB",
+    "date": "2026-05-01"
+  }
+}

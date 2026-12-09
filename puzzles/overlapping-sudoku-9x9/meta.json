@@ -1,0 +1,28 @@
+{
+  "slug": "overlapping-sudoku-9x9",
+  "name": "Overlapping Sudoku 9x9",
+  "variant": "Overlapping Sudoku",
+  "size": "9x9",
+  "variant_key": "overlapping",
+  "rules": "Two 9x9 Sudokus are overlapping. Separately, they each follow Classic Sudoku rules: Place a digit from 1 to 9 in each empty cell so that each digit appears exactly once in each row, column and 3X3 box.",
+  "tags": [
+    "irregular",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/nnp-glf-joq",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=xVZfb9PKE33Pp7BWuk+swOv130g8pGlBF9HS0nILRFHlJm4TcOJgOzRNBZ+dM+NNs3ELl4t+0k9J7OOz65k5MzvZrb4s0zKTStNXx9KVCp9Ae/xTvs8/13zOpnWedZ03X7MyTxeL6fzaOV2Oi89LJ1klzsEqnS3yTPaW9aQou87rw7+lPLspeLCZVznw5hTb9586p9kiLdM6y2//8vpOPclunSwdTZyrIs+LG6efp1U1HW38lMs8q7rOcZ6OMid1xtPrae1clcXMUU4NT8503ryezRb1rTPK8typCphN64Zv3oDzLC0rJ1ulozq/dYo5zG1eLYsbCmVU5MvZ3EnnY0e/185lsXoq37x4Ia/SvMrkqw+f9vY/924Oeu+fBR+1fnd09eTT/sm7T+Pzf9SJO31Wukd5PD883t/Ln7xcfzyc9L5mB1l4XBWjSZ6l43T98fzVKp+/iK8nV6r/atKPr9K5W32Jz5KveyfPn3cGisvhDjsDoYQUHn5KDL+LinMhvjOdDDt367fdu/VFdzD8JtfvtjDewtPuHa5H3Tvh+6I7EHtC+lKEYihFEBIRCbgi82BdIsItEXlExBYREOFbREwEAtwQcZtIFBHBllAuB9LbBqLcqOVYKQ5F2wzbsVwrT7fiVx4rspwrL2l716zJfstnBhndMhyhpVv5DyIMOELbV5PPnTns3Z4Tsq/EZtiXHU/EjD0nYu92NuJ2qVTM2bBVJO1iqYQjtLORtCP0FL9l+fIUl9Ty5XnMWPnxdLs6nmYVth2fvVu6vCaH9zFjoSperh82yzWSIi3Rlhen+GOpMe9+/QQPRvDeGda8XGu+7vPV5WvA19ds+wC2tRdL7UOoJwXuUlNZCIee1BFSQjhKpKaEEU5C6SskGBh36WsETli70qelQdiPpE/FJBz60o+REsKxAm7s4w5s7MSwE5v5Mc1v4sEduPGLO7CxH8M+dRfjGLiJE3fpJ008mt51jS8XvpSZozBHG5saNgMTQ4AYIqMlghbLV0BpBsZdBl6jBXdsD00MGjHDn8G0hzTzNTTi2WAFbHIbu8CNHc4tLWHGqMV9ziNgYz8KgZt4tIYd3/A+5ofGb4ja3duHX1rOXC/oVUavgl5t9GropUXH2qE3NHpDyu22FoFr9LrQS8ufsIqh3dTIw3xqAsaoBf3NMKY8W2uD2oIx1gD98TBGXex4qFEYYw1s7GvU0a6XNnFq+DX5xx2Y/GJRn/PS7vPV52vISz6iTaDTGQTYzluf5I+Y5hP+n/g/ipl2UXOIOCrKWZpjNzXP/aKcZ6X1nM3rMhPYWEVV5BfVsrzCceOCDwui2+z/9sgON1/OLmHMpvKiWOTT+WMWNkM75PR6XpTZo0NEZuPrn5mioUdMXRbluBXTTZrnu1r4JLhDjablKN+l6nK688x/vjvMLK0nO8RlWuPUWE2mi11LSPJuAHW6G2L6OW15m23T8a0jVqIjRsVsIToDLdH1dBBKuuueXL9stpPNiUmuT3ASOuyuj+ggNBDNBjJb5vUUh7wCXg2HvYFf9AAPtvCcxwn1zT7lAh81uyFOL2/JxQc8tjep9XF3sD6Tgsb32AhBMcMB2Ox4/AwRlxA6EFaqIAeam4OecUpbW4+FbAZ+Uw5MbeQQbOQQassxeklKU/uL1/97HcnwW1M89z8dXO1Twe/v8f/6p7gyTV6Uv+jz7WCbfqTbwf6i4a3Rx/if9LY12uYfNDIF+7CXwT7SzmDbHQ3qYVODfNDX4H7S2mS13d0UVbvBydWDHidXdpsPhh1GPwA=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "856793412568"
+    },
+    "B": {
+      "column": 8,
+      "digits": "924157863942"
+    }
+  },
+  "source": {
+    "booklet": "SM_202604_IB",
+    "date": "2026-05-01"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "little-killer-sudoku-6x6",
+  "name": "Little Killer Sudoku 6x6",
+  "variant": "Little Killer Sudoku",
+  "size": "6x6",
+  "variant_key": "littlekiller",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each number outside the grid is the sum of digits in the direction pointed by its arrow.",
+  "tags": [
+    "diagonal",
+    "math",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/y9c-k7i-4xn",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVZfb9s2EH/3pyAI9I0ITMqWJb2l+TMMS7NuyVAUghEwMmMLlURPkldHQfrZe3eSJ8nWFq3AIJs+/Xi8+/F4x3OxW9kvO+HB43hiKiQ8zkzRV019+iI6hec+LhMTsJu4hF/2S5wkJmfu3mVXe51uEyPOd+XG5qDx4WchPiY6MkyzVbyOS/aU25RJVlrmsjiDH6OjDTPptnxmkUkSAFm5MWydxytWWJB1WevU6/V2a3ReMLPXUZk8M5uBcVhDKrn9+k5dsMgmuzRjOlsxtXeY3ZVJnJkVe7T7M/ZOXcLnCtWzXfoIzGG+iFemdRsXJBe7lNmn2m9x4LWKcxOVsc3Y1gJ/tPrMcF7n4P2MXdbakc5YboAqME5stob9g7kz8Cx+vb4WTzopzCTEIMOznIRccsEVfCVffuP1YfBvBPvLyUv1e/BSPQTh8lVUf7Si14p3wQuMt8ELVx4PQu5wsMxdvgSzPgJuCzhTBOS0g0hC5h2ErJxzMWuA+cmi+QIRIH0AXEUqHdcuuZ61wGKGwKIFvNpzR8VzEelQ8R1S6Szyidz7lpyU5NprVSTQ6O9aghNA/C4y7+lAACWF8fMhjCGme/tIWETn/GDi9aaEdYfwjlGksI9SxJiMUkSO88PEHdTcYWKA03TIAp1qR5EKfFARDxsU6xvgXyxSEoyxSLkxxiLlzBiLlEtjLFKKjbFIqTfGImXk0EnUmdn4+tvMkIk6Y8dpdiLyhiZm+NuakPPXlPmKxnu4U0Tl0HhJ45TGOY03pHMFNSIXjpAeuFDgypsL6UOWoOwvsGGQTM1DwcmgrKRQDmwTZccRatas9Wew9iCjHTggkt2eTYlhJtkDubYPv+AL0hhtSk8o2fiV6LfB1bTPQcGhkAzNTTV8FPBREFgFm/tEW7ygcUajS1tf4GU7mYSOX9/c9ACvH5Xx5r+jy57d2jzVCXSA5v3C5pnJO+8mK3PDoRnwwiYPxS5/gr7KA2olgrC6n/WgxNotNr8eGK8zm5vBKQTNaj2k/2jz1ZH1rzpJekDx504DyS4UxXmU9KEyj3vvlIw9JNXlpgc8avyvUWzibd8SBKVPoNR9ivqLPvKWtnt+nfA9n/DIplsOhwq1Mcdm6wfVuah+wqbTdmVR/Qbd9kNQ3WKzDTkVGNQCKSkQrxoR4U+kgOhFjUooOujO1GxmIH4G8fiuqD4GYXUvOPp6TwZQ5Kn9C/jWXPAd2D7CjkLeiUk90/xtaDxiUZ8T5cPEAHGnJY5izRulY97NJpF3faIPN/8DaX/5Wp/J9D/95+k27h+7yt6s+X1TdzYfLD2AB6oP0MEqa/CTQgP8pKTQ4WlVATpQWIAe1xZAp+UF4EmFAfYPRYZWj+sMWR2XGro6qTZ01S24cDkh6Ts=",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "356412"
+    },
+    "B": {
+      "row": 6,
+      "digits": "531246"
+    }
+  },
+  "source": {
+    "booklet": "SM_202602_IB",
+    "date": "2026-02-27"
+  }
+}

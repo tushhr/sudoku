@@ -1,0 +1,29 @@
+{
+  "slug": "slow-thermo-missing-arrow-sudoku-6x6",
+  "name": "Slow Thermo & Missing Arrow Sudoku 6x6",
+  "variant": "Slow Thermo & Missing Arrow Sudoku",
+  "size": "6x6",
+  "variant_key": "slowthermomissingarrow",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Digits along each thermometer cannot decrease at any point from its bulb to each of its ends. The digit on one of the ends of a grey line is the sum of the other digits on that line. Digits can repeat within a line.",
+  "tags": [
+    "line",
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/qnv-i5q-vqp",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVTbbuM2EH33VxAEtk9EIMqybm/ZXIoCSbptUiwWghHQNmMLK4kuJTeOguy37xlKbizbbVEUhWT66Gguh9TM1JuF+boREa5xLDwhcY29wP1Cj+7d9ZA3hU7ZfWGe2cNK29KwH9htXtd5tWTn1oK+d8FYuA3Z1VaV60KL802zMjZlN7c/CfGpUHPNFFvky7xhT9aUTLLGsJDlFf60mq+YLtfNC5vrogDJmpVmS5svWG2AVdPZdP5qvdbK1kxv1bwpXpipEBw+zgRyPvgXbG6KTVkxVS2Yvx0zs2mKvNILNjPbM/bBv8R9ScFqpgqDfThfJMXuSt1oy+aqqkzDFnputaohHnmrF7Y2UNztgJxnm2JGG3Hu5slxulrUZ10KHFev2VS4NZnQzsiEsMIe9QsjaSyv3at6U+6sDOnp/GFNZwIRZHvGeu0QyazGaTTsOW9WOAPVG4ifr6/FkypqPcqk+7zedJRxyQX38ZN8+o13JcC/OTqZjl7bX9PX9jHNpm+i/e0dxu/wPn3Fepe+cn/C04x/5CIQPORTwROPiPMdATPpjL/sjCPBFVXL4z0Ko+FC7pwmRy/gdu2cfbc+pFk2FVnkiUksgpgKdoIS9UXki9gXSTCdinYMhaK9dKvn1olbb5A/8EQgeYpEgRQT36GJFOHYoXAsosChKBBxh+Lxn0iKpPONpIgJQdEVgkookZOEpz7Oc5IIGWEzhKFTkiFheMsECQknvvA9pATGv/AlEhAfRkKGcY8RM+xjhgcxoz4mdMioj4kTkFEXU8awpwN1uWBPsh0eapBJb5+MgXsNSQCMr+Rjc5/doV+4NXBr6E4yohoYjbJx6KZFd/0HTAXZT447Y0tVoDD75wtjK233nnXVWM1Ro7w2xWO9sU+YKDx1FS4cV23KGVz2qcKYNbXDgMyXlbH65Csi9WJ5yn5m7OIg+rMqigFR/75RELlPzXM7L4ZUY/PBsyv9AVOqZjUgZqrBCK5X+XoYCYcyFNCooUT1VR1kK9/3/DbiWz7ic1OuOT4qhkRAMyBJ23PR/ohe3hsWov0FQ+A2be9oBmTcdS9aKyODCeBVZ+8DfnbvCV10pPSA74BDDAfAL4CHk6D9lGbtg+CU6qMLQJCX5g/I7aTQM8TOsKGM7x1J96YfZn1GmiDnTvHuxaFuWI3fdRPsdBM61N1vjHR3H/Tx5n8QnUzfuk/i/atJvD9oj+fm3w/GbpL9Y8tv+7Yz9mTngT7RfGBPNlnPH/UZ+KOOooTHTQX2RF+BPWwtUMfdBfKowcD9RY9R1MM2I1WHnUapjpqNUu33WzYdOfQd",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "digits": "132546"
+    },
+    "B": {
+      "column": 1,
+      "digits": "542361"
+    }
+  },
+  "source": {
+    "booklet": "SM_202302_IB",
+    "date": "2023-02-10"
+  }
+}

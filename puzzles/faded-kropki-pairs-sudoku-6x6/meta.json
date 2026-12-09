@@ -1,0 +1,29 @@
+{
+  "slug": "faded-kropki-pairs-sudoku-6x6",
+  "name": "Faded Kropki Pairs Sudoku 6x6",
+  "variant": "Faded Kropki Pairs Sudoku",
+  "size": "6x6",
+  "variant_key": "fadedkropkipairs",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Adjacent cells marked with a circle contain either consecutive digits, and/or digits where one digit is double of the other digit. All possible circles are not necessarily marked.",
+  "tags": [
+    "consecutive",
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/ooh-54r-s0l",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVXvb+I4EP3OX2FZ2k9r9ZIQ8ku6D5SWve62Xbpt1S0IVQYMpE1iznFamqr7t+/YCYWEdE+3dwox4zeT5xnHb5JmM/6QEReujkEMYsJlG4a+Hf0rUINchTJiAerTGZuhL4KvHkJ0qZ9GztpBx2saryJGuplcchGg07MTQgYRnTJE0SxchBLNBY+RiSRHDgoT+GN0ukQsXslnNGVRBCCSS4YWIpyhlINNZRFTPE9XK0ZFitiaTmX0jHgC5PCMDhH86YPVQ1MeZXGCaDJD1rqNeCajMIGEJ3x9gD5YR/Drzu4hq0TqNVMUU/EAAU+hXEKm01BMIwY0iaSKGlAm1DRl00yGj6zIJVVrcVFO0BMEMcin9KIwRTOeTYCIz3VJXNNo5wHqQqkrnqahCigWTBEFgoRLlLApS1MqQiiwSO0AciZf+30yp1HKyOfb5WmPd5+Out8fPTkcmp+M7MS4ue/ff/wWfzkJ28Lsn3uDs8FZaC26f/UOL5zjj84gS68le7yIzcP76+HVfHCz8K3n4/OhnQ+/Gp3Pw/kfj93rP1sj9arhHrdG2MQEW3CbePwDFwcF/9CwP2695N+Cl/wuGI1fSX69Nb2teRm8wHgevGDLwcEIH2JiE+zgMcFtDQCTqekJtj0FdLaAYykAln8DdER3y+HaNQ7PUICzBXzN8RYByZg6pdtNSi7BVMDJubuEMysxsTbrdBoclub3CC5e2d3lZYn7ZiPeNtvNuKUS38dtQ6XbhDfz2B33HVxVUMeh7L4u3tLjFbwikrf1eKRHQ48dPZ7qmGPYJtP2iNnxcWDBFnZ8YrqwCcp24Zh4ULiyPegaaq+V7VvEUgmDDf/EMqFYhTsuMdXWahs4nZLTqXG6JacLnG7J6VpgF5ymB/F+Ge9DvNp8bVdzMP0y3m+DXebg22B3wIbibnSJPT3aenR06a46u63WqO3oXlhc/8FWQirb5DkXMY1AUOW8x0XCxM4cmpJgGLSFUx7dpZmYQ6O60+0OB4X6dz0VLMniCZDtQhHnK9X9Ghg2rgoYLhIuWKNLgWy2eI9KuRqoJlzMajk90Siq1vJ3Bq2vAhXntgJJEVbmWpwVJKZyWQEmVMIHK12GqyoTbHI1AUmrKdIH6L5V7u12vLbwGrfwlMcrDIeEwElTvdAP8i7JPxXdZtM0SX4BzfAs2PRO1RFHGLoRiDTOIhnCx4rD2iUGqtOPg4ZBem/mjfYrq1c2MwPs86LT2WDegllvVvkgGOVXBKskDjWBMnHMH6GQIkk1hzImUOoI72wWaYOjzLhcUDWP7u+UAlSbUpRZlKKseillraqUsmudFkT/Zx3++LV4fea/+nrtfjZ+r4v+Y7tZl5Ln4heq3zrrcIP2Af2F/He8Tfg7St/x1vE9Watk95UNaIO4Aa3rG6B9iQO4p3LA3hG6Yq1rXWVVl7taak/xaqld0Y/GLW39BA==",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "326451"
+    },
+    "B": {
+      "column": 2,
+      "digits": "654231"
+    }
+  },
+  "source": {
+    "booklet": "SM_202601_IB",
+    "date": "2026-01-31"
+  }
+}

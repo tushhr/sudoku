@@ -1,0 +1,29 @@
+{
+  "slug": "sum-next-to-n-sudoku-9x9",
+  "name": "Sum Next to N Sudoku 9x9",
+  "variant": "Sum Next to N Sudoku",
+  "size": "9x9",
+  "variant_key": "sumnextton",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each number outside the grid is the sum of the digit(s) directly before and after the 9 in the corresponding row or column.",
+  "tags": [
+    "math",
+    "neighbour",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/tqu-pa9-t3c",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=zVZbb9pIFH7nV4xGqtSqo+74ekHaB5KSbrsJTZtE2QahyIAhbm2GtU1Cidrf3nPOmDI2tHvRPqyAmeNvznXO8I3L1VR9WglLCssSnhQww8cDyZdSBI5LP41LcZlWWdJlF6ucDZJ1xSrFBixaR6y/jvNllojeqrpTRZednr0W4jyLJwmL2TSdpxWbFSpnFppELF3AlMSTO5bky+ozmyRZBiCr7hI2L9IpKxXIcaV1tH28XCZxUbJkHU+q7DNTC3AONqRSqIcn9jGbqGyVL1i8mDJn7TC1qrJ0kUzZWK1fsCf2S/j2UX2xysdJgetlOk12YdOS5BLqUzMSKfbT8hkIRUJxx8lMFVAWxIhnFXhBNSyJhIkqiqRcqsU0XcwxLaaKOq0XTLw9ORGzOCsT8ebD3emx6j287P1xH1Y3N9YruXotrz+efHz+Pv/9deoU1skgPD87P0vtee+346N3fv+5f74qr6rk/l1uHX28urmcnV/PI/tzf3Djbm7eSu/NzeyX+97Vr52hrRs26gy5xQW34Wfx0Veu282/EhyNOo+b993HzW13OPoiNlc7MdyJF91HGAfdR+5YvDvkPS5cwX0+EtyJEDjaAa6HQMAhNsYDwG8DAQKuAYRtDXJqAJ5sA5SHCdgtpx45DXdAQBqWoxFJEKVmGAVto5AyMTQiB4HaCQKWpNw8E6FIDR3aFMONJSkSNOU7Yrmt2JZFOqYfm2KZVnY7Y8vZ03Eo54YOFW56dilnswrdyIYObYbpxyM/JuJTdDhZO2RvN4LmjsHRsuiAfdgesEDwuIA/zu0FMEkFetuDtr8AZidkbNN4CQdWbBwaX9IoafRoPCWdPoSxvUDYAcSy4Z8RWMIOoVqUQ0/YEYRCOYqEA+cFZZiFY8PBRdkOhONqW5iF42lbmIXja1uYhRNqW9uXEAu6S7FciAU9o1ihcPCsoL60IRbsJsXyhYNdRNmREEvbwgyxtC3MwsETjXIAtqG2tSMf8td5wgxyHSsKm3XhqaW44F/WtUioxcxH1rVLqF3WOUjIAU8z5QY5YFtIBp9u7dPFnI39wbNFMvh0a58u+DTrwtNGMuwhMgbJsA9IFlQj7if4DyV08Jr6eEyjS6NP/Q2QrjqdoRfRFWZ+/P8Xgqx8QUTMBqrI4wzYuX4+VsUiKYznZFEVCQei5qXKbstVMYM79ZbuQN7VV4m50sD0LdeAMqWWeCUe8LBdaoDpfAGX3cElBJPp/EeucOmAq7Eqpq2cHuIsa9by5yqGok1okhaTrAlVRdp4Jm5oIHlc3TWAcVzB+0t5ly6bnmCTmwlUcTPF+FPcipbvtuNLh695h09UvuSdoSNs7PDjJupuemLzShPi9gYWm3dws551N328WIdc01u+yqoUXhIURK0xoCsytEHsazGUghfz8VMb/oZsOzxDn9dkharHNf9KkAcg+3A3g/gBxDapbs67w82l4OjgiBygyHN1D4XppPEZyhpD6UNubJ5wYKF+lagDIhf3qLTtwt8sEFxtC0RRl4JSu5R6M7AUfRpuT//7OqLRF91O6x+9Gpm32L+8lL6THPY4piZvf9Yz/pe8t64ZQhU/IYndYhs+QBWA/oQtjNVD+A+IwVht43ssgMnuEwGgB7gA0DYdALTPCADukQJgP+AF9NqmBsyqzQ4Yao8gMJTJEcNRh6Rv",
+  "answer_key": {
+    "A": {
+      "column": 1,
+      "digits": "328745691"
+    },
+    "B": {
+      "column": 9,
+      "digits": "812694573"
+    }
+  },
+  "source": {
+    "booklet": "SM_202602_IB",
+    "date": "2026-02-27"
+  }
+}

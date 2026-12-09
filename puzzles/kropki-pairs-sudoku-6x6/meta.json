@@ -1,0 +1,29 @@
+{
+  "slug": "kropki-pairs-sudoku-6x6",
+  "name": "Kropki Pairs Sudoku 6x6",
+  "variant": "Kropki Pairs Sudoku",
+  "size": "6x6",
+  "variant_key": "kropkipairs",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Adjacent cells marked with a white circle contain consecutive digits. Adjacent cells marked with a black circle contains digits where one digit is double of the other digit. The circle between 1 and 2 can be of either colour. All possible circles are not marked.",
+  "tags": [
+    "consecutive",
+    "hybrid",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/eq2-ikl-ids",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVVdj+I2FH3nV1iW9s0akQ8Skjd2dqeqOjs7LVSrEUIjEzxDShJTx1mYjGZ/+x47oRBIW/VDIc7N8fW959o5l7JayU3FQlzemA2Zg8sb+vYOhuZnLgf3LNWZiMlPSm43KbnnqSrJ1K4mwT4gH/c832aCTSq9liomt59+ZOw+44kgnKzS51STJyVz4hAtSUDSAg/BkzUR+Va/kERkGUCi14I8q3RFSgmb68anWc+3W8GRVex5orMXIgsExxrrouTunXtNEplVeUF4sSLu3iOy0llaiBVZyv0Veed+mKx+A6VC24QlybnaYHaX6jVo7tapFiRJVZLhIQvNER3PUiSVTr+Khkd5Rf4yyhJFb86ilO1SpBBKgHkbi6SYkdUSnvLJFi8xqGbyiswAtIGWQu+EKLB/tjaS8AKYWSWQFktQuawUuGEjt7IsUxO0WVwSjqR3n2ct0yv2+eaGPfGsFIO5OVvci8GcOpRRF7dDF99o82XQbxaOFoPX+pf4tX6M54s3Vv96NMdHcxq/YryLX6kb0HhO31PmMxrQBaPeyACTI+CHBkA2x+YD6hgAuQ5AaAHvCIw9A/gHAKkcm/DhkDBklCt8CI9TfIKaMveQeNQ3MRxiZsxos0eP0+kBNyvcC9x3DJ8+3NC6jOOPTJw+3FDtiTMyO3KOo7wbW6Rrxxk2mtWeHT/YcWjHkR1vrc9HbIfjj5kzimiMeHgyJ0Sxxg5x2GMUYuwxxB65jR25zB2iENh4MtfxGzwImROMWxsxgzZmcBbTHJa1ETNsY4Yu7CamM4Z/1PpH8I9a/6jLwYla/8iD3XKIfNjYTBfFfbElXtvRt2NgSw/NFzgYzL3AtrDm+g+2kUPb3e6kynkGWbTv11IVQp28oxEoQaEQWsrssazUE5oDja2+mMWKKl9iySmUSbk1rakDps+FVKJ3yoBi9dznv5RqdRZ9x7OsA5S/V+gBHaj5zjqQVmnn3Yqmg+RcrzvAkmv8L5TrdNuNhE3pEtC8S5Fv+Fm2/Fjz24Du6YAmMt9SHCpOxDcdKIrrCat/aPrEoVWx+me0oE9x/WA60JyiP1gtWCcoC4L4w/xi54113TabIew72AFaE8wHmF1h1vfxvJ4xahK9t8uNSXP5FWQbIuYdVJcoZ05PNqSZaRtpm88oemL5HiZ6WHtH1sZsWBvrnHVb1gnr2ybQ/0o6Wrw1B+L8o3+B0wb97/rY3wp+34pOql7dAe6RHtBeibX4hcqAX+jJJLyUFNAeVQE9FxagS20BvJAXsD9RmIl6LjLD6lxnJtWF1EyqU7XNFwNrfQc=",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "145326"
+    },
+    "B": {
+      "column": 2,
+      "digits": "436125"
+    }
+  },
+  "source": {
+    "booklet": "SM_202502_IB",
+    "date": "2025-02-28"
+  }
+}

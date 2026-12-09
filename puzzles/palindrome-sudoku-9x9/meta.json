@@ -1,0 +1,27 @@
+{
+  "slug": "palindrome-sudoku-9x9",
+  "name": "Palindrome Sudoku 9x9",
+  "variant": "Palindrome Sudoku",
+  "size": "9x9",
+  "variant_key": "palindrome",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Digits along each line are a palindrome, they read the same from both directions.",
+  "tags": [
+    "line"
+  ],
+  "short_link": "https://logicmastersindia.com/s/tmf-cpk-kfa",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVbRbts2FH33Vwx8vg+iSJGS3tKu2UvXrUuKohCMQE7cxqgdZbK9FgrSb++5l0xMyS6GPgwYbIvHxyTPuZe8pLf7m+7znnTGb1MSWrysLuWTl04+mfAZXa5262X9C53td7ddD0D0x/k5fWzX2+Ws4R74zGeN0opUjo9W82/DxbdGKdLz2cPwV/0wXNXN/JGGdwdYHuBF/YDnm/pBmVLVjXqhyJJyak7KFkw4zCTzgnBMFAlRMVEdiCJnokwIw4RPCFE5O6gU0zmcn6hU2ZQQFXsgdKYnujoT84mwzkQIiXpmtHhB2p6ZXKSSkLWVANI+xZFWIY5TPyHKJCjtZJRJGTt16MTzsxbWRcvqfHhaHU+q7fvuy9UFdsOOlzgmtDj6AcPOZXAuz0usNg1Gnr/KM5NnIc/XELCeHPKKmVxOHhExMgliv4wseUgC+ZI8csqoogp5AqoMVaFfZbHDQ0ed+THOgxBa0iYIeENl6FGW6Bxm0xk6pFhjBzLWDjgMRItJkF3GBsVk4uQG/XnHMrbob2N/YyY4GrPQdayFdL1CQvK8opyXP0dpWUM5LzPjwlPuIcjYa9Qrlo1xWVBeISGMq4qMDmPRksnDWLRkbBiLlkwRx8JszmZFC2eAw0Zk7DJoIaGiZaEFs6JVkskQKM+DxBhOjGg5MiaMRQutMBYttOJYh3PGRZ8OMfqo5VkricuH+dECxzxgmUZ+fPTvEbuP/j3887YRP/CgY7wa8eroWbPnJD86+tTwqcOcaMdx8YILRg65dAUjD5pjwaK9l53+Up5Wnk52t+eTbjZrbCFnbfrCtvg/MTjJcWirbbe+2u77j+31UtVy1pNwd/vNYtmPqHXX3a9Xd+N+q093Xb88+ROTy5tPp/ovuv5mMvuXdr0eEdu/920/Hny96q/XY2rXr0bf5WgaMZt2dzsiFu0ON932dnU/nml5txsb2LVji+3ndqK2OcT8OFNf1Uxdd5t7NWsMrsuKL8WqHt7S8Fu4DZ6uTRre4lb8vR4u+FIMFyifjNIpB3x1gO/ld0Yv45WSAb+JGPADYEjM1evA/Fk3wyUp1nkhoxmqTfcPvAYf/B1OF4imUUk+wi/hf8PTDcbH+9mP7ZqDXYbBLqMTdjmK/9huNX8MK5H91D+S9P772essnOH/eih8jdXW9ScLDvSJmgN7srYif1Re4I8KiQWPawnsiXICO60oUMdFBfKorsD9oLR41ml1satpgbHUUY2xVFpmOLYEfQc=",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "digits": "987462315"
+    },
+    "B": {
+      "column": 8,
+      "digits": "819264537"
+    }
+  },
+  "source": {
+    "booklet": "ISC2025IBv2",
+    "date": "2025-06-01"
+  }
+}

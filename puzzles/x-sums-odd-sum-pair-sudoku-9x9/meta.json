@@ -1,0 +1,29 @@
+{
+  "slug": "x-sums-odd-sum-pair-sudoku-9x9",
+  "name": "X-Sums & Odd Sum Pair Sudoku 9x9",
+  "variant": "X-Sums & Odd Sum Pair Sudoku",
+  "size": "9x9",
+  "variant_key": "xsumsoddsumpair",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each number outside the grid is the sum of the first X numbers placed in the corresponding direction, where X is the first digit placed in that direction. Adjacent cells marked by a circle contain digits whose sum is odd.",
+  "tags": [
+    "math",
+    "neighbour",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/zj6-935-j6h",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZbj9tGD333rxgMkD5NA90t6W2zSYoPyK3fpkgCw1hoLe2uGlnjjuTG8SL57TnkjGPJVlC06ENhW6LPcMhDUhyq25b641b5Pn3DVHkKkorihH++H/CPUA+ft3XfVLl4//PVdt2Jn8TrshQQxZuiNhDIlMh2mXi2K9abplIX2/5em1y8ePk/pd40xaoShSjru7oXt0avhS96LTJRt7hVxepeVOtN/1msqqYBKPr7StyZuhSdhlz0VsfuLzabqjCdqHbFqm8+C93COPawitGfHgWXYqWb7boVRVuKcBcKve2buq1KcaN3j8Wj4Cm+z0i93a5vKkPrXV1WR7d1x3KHCPUti7e16Xrx3u3oxIZigqLlutLGVN1Gt2Xd3oGnqVZ9rVui8um+MhU2OpPWjo1kaAMxft/22DK8KH/HettzVjqxLsxHCuEzMrmqzaoht21fYDub6+BKd5Y0nOmyfCzU6+fP1W3RdNVsQeXFZzlbSF8qGeDny+VXaR8E+ZXhbDl72P8/f9hf54vlF7X/7SimR/Eqf8D1Vf4gw1DmC3khVaRkIpdKhhEBiYQrB8QEQO+IJIT46QCZs85wV0pIFA+QjHcdgcgjIBsAPgFPjlyS4GTLnIGh1YyRYID4nlUabPM95hcMfPn+GWU/4I0jKLQMBqH68RkH/4ynn3IWg2gI2TwOTaU2kUOHKdMaWU85lSPrnMpROBknEyl1EMrrc5E/HIo8V7IwaK/rKzR2D71DxqcWYk5PqqR9UK+vrqQKCIfTSZyfkgl8TomYwFPiO4FzPc/xOT8sUziFNoHHlNopfDquFEWYxn+gH07zSTnVpzjK8JyLEfD1LZpQ7UO+PuWrx9eYry9Y5xnKFiSeCuZIbIBun8cqoCKTnHkq9CyOuwoDi+OuQioEySHw2OEx8MThCXBKPskp8MzZT0L4wpPGvlL4QiDsK4Qvi+MOXxbHHb4cjukTxg6PgScOT4CnDk+BZwc7AWw63CP7eEhYjsZxeSgKywlkFILl+ZiPhweS5UyFvovLR1w+Hm2SI+hHTj+CfuT0I+gP8xM7/RjDlFqcZfAcxhU7njF4xo5nTHkmnijaOy7dJV8jviZc0jmdurPZAv7dIf79M/9vITRc3NvAK23WRYMh4/5fatNWZvAfk81UEvNGdrq57rbmFtNO5jytFGN21sq8N1uHNFpvaJKP1Oq7VptqconAqryb0r/RpiTjg4VPRdOMgO6PbQGOQ8g25gjqTT36z6fhCFkX/f0IuCl6vE919/VmbAk5GRPoizHF4mNx4m19jPnLTO7kTK70eiNnixAFCWmcZ/n+Qu1/sUPgMPfV/lfM85f5/gON84XkcxuHByvhKMIJ8l18x+skXbpJ4kF+Zed8BPEDxPFJtn+TL/ZvlSRHT3g7iXKt/wRZS4T+g+oNwlnIQULsinsrcf7oCLxgvoeFA+v5kXV4ZE2iZU3SKWsX1oD1Cxv+v0o6W36xBfH+1ivVcPL+s4P/L0+Snes5bSbbDvCh88boZIs5/KzLgJ/1Ezk8bymgE10F9LSxAJ33FsCz9gL2gw4jq6dNRqxO+4xcnbUauRp222I5Y+kb",
+  "answer_key": {
+    "A": {
+      "column": 1,
+      "digits": "518467392"
+    },
+    "B": {
+      "column": 9,
+      "digits": "695873214"
+    }
+  },
+  "source": {
+    "booklet": "SM_202402_IB",
+    "date": "2024-03-08"
+  }
+}

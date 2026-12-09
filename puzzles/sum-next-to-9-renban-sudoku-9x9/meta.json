@@ -1,0 +1,31 @@
+{
+  "slug": "sum-next-to-9-renban-sudoku-9x9",
+  "name": "Sum Next to 9 & Renban Sudoku 9x9",
+  "variant": "Sum Next to 9 & Renban Sudoku",
+  "size": "9x9",
+  "variant_key": "sumnextto9renban",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. If there is a clue outside a row/column it gives the sum of the digits directly before and/or directly after the 9 in that row or column. Each marked line contains a set of consecutive digits, in any order. Digits do not repeat within a line.",
+  "tags": [
+    "consecutive",
+    "math",
+    "neighbour",
+    "outside",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/rig-e7i-t2k",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVbfb9s2EH73XzHw+R5EUZREvaVds5euW5cMRSEYgZK4jVE5ymR7LRSkf3u/O9I1JTkY+jCgkE19/ni/eLwjvd3fdp/2pDV/TEkJAVFmc/lqncqX2QTP5XrXrqpf6Gy/u+t6AKI/zs/pQ9NuV4uaNfEsF7XSilSKr1bLr8PF11op5h+Hv6rH4aqql080/H2E5RFeVI8Y31SPyhhV1cpCkVSulqRMxoSLCMuENhGTT3WKqU4pOojtO+OEORJZwkQeEXpKTK1mYtX7xZJJWQnEGxUiT6d+c/HrgxeRQkTOFGVBohA3OgqtlNCKo04ZLVgIJ0aiDDiR8H5FQiczs9hipspIKBXGe/IyPpU6iSgbqQVG9ij25jPhkxcYSVbsLJ+b9gt7cUgGakJLZbxHZUiiINn0fff56gKVuOPyOmiZ2Qz0zkU7lfESpUaDkfFXGRMZrYyv4cGmZFF+FhtpiNfEKCOLggPKLRXYPKDCkfOzLkOjYHd4uqDSK5eGnBd0DtNeW6foqxQrFlwAIx+CS2AvrjNLOvfm8AZGCQoPXcFYxisEmmIyLWA4Rb8VllIHJcYuIZN4Hm8yqefxJsN9w9iAt4G34PPAY32GK41xCd4F+7mBLwQrvkr4wirFl4Evz+MNX57HG74Cj6PFcErFF/g88Dl4zpb4Au8OdlLYDHzC9pFmwdl4XQl2XHAOjKQKLsbxJEiqYEeG94ixxrrQAoIzyHMHC4Z8FuQzyMf5sUHe4qTk0heMOON1cbEIRpxcLoI5zxwnNu2dVOBLGTMZc6m6go+/xaKG/3CMfn9QIj8Tg+MdJ7nadu3Vdt9/aG5WqpILgIS732+uV/2IarvuoV3fj+XWH++7fnVyisnV7cdT8tddfzux/rlp2xGx/Wff9GPlm3V/046pXb8e/ZYjY8Rsmt3diLhudrj+tnfrh7Gl1f1uHMCuGYfYfGom3jbHNT8t1Be1UDfd5kEtcHgl5PimdNXwlobf/C1yuEtpeIur8vdquOCb0t+qfGKJUAr46gjfyTyjl+EqSoDfBAz4HtAn5uq1Z/6s6uGSFPt5IdoM1ab7F7H6OPg3Ir3GamoV5cPP+D8Th5uPj92z58M1x3AZ+nAZnQiXV/E/h+uWT34nkh/6mxJfTD96zfgz/D8PhS+h27r+ZMOBPtFzYE/2VuBn7QV+1kjscN5LYE+0E9hpR4GaNxXIWV+Be6a12Oq0uziqaYOxq1mPsau4zXBsCfoG",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "digits": "894125367"
+    },
+    "B": {
+      "column": 4,
+      "digits": "418293567"
+    }
+  },
+  "source": {
+    "booklet": "ISC2026IBv2",
+    "date": "2026-08-15"
+  }
+}

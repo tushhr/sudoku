@@ -1,0 +1,29 @@
+{
+  "slug": "consecutive-sudoku-6x6",
+  "name": "Consecutive Sudoku 6x6",
+  "variant": "Consecutive Sudoku",
+  "size": "6x6",
+  "variant_key": "consecutive",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Adjacent cells marked with a circle (or bar) contain consecutive digits. All possible circles (or bars) are marked.",
+  "tags": [
+    "consecutive",
+    "converse",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/h5w-4zb-ozc",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVXbbts4FHz3VxAE+kYEulmy9Oa6zWKBNNtdpygKwQhomYm1kUQvRTWugvTbO6TkxrIVLPYC2dRoeDQ8vMxR3WzkQ8MiXP6MOczF5TuB/YeO+R2um1wXIiELWdUia3T+VZClfZmE+5C83/NyVwg2b/RWqoRcffiVsY8FzwThZJPf55rcKVkSl2hJQpJXuAmebYkod/obyURRgCR6K8i9yjeklsBcdzHd+3y3E1zVROx5potvRFYQxzs2RMnHN96CZLJoyorwakO8vU9ko4u8EhuylvsL8sZ7h9988yeyqrQdsyYlVw8IeMz1FplmucoKAZlKc0jj/nOyNon6gsyR6U7Wdb42gTa+JlyJXumC/XZ5ye54UYtJ6toVdVaTlLqUUQ9/l66+027V6XdLx6vJU/tH8tTeJunqmbWfXuDsBS6TJ7TXyRP1Ipqk9C1lAaMhXTE6tcT8iJgZAtKuHY/RKDBEeCAg5Fq5Lwe5iFGusIa3S+yepsw7yE5HOrwoRg+kutnfLpc9P/PG+dh9hX8t3qR7zvvOuA7O6jjvjev7nv8Kb2Z8zgfuuE7gjusE/mv8eJ5BMB3np+EIj227tJvn2fYGx4O1vm3f2dax7dS2VzbmPbbZDWbMnWLjPByBaczcyOlwhCM6w8IaPIP9zaYYHHvMczARYNyZ5yJ5w4cRc0McMIuhGfaa4Ylm1GtG0Ix6zcgD7jTdGeLjPj5GvDkkFg9zcOM+PvaB+xziABiL5mFyn+0UF7YNbBvaqUfGN5NJ6oe2qHXXf8DGxH3Bu5aq5AXM3D8vpKqEOnpGeVGCwte0lsVt3ag7lBya2KrALFc15RqvHFOFlDtTrQZkfl9JJUa7DCk292Pxa6k2J+qPvCgGRP1Xg6o1oLpzNqC0ygfPthgMmJLr7YBYc40vRb3Nd0MlLMowAc2HKfIHfjJa+TLn5wnd0wnNZLmj2FQU1tDUzThp56z9pSt3hwLL2t9ROD8k7bWpmylF3bNesEFwFgzxE362/QYt+prpAF935TIA/AJ4WgLbj0na3jBqhnprBQykpfyKdLtUzDOSXWNCKT1akq6n/wD0IxpPz23Gh46RvP2XvA3s8jboNO9+YibvvnBcdUL/a9Lx6rnbEucffb2OPz3/rpL9reX3ve2kGnUe6BHzgR01Wc+f+Qz8maPMgOemAjviK7Cn1gJ17i6QZwYD94rHjOqpzUxWp04zQ52ZzQx17Ld0NbHoBw==",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "146352"
+    },
+    "B": {
+      "column": 3,
+      "digits": "356241"
+    }
+  },
+  "source": {
+    "booklet": "SM_202304_IB",
+    "date": "2023-03-24"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "irregular-sudoku-6x6",
+  "name": "Irregular Sudoku 6x6",
+  "variant": "Irregular Sudoku",
+  "size": "6x6",
+  "variant_key": "irregular",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and outlined region.",
+  "tags": [
+    "irregular"
+  ],
+  "short_link": "https://logicmastersindia.com/s/t89-fgf-pqa",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVV/b9s2EP3fn4IgsP+IRqT1GxiGNEuGAknWLRmKwjACxmZsoZLoUXKbOkg/ex8p0bZsD8N+QBbN93Q8Pt7pTs16rj+tWYIrjFjAOK5xHLi7+9mL474v2lLl5J0xarEupSF3bimJn2Ny+SyrVanY+bpdapOT65t3bNm2qyY/Oyv1ophVsmmVaYp6Xsg3M12dlcVndfbTTNetatof725EIEQQsvelnCkiybxYFC15MroinLSaxKSo8afkbElUtWq/kpkqS5CkXSqyMMWcNBpz2XY23Xq5WilpGqKe5awtvxJdwznWOBOjv/wgLshMl+uqJrKeE71uy6JWc4ITFrp+w369umJPsmzUaGIjgHs6mlBOGRW4OZ1+o1386DdHZ9PRy+b3/GXzkE+mr2zzx26a7qZ3+QvG2/yFiozmE/qWspDRmE4ZHceWgCfu3INILYHdPBE6i/PdknhsifHOInZOwx2RBpaIdkTmfMSegBjuJH30khJGpUF8Hu6QzRZ2fuPo6AGWXbnFwo33OCLbjN34sxsDN0ZuvHY2l9iG42Xj1qWwGsIYIPEgAcCxO5ACQFIHMsYjHMaBCPmIuAd4bWPRg1gwniAqDiRjxtOwB2nIeBb1IIuYCHoFmDDBewWCDwDMuDfjIUDvQPAxQO9acAHQbyo4B+jliCAA8ELTDJv6IyQ4XOoPF+PYiT92hIDE24AgVJEPlTWLvVkMB4l3kCA6NtXdk0OQbOM2AHAQbcML15F3nSC8iVedILzJNryHYBv4FGvS7UnxJN0+QUpSn5IUKcl8SrL9lFizzJtlB0AEPrwBAh/4wKNpbFPCM2ya+U0zyMm8HAAR9MClpAN4HT+4l/LCjaEbY/eyJrZaR6PJGLnYXv9hbltH3zJvtalkiRbS4wttamX2sKpboyi6CW10+dCszRPaIs1dL2KOq9fVI5bsU6XWK9u/BmSxqLVRJx9ZUs0Xp+wftZkfeP8iy3JANH+uJUTuU7PCzMoh1ZpigF37GDCVbJcD4lG2+NI0y2I19ISgDAW0cihRfpIHu1W7M7+O6DMdUXx7VnQ0weuE1Lh+neWbc7b5peu7vrGzzW9o2Df55tb26wl1PRD9yxkJTC/7qaU/OAPLXvTdO8D8tuuxIaYfMT1sqJv3+WQzZtTu9dY5sFNa6c9Q3GmxGHofcaYJ3YtK96T/8vQ72kZ87iT7ByeEj3fC7bTTbWeHuvtDWt1dTh+ud6Lv/y/R2fS1y0rwjz6b+9+rf/f5+duqf+4rT5uTxQf6RP2BPVlnPX9UauCPispueFxXYE+UFtjD6gJ1XGAgj2oM3F+UmfV6WGlW1WGx2a2O6s1utV9yk+nIzb4D",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "digits": "625134"
+    },
+    "B": {
+      "column": 5,
+      "digits": "631524"
+    }
+  },
+  "source": {
+    "booklet": "SM_202604_IB",
+    "date": "2026-05-01"
+  }
+}

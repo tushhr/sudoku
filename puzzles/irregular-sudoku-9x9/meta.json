@@ -1,0 +1,27 @@
+{
+  "slug": "irregular-sudoku-9x9",
+  "name": "Irregular Sudoku 9x9",
+  "variant": "Irregular Sudoku",
+  "size": "9x9",
+  "variant_key": "irregular",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and outlined region.",
+  "tags": [
+    "irregular"
+  ],
+  "short_link": "https://logicmastersindia.com/s/j1r-vhx-cvn",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZdb9s2F773rxAI7I5oROrrAxiGNEuHAm3XLRmKwjACxVZsobLkSXKbOkh/e59D6tiS7aHY8F68sC2f5xF5PnlItttF/WkrlUtf35X4x8eHRD8dh+ZneVfeFl2Zp87rpsmX2zJrnBsz3UkeE+f6MVtvylxebrtV3aTOm7ev5arrNm16cVHWy2K+ztoub9qiWhTZi3m9viiLz/nFL/O66vK2+/nmrXa1dn35vszmuZM5i2JZdM5DU68d5XS1kzhFhb88m6+cfL3pvjrzvCxBOt0qd5ZNsXDaGnLW2TF2frbZ5FnTOvljNu/Kr05dQTnmmCFN/eUnfeXM63K7rpysWjj1tiuLKl84iLCoqxfy91ev5ENWtvlkShnAbzaZCiWk0PgpMfsmbA7FN0Mns8nT7s/0aXeXTmfPcvfXQYwP4k36hOe79El4gUin4qWQvhShmEnhGyIUMEXqQcRExAcicIlIBoRHBPxhIjQjhkRIhH8gImMlGBAJEQiAiTgiwjsQiVE6GJHoI8eSY6XKNXMuD9Ep14wZOK/UySxlIh54q7TRM0iK0ibmaMB46sg/ZXM7CEH5/jFjkzkIQgUm8KH1k3Sq0IQ+1BOO40J1lanxR65xJEXWYMHd3aA9Oozb5yc4eYN5r8xsbZ63WDRy55nnr+bpmmdgnm/MmGvY0RrtquG+hhMQAJBJC2IAlNiCRGoPlg3w0OaUOgsUAGKzQAMgzRZ4AMieBT4AgrIgkNpn1T5UhzwnxJyI3YngTsJ2EiU9WgkEIEhP9QogSI+NQpCe3yuAIL2wV+CF7gAEmEM1siCWIBhgTtDnwAtCANYWwGiArrDAB2B3AhgN+ki9QAPs3SHVfXY8jTkeq8bmCYKDgx3F6Y2RxKS3o0NUIeb0wigIzhuqwEZNGX1WQJXzeY4PbT6n10d6OR4IAKwNOdARz4lQ0xGIuXIxPNiDiLZ79iBEGSP2AKkCMfCaU4XJCI7fJDA6BJ7iVClUewQ055qSyACTMYxzrVAFxVVQNIxzjXU9Bj6vAyRxDPZlJAW0z1iA0nMvQEAZee2gFzzaIqwCzKHN2AJaLvs1SguW146LFTICLofgUgi83hQcpX3NAmSH2wzCYcXrGG9cLhaAjjmjEXI9AtF+VWFRjMC+ASMqMC+KiLqRC4yWATEA3D/ax+IbAW5AswXsQURGjQJsPh/MFnRlnr55hmZriui0m0ymyB5dK4af8P+LoUO9v8y8q5t1VuJw7/FV3VR5M8B51TW5wDkv2rq8a7fNAy4sIjW3BGm4aru+x5QhVdb1hm4WI7JYVnWTn31FZL5Ynht/XzeLI+1fsrIcEe3f2wxODql50czLMdU1xQibY2jErLNuNSLusw53wHZVbMaakJSxA102djH7lB1ZWx9ifp6IRzERuBVuxGRKS1gqc5NK0t2l3P1mD3a+csndH7hKvU355kX3qakwRypOQzNUQ7zuRaI/mAHEXvWXBBfyO3up8CF+hHh8Pu/ep9OdJwVZfGkUkCjW9Wf4bT0iDK/vEdlUDHJj3/T+9RbpWL/8kePewXESrd8kHfvdB0l+28revTk4ffu/cjqZPdvauP/qWju8/vy3y8wPd5XHvv/q5mwLgj7ThWDPdlvPnzQc+JPWIoOn3QX2TIOBPe4xUKdtBvKk08D9Q7OR1uN+I6+OW45MnXQdmRo23nQ2MdJ3",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "847592631"
+    },
+    "B": {
+      "column": 5,
+      "digits": "162793548"
+    }
+  },
+  "source": {
+    "booklet": "SM_202604_IB",
+    "date": "2026-05-01"
+  }
+}

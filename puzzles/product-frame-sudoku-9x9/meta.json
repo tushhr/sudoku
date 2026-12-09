@@ -1,0 +1,28 @@
+{
+  "slug": "product-frame-sudoku-9x9",
+  "name": "Product Frame Sudoku 9x9",
+  "variant": "Product Frame Sudoku",
+  "size": "9x9",
+  "variant_key": "productframe",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each number outside the grid is the product of the first three digits in the corresponding direction.",
+  "tags": [
+    "math",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/4qq-fa5-sm5",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZdb+pGEH3nV1T7vA9er9dfb0ma9CVNe0uuoshCyBCSoBicGtNcGSW/PWdmDV5joqqVKlXAcjienc+dWTbbh/JlK5Wit46lJ4FkYEL+KOXzh1gPr9tlXSzSn+TZtn4uKwApf7u6ko95sVmMMtqJ12SUCSWk8PFRYvLRjD8yIYjfNX+ku2aaZpN32XzvYNzBcbrDepPuhNYizUTiYacUoZhIoQNi/NhhDDEqCBwqJOpcyGBPREOZxCpydAceS3mO8kAxhTAODKuKHU2hz5oih4mJsQSilyJiEeU7xiK2b9WwTMxxWEtMJBwFsrgnlMe24eZBi1JMucYVkgNKO/ts+GddPpSNPnRkAjbv+KMMO62VcXQb9snVbaOHr51QZLONwnRczJVUTmoVckiu98KxSXCzq2KrrSfF3htXCmfk2I2EaxcdNuJMKT5Z93SyKJBIiryqyrfpGCe5puO5T5YZPMG+K97t83qLoyobzevPvHq8Gl6vWeYSdvzQk36EqHw0Q2SkT44STjypPcvjW2qcDcY+eDrShDV40/IGfNjyIXgcXMYx+KTVH2rYQvXZVgxbSDrb0rBleXzDluXxDVstj77XpuUNeDrDbAs8FY9tgU/2enzobHmP9KOajIN+XB4SzTgERmoZR31/PNSTcSI1Cs1YIS6FChIOIB+08gHkg1Y+gLybH9PKG4wxOr2M4acbF06NxfDTtH4ayjP5iaLdcekueA14DbmkEc2m0SiD/XbGHV7R/4vB7MWYFZuymG621WM+X4iUp7Nkbr1dzRZVjyrK8rVYrvtyy6d1WS1OPiJy8fB0Sn5WVg9H2t/yougRmz+3edXfPF9W86JP1dWy95v7sces8vq5R8zyGnfT5nn52te0WNd9B+q872L+kh9ZW3Uxv4/EDzES83L1KkaZxhWY0DWWpM032fxiR/T+opPNN9xjv6bNmK4xe+XROGAhH/Cyg3f8nNBFO+c94JsWA94D2sRMry3ze5o1t1KQnXPeTVCsyr/gq/WDfsPTGaLJhJMP+8Te9PtrhWba2dfu6s5dgtZdQifcpSj+Y3eTybuthPeP/kO4U//fzfC/HQo/2m4rq5MNB/pEz4E92VstP2gv8INGIoPDXgJ7op3AHncUqGFTgRz0FbgvWou0HncXeXXcYGRq0GNkym0zjC1Gnw==",
+  "answer_key": {
+    "A": {
+      "row": 7,
+      "digits": "263859147"
+    },
+    "B": {
+      "column": 4,
+      "digits": "429165837"
+    }
+  },
+  "source": {
+    "booklet": "ISC2023_IB_v2",
+    "date": "2023-05-28"
+  }
+}

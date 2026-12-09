@@ -1,0 +1,29 @@
+{
+  "slug": "battenburg-sudoku-6x6",
+  "name": "Battenburg Sudoku 6x6",
+  "variant": "Battenburg Sudoku",
+  "size": "6x6",
+  "variant_key": "battenburg",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each 2x2 area with two odd digits and two even digits forming a checkerboard pattern is marked with a battenburg symbol (or circle). All such 2x2 areas are marked.",
+  "tags": [
+    "converse",
+    "neighbour",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/yfs-lng-y6y",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVRhb6M4EP2eXzGytN+sKhACgW9ptz2d1O3tbXtarVBUOeAmqIBzxmxTqu5v3xlDREg4ne5OJ4LzeIxnnm3eVHWqnmse4DVb8Cl38JpNPXv7U/rR5eD9kJlcRnApjJHlutYbuLdzwd/7cL0XxS6XfFmbrdIR3H76lfPPuUgkCEizTWbgSasCHDAKfMhK/JMi2YIsduYVEpnnSILZStjoLIVKIRamjWnni91OCl2B3IvE5K+gSkyOc2yIVi8f3CtIVF4XJYgyBXc/A1WbPCtlCmu1v4AP7sdrinX3LggtBbxkZgvmRYFK07ZIZacSJb/L8sA9KV1k5QZXkmxl8iz1Wgmdwo52QpeQVVAI/YxlbEIB636LqtdirfILWOL6qvqoOFbSspt3gcr4bzc3/EnklZzEtNt4ryYxcxhnLt4OW/1g7VmxH5YOV5O35kv01jxG8eqdN3/0cNHD++gNx7vojbkhi2J2ybjHmc9WnHlTIjCTY9Mj4RDh94S/IGLZTwlnRMz6iNAjwjsQWMqxBb8dCgacCY2H83iPn4XBuEPa+cgLZ05vMFW7UGmSjg9I6hhPJUb4Ba1khLf6z3l3OhaPy7ixi3Ht+IAbypuZHT/acWrHuR1vbcw1LtvxFtyZozCXFhRyK55wgIdKwggv0Gah2+LQ5e4UhSHGf+46uKfE+wF3aKssxpx+l9M/yRl0OQPMGXQ5Axdxm9NZYHzYxYcYH3bx4VCD3RyLZ4g7DaGHeI4YF/fVLvHKjp4dfbv0gL60ySSe+bZ5tNd/wPTZ39f6CXsHfvhdj7lDC4q8f75SupT66FmWRkuGnmCVyh+rbn5kHYUHi1xZF2ucckzlSu2oQQzIbFMqLUdfESnTzVj8Wun0JPuLyPMBUf1Zo+kHVJLpJB9SRmeDZ2uTAVMIsx0Q1HByWW2z3TATbspQgBFDieJZnFTDRneQ8z5hezZhiSp2DI8Xz8ajnhNGzZI3v7S949CcePM7Np1PUXNHPSdm1ljoChvkIrzu4Vf7ntBV14CmiO/a3uMh/IbwtDk0n6O4eeCMSl3aBARZob6j3FYKPaPYNS4oZkdb0r7pmmdXkdy9tIoPLw66g173rNdNsNVN6FR3tzDS3R7o4+3/IDpcvbdH4vyjzn/clP9dT/tb8+872yk96jykR8yH7KjJOv7MZ8ifOYoKnpsK2RFfIXtqLaTO3YXkmcGQ+wuPUdZTm5GqU6dRqTOzUaljv8WriUU/AQ==",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "362145"
+    },
+    "B": {
+      "column": 5,
+      "digits": "126435"
+    }
+  },
+  "source": {
+    "booklet": "SM_202503_IB",
+    "date": "2025-03-21"
+  }
+}

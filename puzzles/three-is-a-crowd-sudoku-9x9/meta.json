@@ -1,0 +1,28 @@
+{
+  "slug": "three-is-a-crowd-sudoku-9x9",
+  "name": "Three is a Crowd Sudoku 9x9",
+  "variant": "Three is a Crowd Sudoku",
+  "size": "9x9",
+  "variant_key": "threeisacrowd",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Clues outside the grid show the three numbers that have to be placed in the first three cells from that side. However, exactly one digit of each triplet is wrong. On each side of the grid (top, bottom, left, right) all of the wrong clues are different.",
+  "tags": [
+    "outside",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/nxr-crd-pwx",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zZZfb9s2FMXf/SkGPvNB/CtRb2nX7KXr2iVDUQhGICduY9SOMtleCwXpZ++5l7JE2S6GDRgw2KaOf76kji55SW//3NftUipDb1PITCq8nNH8UdbyJ+tf16vdeln+JC/2u/umhZDyt8tL+bFeb5ezSkt+zWeVUEIKjY8S82/d1bdKCKnms6fu9/Kpuymr+bPs/hhlMcqr8gntm/JJWCPKSrwQ0krhxVwK5whYg7HVAXlCOuQJygn5wiWoIGRsigKh4IsR+YyQymF7QCoO7xOkOcqkHdmoy+2I8tjRJ3csGHl4GVH0lYcRBUY6mBGpzBK7GBOhspgJDDlGKWa5SlwozWbzNGPKMLNuwjgbzqd9LbNCp05iugudGFaemU+nQOWckaBTVjCzuIwscMoNrA9MZ8xc2ldnPKc2nS2t4jyH5Dm05hx4m8Zp9mcwIwnjvi59Dq058xaXhHEOfJorbdhfjpQljOfWIj0J4zzrPB3PxLyoIQdY6ooX/IfDgs+lqNu2+XJzhQLbUdUcVoA7+QX9Lrm35vYaFSQ7w+3P3GbcOm5fc8wr3MdYLw0tWi2hAzRSRNrTDoDHY40YmjLSwUoTkFrWDrqPLzJopJI54gedQyOdrAtopJHjjbQ0vczDoHGFRgpZK2ikjrWGPnjIpcXaHuJp+kkrK2lHiBoxpo+xTlobfeIK3ccbjI/1ETniB11AR5+4Sut6bwbjY/5ZO9x30BjH9T4dfLroE1fogweMiS1giMf6Ze3hrej7esRgr2JdYJw+V2DScR4wae956l5ya7n1PKU5bZmzWZVjoz56hf8XwZGA3V9sm/XNdt9+rG+XouRDQzJ72G8Wy3aC1k3zuF49TONWnx6adnn2J4LLu0/n4hdNe3c0+pd6vZ6AeAxO0O2qvV1P0a5dTb5zPU7Ipt7dT8Ci3uHI3N6vHqcjLR92UwO7emqx/lwf3W0zPvPzTHwVM3HbbB7FrDI4mQOdrqHs3snuFzqgxvNXdu9wvP5adld0usaTmLYDDtKQr0b5nn8n9TJClUG/6TXkB8iYmJvXkbwtq+5aCrrPC+5NUmyav+A1+qDvcLrA01QiyUf8Zbu/az7v+1je0y5+bNeMdklGu6TO2KWn+I/thvlznInsH/21SXf9f7eH/+2m8LWvtqY9W3DAZ2oO9Gxt9fykvMBPColueFpLoGfKCfS4ooBOiwrwpK7AflBaNOpxdZGr4wKjW53UGN0qLTNsW6y+Aw==",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "483296157"
+    },
+    "B": {
+      "column": 6,
+      "digits": "716845293"
+    }
+  },
+  "source": {
+    "booklet": "ISC2024IB",
+    "date": "2024-08-11"
+  }
+}

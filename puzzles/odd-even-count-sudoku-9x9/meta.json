@@ -1,0 +1,28 @@
+{
+  "slug": "odd-even-count-sudoku-9x9",
+  "name": "Odd Even Count Sudoku 9x9",
+  "variant": "Odd Even Count Sudoku",
+  "size": "9x9",
+  "variant_key": "oddevencount",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. The digit in each circled cell is the number of digits in the 8 surrounding cells that have the same parity (odd/even) as that digit.",
+  "tags": [
+    "neighbour",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/pm7-cho-36j",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZ9a+PGE/7fn2JZOGhhuWr1+vJfLpeUQu6lv6QchzFBsZRYnKx1ZTnxOeQ++z0zK58k26W0UPhhazV6vDPzzKxmxutNbr5slHbo68UKd3x8HfPlxiFfDuOOuinbqkjFhzwXF49FLc7Npm7FNdsQyTYRF9tsuaoKdbZpF6ZJxdW735T6WGXzQmQiLx/KVtw3Zim0aI1IRFnjVmTzhSiWq/armBdVBVC0i0I8NGUu1gZy1to9Vj9brYqsWYtim83b6qswNYxDh7c05umVey7mptosa5HVufC2njCbtirrIhd3Zvv6lfsW3xt4sPb2qvOymVfYYzmsmUO9Wd4VjTD3du96zy0W603TIPi8rB9Yg/aD5yJ7LHjHOlsWYpU1JaL6yeT5LwXy9bPIun1s7rX6cHmp7rNqXUymlF5cs8lUaqmki0vL2TdpD0h+YziZTZ53/0ufd7fpdPaidn/0YtyL1+kz1vfps/R8mU7lG6l8JUM5U9KPCEgkXJF5ADEBYQ8EDgHxANAE+D0Q8g6w+QGEBEQ9EHkEeD0Qs42BSsw8BkYTNjpQSdwDpklwwFQ7rHPWR6cd3jMgrzUjA25ac8QDLtplO0PLLgcwoKfd5ICO9jiEYID4nO1BDPoomTpgO0PvNp047x7h0IeWQ+bzgyFOV/MZf96fcaRkhhfy6fYaZddiHx0LmYGCfbFvrywaUfhHqM1lcMKK9uiXYwWPDv0Y5mhOwPQCHMDgf8lRuLze4OVVO4/Xt7w6vAa8XvGeC8TruolyfSTERZX4nnIDHATJQaTcCH5IjjT6Fo6e5DhQboK0k5wkytNWF3fluVYXd+X5Vhd35QWdrufCFyJlX+iFFB7JoQNfSDz78uELWWVfsfIc5J3sOC58WV3clUeJJNlDo6VXhX358NXphui3YcczRIxR5ysiX4O4Imsfd8hdHiLkYcgn6vhHiD3q+EfgH3XxUrPXXbwa8eqOsybOg/zojqcGTyolloNxXHpvEzmk4mIZedAUCw7tEx/dOa8+ryEfaUTdajKZ+gHPnOEn/P9CqClfb5p7jDG05W7cvTfNMqv653PT1EUzeC7qtikkOrZcm+oWA4P1U+73ijE7XkZQZcyKZtUILB9q0xQnfyKwyB9O7b8zTX5g/SmrqhGw/nOTgeQQsiU6gtqmHD1zkxghy6xdjIC7rMVfhfWiXI0tISljAm02pph9wdAc2+5jfpnIrZzIuVmu5GTqYWSGNBGTdHemdr/axrofnWr3O0biu3Q/QWkuTqVUHncT3upCvOjFT/w7Seddj3Ygv7ed14f4GeKose0+ptPdjZLk7Q1rkyiX5hGMLRt6Bt87xDSVg6zYXzpunTtqiWcnScc9aeLfkSbRkibpkHQX1X9MOpm92FNx/tFfk+EI+3eD4G87y7arPNOcLD7AJ+oP6Mk66/CjUgN+VFTk8LiugJ4oLaCH1QXouMAAHtUYsL8oM7J6WGnE6rDYyNVRvZGrYclNZxOWvgM=",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "163784529"
+    },
+    "B": {
+      "column": 4,
+      "digits": "654371892"
+    }
+  },
+  "source": {
+    "booklet": "SM_202502_IB",
+    "date": "2025-02-28"
+  }
+}

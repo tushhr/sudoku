@@ -1,0 +1,28 @@
+{
+  "slug": "diagonal-sudoku-9x9",
+  "name": "Diagonal Sudoku 9x9",
+  "variant": "Diagonal Sudoku",
+  "size": "9x9",
+  "variant_key": "diagonal",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each main diagonal contains each digit from 1 to 9.",
+  "tags": [
+    "classiclookalike",
+    "diagonal"
+  ],
+  "short_link": "https://logicmastersindia.com/s/wlx-m0q-q8q",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZta+M4F/2eXyEE800MluWX2N86fXlY6HRnt30YhhCKm7htGCfKOs5OxqXz2+fcK7tRnCwLCwtLEuvqSLrn3CtfKZvt3H7dKh3QN4oVWnyiLOZfOE74p4HTyN2iqcpcXCyKJ7sqKnHLq0W2y0S5K5brqlRn2+bZ1rm4/viLUp+qYlaKQswXT4tGPNZ2KbRorMjEYoWmLGbPolyum+9iVlYVQNE8l+KpXszFxsIuGjfHrS/W67KoN0Q1a6rvwq7gHGt4Sm2/vQvPxcxW2+VKFKu5MDsj7LapFqtyLh7s7r14F17ge0nTlwUWzvs4ZnbVAIDrPZun9j1WqV+vrtRjUW3K0YTSgd90NJFaKhnip+X0h3TJlD8Yzqajl/b3/KW9zyfTV9X+f2/e5i943uQv0kQyn8gPUkVKJnKqZJQQEEn4J59KxpoA+HsDQgJiD8gIGO+BhJ0mHpASkO6B1AwBnoFAemDMOs72wsbjAW02FKYD9urx6oCVeNJ0wH49Ih0wtedYaw4o85CQY/b0asNcvmczDEFHR3pcdv05Lr0+e8yB+p5dgv1VLsOmR7CZmrf0S7+lqZJFjVfy/hbF0GBen9L4aADLrnhxyM87vCKqNfy84GfAz5if1zznEjRhmKmQIgzxAkZGhTHiJztOVZgiKrJTjfKNnT1GOWeIhOwsU0a7tWiVCd1atMpEbi1aZeJurQnBBfnMhSMhCZydBOBCvMwVgQu5Y66xMgH2jPwEIbjcWrTKGLcWLbjcWrTg6tYmY/jvdCaIMe24UuLy4kqdf7SwuzykyIOvJ+30p4g97fSn0E+vO+uBBt3FqxGv7jRr0uzlR3c6NXRq5xPtYVy694kcahcLWthdLCF4KbfwjSQigBiLuROTon6Et6wfwdFrgm4EhiPkDmeyHzEYoe3hDvbHJG88SKaBYO4kcB1BmeNBet6mjemdQYyOB4keIxjHg+gD7AB3EAKnxZHiHQp70hgJMwhUh3g9P/NLes7PCM/X0WiCq4UuFv9D18p/CKHTvLvPbmy9LCqc6l3/3Narsvb65aqpS4kDXm5sdb/Z1o+452TO14NibLVdPmCJD1XWrukyOgAXTytblyeHCCznT6fmP9h6PvD+raiqA2Dzx7aASB+aLepZdQg19eKgz4fTAbIsmucD4KFo8C9g87xYH3pCUg4FNMWhxOJrMWBb7mN+HcmdHMmZXa7laEJ/N3C/vrRZ3p6p9n/upulvWtX+hsv0Y97e0F06kXy+4mzkSSHMy735mcfJOu+uqwD2jbsYIphfYA7P6vZTPmnvlCSqD+yATLm0f0Kuk0J9iH1AQBPppcSNdP8EOkY6489YcT9wQrfZ6ybT6SZrqLsLjHS7Db2//hdEZ1PULW1J8Pd/Y/z7759dZydODdUmPCclstGuqzVbnyw3wCcqDujJyurwo+ICflRGRHhcSUBPFBPQYT0BOi4pgEdVBewvCou8DmuLVA3Li6iOKoyo/CKbTH8C",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "359617248"
+    },
+    "B": {
+      "column": 4,
+      "digits": "943685127"
+    }
+  },
+  "source": {
+    "booklet": "SM_202501_IB",
+    "date": "2025-02-14"
+  }
+}

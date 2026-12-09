@@ -1,0 +1,29 @@
+{
+  "slug": "group-sum-renban-sudoku-6x6",
+  "name": "Group Sum & Renban Sudoku 6x6",
+  "variant": "Group Sum & Renban Sudoku",
+  "size": "6x6",
+  "variant_key": "groupsumrenban",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each number at the intersection of cells is the sum of digits in those cells. Each marked line contains a set of consecutive digits. Digits do not repeat within a line.",
+  "tags": [
+    "consecutive",
+    "math",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/6r2-5gm-lp9",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVV/b9s2FPzfn4Ig0GEDiMCSLcnWf2l+FAOSrGsyDIVgBLTN2EIk0aOoxlWQfvbeo+TZkj0MHQZb9On4+N6R0j2X1VI/VyISoRhNxFB4+IyGY+GHIa6pu4aOH4qH1GYqZh+MrjbsvsrZT+yTKuaywA1lYeE2ZFdbmW8yxcR5ZdfaxOzm9lchPmZyoZhky3SVWvZkdM48ZjULWVrgR8nFmql8Y7+yhcoykMyuFVuZdMlKDSxtE9Osl5uNkqZkaisXNvvKdIHkWONCjH5551+whc6qvGCyWDJ/O2K6sllaqCWb6+0Ze+df4ntF4UWVz5VhKEAVoUaZUi1sqgumn5yakqWlmyyxZXBOA0jSqEvVxJwdpMyleUYlqgcZhZVpUWLvpbIupS5QoLLpF9WmOmOXTcqlZoW2zChsz7KX1K5RRLpEZ+K362vxJLNSDZL2gcwGCfe44D4uj8++8eZh8m+Ons4Gr/Wn+LV+jJPZm6j/2MPJHt7Hrxjv4lfuj3mc8HMuxoKHfCZ4NCXi/Z7wxhExXshRfUe5oOkBE06IOYyJfGJ8yGwoFPRc2c+7soHg0uDBPd7jlbFc+LvypyYaGaHgi9QsMvV4u6NpwTHt9BzTTlSPhqRrJ8x34wOOSNQjN166cejGwI03EB9MRTjkMVSGQxF6DfJEiNxAo0iQJkJwF0QHSHqFZZ4fCo8IH0IQ5Y2hkfB4IrwASwgjtxchOeEIz3uC9IQnsOgUBVx8gLVhi5GTTsbhXk6S4TByBm3OADmDNmeIeDonhxEftvEwf0dD1MZH0EAH6LAPPALG5v5053bhxrEbQ3dWEb1sg0HiQ+/fH+j9r5je/Lbn3GmTywwOaO8vtCmUObhXhTWKwwy81NljWZkntCIeOysJxzUtoENlWm/Idh0yXRXaqJNTRKrl6lT8XJtlL/uLzLIOUf5VSYg8pJr3skNZk3bunTM6TC7tukPMpUXPLtfpppsJh9IVYGVXonyWvWr5fs9vA77lA77Q+YYPkhH9ZVCzmcb1uag/UIvYdyVR/45ucxvXd9RsEo4m4MyDhsAFrGFW85+9YCTYbviF1lw1SeBUvFO0iNBFQ3pD4Lumx4wBPwP2m0T9MU7qB8Ep13uXgCDP9RfsodFH99jBHLtM+ME5NTNtK20rUmc4d9vYTfQ3g6jRXjfBRjehvu52Y6S77T43TaL/VfR09tY8J++H/gcOm/OP9sOmvf1rH9i2XtTmpB1Bn3Ak2JPOa/kj84E/shkVPHYa2BNmA9v3G6hjy4E8ch24fzAeZe17j1T17UeljhxIpQ5NmMwGDn0H",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "351642"
+    },
+    "B": {
+      "row": 6,
+      "digits": "546231"
+    }
+  },
+  "source": {
+    "booklet": "SM_202402_IB",
+    "date": "2024-03-08"
+  }
+}

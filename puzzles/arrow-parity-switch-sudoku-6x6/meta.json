@@ -1,0 +1,29 @@
+{
+  "slug": "arrow-parity-switch-sudoku-6x6",
+  "name": "Arrow Parity Switch Sudoku 6x6",
+  "variant": "Arrow Parity Switch Sudoku",
+  "size": "6x6",
+  "variant_key": "arrowparityswitch",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. The digit in each circled cell is the sum of digits along the path of its arrow. Digits can repeat along an arrow. Adjacent digits along an arrow (including the circle) must have different parity (odd/even).",
+  "tags": [
+    "line",
+    "math",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/fd9-zbx-5dv",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=rVR/b+I4EP2fT2FZWmlXa3XjAAmJdH9Q2u51r2XptlWvRKhKIUC6SczlB6Wpdj/7PttBJUB7d7pTiBm/GT/POH6TFRPxvWA2nrbBDMbxtAxDvZb6adRgV2EeBS7ppql4JAM/DfMncvkY5uM5uVQkxFpZ5Hjlx4soYN0in4vUJWfnp4wNIn8cEJ9MwlmYk2kqYsJJLohFwgR/gQ+OIF6AcBxEEUCSzwMyS8MJyQRsP9cxer2/WAR+mpFg5Y/z6ImIBORYo0KQ3DuzR8YiKuKE+MmEmKsmEUUehUkwIfdidUDemUf4XWELTbheOw7TcYQgnUSmksiKmIipDsyIH4lkpvCFn8+lQ6HySA7IkY4Z+wlJA6SITFU45lVEd/KAg0jyOt3aT96HyTgqJmG1hU7nA4mLLCdzfynTnU6DVBIs9Pm/F5PJp2AZJB8O2NeTEzb1oyxgX27nZz3RfTzq/rns5MMh/2wUp8bNw8nDx2/xH6dhM+Un/c7gfHAemrPu773DC+v4ozUosus8WF7E/PDheng1HdzMHPPpuD9slcOvRvvLcPpp2b3+reHJy4B31PAop4yaeDkd/aT6KtGfCnZGjefym/tc3rne6Acrr1/Mzot56T5j7LvP1GxT16OHlLUYteiI0aYCui9ApyUB7MbVfljH1erb9WqbUXWOd5e4eTll5pqlvePAshO12FTjFbJhZdP1vFZHXnnbZB2s9lqctTmzTGY1MXOAwmeMEHukVhhqbKvxTDEdIxkOEt52qGsi0bbDuG1o28a5dbi2OxCaY2obxKbRVDb+mclRqcQtm3GrU9ngtCpOa4vTrjhtcNoVJ0rgtubkHcQ7VbyDeKeKd+o5cKeKd5qwqxycFmwcooniblSJPTW21Gip0m35MRsNr2mp9qGf/2DLm1W1lL5IYz/CDavmPZEmQboxhxjSgOKy0UxEd1mRTqGwO9UaqKvlsOmpYUkR34NsE4qEWMhOsYdh7aqB4SwRabDXJcFgMnuNSrr2UN2LdLKV06MfRfVa/ip8FL0J6V5Rg/I0rM2VBGpIjB5WA+79HD0+m4eLOhMOuZ5A7tdT9L+jH9W5X47jR4OuaIOORbyguCQMN002B8ctL1j5GZre6CKsvEB3OHfLvmwOHoXaoeK4iPIQLV1g1wqD3lQzaMM81hxQLK6o9Eurp0FuwO7DttBJYN7C3O4S5cD1yiajcvtDRSBNGoslStDpyTkKuEeRHt04JobGsG581YayuXRVEWvHPykFK0G1LkWauhRpbZdS1SpL0d/97kwTyTqu/qc6nNEP/eGMf9XIN9vya1327f75t41mVYldpG/o/cW5De9RPdA3hL/h3Ye/ovEN7za+I2iZ7K6mge6RNdBtZQPaFTfAHX0De0XiknVb5TKrbaHLrXa0LrfalLs3aijrFw==",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "142356"
+    },
+    "B": {
+      "column": 1,
+      "digits": "136542"
+    }
+  },
+  "source": {
+    "booklet": "SM_202603_IB",
+    "date": "2026-03-27"
+  }
+}

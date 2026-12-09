@@ -1,0 +1,27 @@
+{
+  "slug": "trio-sudoku-6x6",
+  "name": "Trio Sudoku 6x6",
+  "variant": "Trio Sudoku",
+  "size": "6x6",
+  "variant_key": "trio",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Cells with circles contain the digits 1 and 2. Cells with squares contain the digits 3 and 4.",
+  "tags": [
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/gt2-qra-tc3",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVXvb9s2EP3uv4Ig0E8lOv22JGAfHCfp0iWu0yTIYsMIGFuxlUqiJ1GJoyD923s8ybMkK926YbBNPz3eHe9IvlOWL8TXnPXhY2tMYzp8LE3Dn4PfktXYZSijwCeXaSjIBXoRZ+OQow2P11HABrlcidQnp2cnjI0jPg8IJ4twGUpyn4qY6EQK4pAwgb+Az1ckiNfymcyDKAKSyFVAlmm4IJkAzGVpU/rz9TrgaUaCDZ/L6JmIBIKDD5qk4umdMSRzEeVxQniyIMbGJCKXUZgEC3InNh/IO+MQvkNYKiNPoVyReZjOoyADr0TyanVcK4M8MQY61TyyP3OednuY6GF9aDosQh6LZNHpYaOHozzY5+Njds+jLGCfblanQzF4Ohz88ejKyUT/qOUn2vXD8cP7L/HvJ6GZ6scjd3w2PguN5eC34cG5c/TeGefZlQwez2P94OFqcnk/vl56xvPRaGIVk8+a/Wly/8vj4OrX3lSdIfxmvSnVKaMG/HQ6+0bLG0C/Ie3Nei/FF/+luPWns1dWXO2gu4MX/guMI/+Fmhr1p/SAMotRh84YNR1FQCQdwzNquYqA1baEgy5mjUCLwS5G31CEtbNwLUXYO8LDVZwtAcnomNLNNqU+ozyFq3F7AZdSgp1KrQ8TLqPVydyeVrTXSVt6SZcH/xdbxWix3SHszhBYrt2Rn1NFKS/n1rxfBWmxZldot9PW7ba191nYwWPcRwPHSzhtVpg4HuKo4WjjeIo2R7DjuuUy3YbsDTgN22N6H45A4T7cOJWTwi50Fg8OVmHPYIYGWQGGf2bocL6Kd/pMV9uDGGKqHUHciqn2BDHEVJcFsQG4jKm7YO9V9h7Ye5W918xB9yp7zwRc5eBZgGFvDCjuGksc4mjh6GDpfSWDXm9qOtgvy89/wEqTVUsdiTTmEWizeh6KNAnS2nOQyDSgIFOaieg2y9N7aLW32BqpXzaS+kyDS/L4DoLVqUiIteqUHRG2Uw0yXCYiDTqnFBkslm+FUlMdoe5Eumjl9MSjqFkL3tEGVV7xBiXTsPGMAmswMZerBnHHJbzUslW4bkaCTW4mIHkzRf6Vt1aLd9vx2qMb2qNzEa8pXBIGN021Vc8vBqz4WLbHbf9lxTn01TO/uFFtdUpLccZ5JEN4pQlYteJAb+hoADzawWucV2hY9V0N8KjqsABvADb6QTH2p8Ulo2rtA/RWkMbiEfIvc1PPkP0dVDiltT1iJkxU74tqNdUzBljBduIf1gGhtnUoWNahULuOqtD/tw5v9lqemv5T77/6i+ffNc+/7TKbSuki/YHYd5NtukPywP5A9bXZLv4Ngddm2/yemlWy+4IGtkPTwLZlDdS+soHcEzdwb+hbRW1LXGXVVrlaak/oaqm61qezHqLv",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "261435"
+    },
+    "B": {
+      "column": 6,
+      "digits": "312546"
+    }
+  },
+  "source": {
+    "booklet": "SM_202601_IB",
+    "date": "2026-01-31"
+  }
+}

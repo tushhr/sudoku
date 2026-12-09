@@ -1,0 +1,27 @@
+{
+  "slug": "odd-sudoku-6x6",
+  "name": "Odd Sudoku 6x6",
+  "variant": "Odd Sudoku",
+  "size": "6x6",
+  "variant_key": "odd",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Cells with shaded circles contain odd digits.",
+  "tags": [
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/q06-zjk-360",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVVrb5tIFP3uXzEaqd9GlXkYDN9SN1mtlKbdTVZVZVnR2JAYFRgv4I1LlP72nnvBsXlUq30Ie3w43Lmv4VyX+8h83SsflzNXU2XhcqYuf70pfY7XXVKlcSg+RpG45U3CO3ji8qCzXRqri321NUUorj/8qtSnVG9ioUWUPCaVeChMJixRGeGJJMdPrDdbEWe76pvYxGkKUlTbWDwWSSRKA6yrxqbZr3e7WBeliA96U6XfhMnhHHvYpDBPb+yF2Jh0n+VC55GwD44w+ypN8jgSa3N4+8Z+j88CkUrxlFRbUW51hGebpNikcYm9eaXhz6Ayjli+VR+vrtSDTst4srS4K9PVZCktqaSNryVX32XTOfmd6WA1ea5/D5/r+3C5elH1Hyc4P8Hb8BnrTfgsnakMl/KdVK6Snlwp6cyIuDgRrk+EKxGb4ik5s4hA+FciIALBj4THTs+2eLzFORFztvDOCLe3JbD7hNPzEfCWVx8oyOKyvhzL8pXUBc7l/hZvRAW7Y3mzsQdzPHCUbA7j/rphXfIzZEdtZ6O2M6pjwPrUkCFLJQ7Y+ajtfNyWyuuxaMkVN8bm9Q6vgKodXt/zOuV1xus121yihZY7VxYdrY32zgJl+aiPsI/XkHIiPIdM6aQIB7ayp8gKGL/KtnA+xHu+sjx0jDF8eq1Pr+eTesIYPv3Wp28DNz6tOeyD1j6AfdDaB90cLHpRGDvAbQ6BC4ze2CjuM5e44NXl1ePSfdLGZLJ0PB4+zfUfMAm1HVA3psh0CsG29wtT5HFxdh/nVRFLaFeWJr0v98UDBpcMWfmKuXyfrbHlnEqN2dF06ZDJY26KePQRkXH0OGa/NkXU8/6k07RDlH/uNZI8p5rXrENVRdK5Z6F1mExX2w6x1hUmerlNdl1PaEo3gUp3U9RfdS9adqr5ZSIPciI3JttJHCpOxKXZGIT1hap/aQbWcYiq+jcMxw9hfUOzcSlZTNACG9mAlyf4mZ8TWrRTbwp804wiF/ALYH+81J/CZX2nJIV6xw4Iysz8hXSbVOgeya5R0FKetaR50g75NiJp+oIzPj4Yyds55U2wyZtQP++2MMq7M03+36SD1UtzJNY/+oc6H+v/bpL9reQPrexMMao80CPiAzsqspYf6Az8QFEUcCgqsCO6AtuXFqihukAOBAbuJxojr32ZUVZ9pVGogdgo1LnelqsJox8=",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "521436"
+    },
+    "B": {
+      "column": 6,
+      "digits": "615432"
+    }
+  },
+  "source": {
+    "booklet": "ASC_SudokuPages_Juniors",
+    "date": "2025-01-14"
+  }
+}

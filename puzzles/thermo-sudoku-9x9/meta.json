@@ -1,0 +1,28 @@
+{
+  "slug": "thermo-sudoku-9x9",
+  "name": "Thermo Sudoku 9x9",
+  "variant": "Thermo Sudoku",
+  "size": "9x9",
+  "variant_key": "thermo",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Digits along each thermometer are strictly increasing from its bulb to each of its ends.",
+  "tags": [
+    "line",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/0mx-rzd-vxx",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVhj5s4EP2eX2FZ6jerwpjgwLftbvd00navd7unqkLRiiTeBBVwDsg1ZbX97X1jiAJJTr0vJ50S8PDweN6Mmed6t7JfdkJ69A+mAiN+QTR1lz8L3eX1v8esyU3MHjemKix7cL4s2kfM7NNimxtxtWs2torZ3YdfhfiYp0vDUrbK1lnDnitbMMkayyKWlRhMutwwU2ybb2xp8hwgazaGratsxWoLO226OZ1/ut2atKop1LLJvzFbYnH4uCmV/frGv2ZLm++KkqXliqm9YnbX5FlpVmxh92/ZG/8G/xtarGZpbst154ugyKYwjalYWhlWN1XmImTlsjJpnWGiI09+i12+oBycp312mClX9VssLX67vRXPaV6bSSJdJb35JOGSC+7jknz+nXf15t8dHM0nL+0f8Uv7FCfzV9H+eTQf4hfc7+MXrqY8Tvg7LgLBQz4XPAgJgLt0awo+VQQERyAMCNBHQPsEXB3X0BEB6jgjcjNA8wBITxIyHSLOaThHzk4iS+W8wgHS0R0iU326Tkc4OiDIXLr8Px/y14KnFTb56QGfV4N5h6SmZy/gduucfXd/jJNEByKUIvSF1iLC9+0FuNRcJNLzhZShkAq7FQD1I0IVkCDCNcMbhRmwPWCedj4zEQVi5okwFDM5n4tWYc9Ee+PunrtP3f3OMXiPJHw/En6AffLxLQRK+FQDsqda+Bo1I1tLNBuyJXuG5otQb7KjSCjZ+WIUyu98MQoVdL4YhZr2vspHLFTdxUIDh15nhx5iodIuVoBY2D0XayaUh2LSOiiIkp0vRqFU54sRsTpfjIjV+4YzrN/zDJGj7mNpijXIizbL2eCm+zpo1GHIR/f8NXLXPX8N/rrPFwqlZJ+vRL6y5yyJ86A+sucpwVN2a2Ic5yUPa6KG9BU7G3WQlAs27ZPbumt3D3B/nUwSyCOJ4/CHj+L/hJDc9Kp8b6sizSE7/fO1rUpTDZ5N2VSGQ4F4bfOnelc9Q6157PRLOKzcFQu4DKHc2i1J6gjM1qWtzMVXBJrV+tL8ha1WJ6t/TfN8BNR/7aDII2iZVct8DEGvR89OEEZIkTabEbBIG5xk9SbbjldCUcYEmnRMMf2SnkQrjjm/TvieT/jSFls+SdyRSQofxe2VaH/pRPtwFIj2d6j9h/hwIpDkJ9wpG3TDTfVhvj+an9x7sq57/fdg33fiGsD8DPNUJduPcdI+Ck4B37kFyOSF/RukO0L0DMoLpJXwQWG6Nz29PiKp69XPeENZD7zJ7HiTdcrbHYEd725bn+7+A9LRHN1LG+P9/LQdnjznB8m/kfoL2iHa0M3RFGyy7zvOVhebDvCFvgN6sb96/KzFgJ81EwU87yegF1oK6GlXATpvLIBnvQXsH9qLVj3tMGJ12mQU6qzPKNSw1ZL5Dw==",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "825164379"
+    },
+    "B": {
+      "column": 5,
+      "digits": "326715498"
+    }
+  },
+  "source": {
+    "booklet": "SM_202501_IB",
+    "date": "2025-02-14"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "xv-sudoku-9x9",
+  "name": "XV Sudoku 9x9",
+  "variant": "XV Sudoku",
+  "size": "9x9",
+  "variant_key": "xv",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Adjacent cells with digits summing to 5 are marked by V. Adjacent cells with digits summing to 10 are marked by X. All possible V and X are marked.",
+  "tags": [
+    "converse",
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/y11-fcy-x3s",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVVRb9s2EH7Xrxj4zAeRlERJb0nW7KXr1jlDUAiGITtuY0S2MlluChnJb+93RxmmJBfDBgwYZJGfP/F435G84/7wUD8dpArpZ1KJHk+kUn51mvAbMh/Ku01brfOf5NWhfawbACl/u72Vn8tqvw4KGoF3HhRCCSk0XiXmb93srRBCqnlw7P7Ij90iL+avsvvzDNMznOVHtB/yozBW5IW4FjKSIhFzNCERGWbieUFoIlKPiIiIPSIhAkJOhI1HJjYdjUjZS+QRPMfVWUfKJojwNCJjk8QjzGhSpTgYn9FsZHyGw/HUK8NjPLXKTMdwRP48Ea+CF4GKOARPsYo4Bk+yise+EsNW34RMJDwyw1F8PTPWzTNgsoEVNlPxln46bamVomya+mUxwxFq6Vz0axxPPsDslo01t3c4IrIz3P7MbchtzO17HvMObrTOpI6wBxqHMDJSx/BLOLZSW+WwVTjZWDvCaSx1Bt2Es0wa5WzRS6OdLXppImeLXpq4tzUaviCffSFb6JQSTkL4wk6wrwi+sFLsK5UmxC7SPKGGL2eLXhrab8IGqUi7yL4i+OptE2Rk0utMEKPtfVny5cVl3fzogft1sFgHXw9lAmPEbnv9FvptHy+VA9XHqxCv6jUr0uytj+p1KuhUbk70w7jo9DPGGioXC3pgigWbds9bd8NtxG3CW2qpJgRBEcVclfwn+X8xqHkob2JfV4v9oflcrtYi56oomdsdtst1M6Cqun6uNrvhuM2XXd2sL34icv3w5dL4Zd08jGZ/KatqQOz/OpTN0Hi1aVbVkGqbzeA/5+OA2Zbt44BYli3uhP3j5nk403rXDgW05VBi+VSOvG3PMb8GKCGBWNXbZxEUBhdLRtdHlncfZfeLK2anC0Z2H3F//Jp3M7o+3FVD5YAHacB3Z3jP3wnd9BUxBP7QY8BPgG5hFu8d83tedHdSkJ9rtiYotvVXaHU66D+ULhFNIbz1cF/cDXsqwFTTrn4s15zlEnRyCV2QS1H8x3Kz+avbifAf3d1+0f93Nfxvi8K3Ptvq5mLCgb6Qc2Av5lbPT9IL/CSRyOE0l8BeSCew44wCNU0qkJO8AveD1KJZx9lFqsYJRq4mOUau/DRD2WL0HQ==",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "315687294"
+    },
+    "B": {
+      "column": 7,
+      "digits": "879261354"
+    }
+  },
+  "source": {
+    "booklet": "ISC2026IBv2",
+    "date": "2026-08-15"
+  }
+}

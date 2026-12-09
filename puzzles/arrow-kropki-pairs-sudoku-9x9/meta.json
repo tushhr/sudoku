@@ -1,0 +1,31 @@
+{
+  "slug": "arrow-kropki-pairs-sudoku-9x9",
+  "name": "Arrow & Kropki Pairs Sudoku 9x9",
+  "variant": "Arrow & Kropki Pairs Sudoku",
+  "size": "9x9",
+  "variant_key": "arrowkropkipairs",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. The digit in each circled cell is the sum of digits along the path of its arrow. Digits can repeat within an arrow shape. Adjacent cells marked with a white circle contain consecutive digits. Adjacent cells marked with a black circle contains digits where one digit is double of the other digit. The circle between 1 and 2 can be of either colour. All possible circles are not marked.",
+  "tags": [
+    "consecutive",
+    "hybrid",
+    "line",
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/sy4-ijk-l8q",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=zVZbb9s4E333ryAEdF9KZCXqYsnAPji3btskdZsE/RrDCGRbiZVIoleX2HXQ/vaeoehYdpTst8A+LGzLw0POmQs5QxXVVN5X3DJ5wB2Xm9zCxwlcDEzu2Z76mQo3+UVcJlGP9fNcLthv7GMu5/cxG4RxXrBzRcSCZcCOlmE6TyLer8qZzHvs5PQ954MknEQsZNP4Ni7ZTS5TZrFSsoDFGf6icDJjUTovv7NJlCQAWTmL2G0eT1khIYdlvabWD+fzKITVaBlOyuQ7kxnIoaOWwLs34oBNZFKlGQuzKbOXNpNVmcRZNGVjudxjb8QhvhcwUROudSdxPkmwqHaiUE4UVcrkTb2wYGEis1uFz8NyRhMKpZzsscN6zSTMWB7BRXiqlmNcr6jt9qd3yEZWKjMFS8P8HjYXMfhCtpjFZaQdQRBZGcI5/BfRpCrjB+1xscdeZRkj3/c7LMU6hsUsyiMk7Sl6zMhqjJUIh0KTeOT15B6jLGmicVQuoijD1lFahQp0rLQimIUKki6rHL4hfXNZFDGR1sqUpIhlstSeUi74p+NjfhMmRcQ/fJudHMj+4rD/vwe/vLqy3pnVe/Pr3fHd2y/px/exnVvHZ/7gdHAai9v+nwf7n72jt96gKi7L6OFzau3fXV5d3Ay+3gbi+9HZlbO6+mS6H65ufn/oX/7RGeozPOoMDcvghsDPMkY/jboAjJ8KDkadx9WX3uPqujcc/eCry43ob8Tz3iOeZ71HwxVGb2gEBpiJjRuuTYDbAAIC7A3gmQTA1hroKo6+wR1MEuArlQZpoFTg8ROgVLwGoMx2N4BlKp39DasllFLDE0s80xK7pi1b8TytQdyWiv4boleeu9xQJ/v6HLVeGlw8WW+bcSwLMz436iNxfX6+xskX0YI7L6x323Hlbxvebed3XuBxyc+W9Wo/W9Z7XjvuU45aeAKy24aTny08AdndXY99OFa7IdTzAseTr+zecGgL7nS5Z4340HbQztHFSfS4a3HPhWgJ9Hnb5ZZr0sgKMLK55fhq1MUI8443At+hYjXV01XPE2XtCCdAmBYXtBXwDP9c0AEiWQRcONhSkh2bCxdhkex2uegitSR3oetrXR+6FCLJQcBtOg6Q8c9toXVNB7Z8bcvnwkZqSUawwkH6lS2PC6owkj0TtnB8lC3o+lrX97lt1rr4h61aF//cpuOjeKDraD8d+OloWw7ZasTlaH4H/HSUlIxYmv442n/siHC0Dw78d3S8Pjh9zemD09ecPvncyI+vOX1w+prTB2cjLkG9Q8nIP7UNlU/EElAs2LSvausO1NNRT09taZc6W6czpG3f+Xj/LYQauH7XOJN5GiZo5Hp8IPMsyhtj3I15ZKCnG4VMrosqv8F9ea3eGYxefes0Z7awrErHIGtCiZRzeoVoYVhPbYHxbSbzqHWKwGh6+xIVTbVQjWU+3fFpESbJdix/Vbhmt6C6Z2xBZR5vjVWj3kJSvNxsAeOwxNtfMYvn20xI8rYDZbjtYngf7lhLN+n40TGWRseYyHRu4PhxQTv8uAp6qz5fvatvyvVlzVefcQmf9lZndAcPDVxKaI1plZQxvXbAqsbQodR9iU6HNqU40ERx+GmepAN9BaP54R5XV6kD8RvE3StrNegNVzY3yPy+IiDRSOUDQqjdozECGCPIodFIE0fTXb9faIPUsvsqiPXE/xMKNEG1DoXEOhSSdkPRsVIo+q44qYkojot/KY5g9KPeOPMfvS813x5eurtev3H+toUtdbHL/JV630zuwi1VD/SVwm/MtuEv1Hhjdhd/VtDk7POaBtpS1kB3KxvQ8+IG+Ky+gb1Q4sS6W+Xk1W6hk6lntU6mmuU+HHWU9As=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "267319584"
+    },
+    "B": {
+      "row": 6,
+      "digits": "831754962"
+    }
+  },
+  "source": {
+    "booklet": "SM_202603_IB",
+    "date": "2026-03-27"
+  }
+}

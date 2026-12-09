@@ -1,0 +1,29 @@
+{
+  "slug": "position-sums-sudoku-6x6",
+  "name": "Position Sums Sudoku 6x6",
+  "variant": "Position Sums Sudoku",
+  "size": "6x6",
+  "variant_key": "positionsums",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Digits in the first and second cell from the top and from the left are A and B for that column/row. There are two sets of clues outside the grid: The ones closest to the grid give the sum of A and B. The ones further out give the sum of the digits in the Ath and Bth positions in that direction.",
+  "tags": [
+    "math",
+    "outside",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/bue-1a9-o6z",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVZtb9s2EP7uX0EQ6KcSnUhZr9/StB0GtFm2ZigKwQgUWU6ESqanl9Z10P72PkdStmVn2FBgsE0+Ot7LcxTv6G5Y6k+DSPDxY+EJiY8fe+YXz+nruc9N1ddlyq51V/WVXrP3Q9NhIHMWbkP2eps3m7oUF0P/oNuUvX33mxDXdV6ULGfL6r7q2arVDZOs1yxk1RpTmRcPrGw2/VdWlHUNIesfSnbfVkvWaeC8tzrWPt9syrztWLnNi77+yvQazmFjVFr95Zm6ZIWuh2bN8vWSqa3P9NDX1bpcsju9fcGeqVf4viJn3RhsVbUdXEO/KwuNyTAxVGm51xuzuBfU5QrqbckujPwlW+nWMrWhfwGRF+zmoYQKqfVfNDwjnl6xoh5KgKHvqiVWXKopOEEf6WCxqHVXghB2Z78V99Vnq90NDblxkU0+e8PV0EKlJe9nBgTNFu6zvugfrBPMG/dK3SIyWVZtWZDoBRO/v3kjVnndlbPMxzHAbzHLuOSCK/wkX3zn9hDx70acLGaPuz/Tx91tmi2+id1fBxgf4Pv0kc99nvqCz+d2CuwU2imyU2ynxEyBVQmtMJZmSqy59KyFVJ6dffKOSFeI5MMw4y+5mMOaL+BQkQCb8BwbwHHmeWDE8JFx3wiQGaRgA73nMB11AkTPeHLQCREw4/MjgXEeHwmMyZFb4pzB3UFgCB45lRIpI/KBsklsqqNO6UrfWOEt7CXzKTtsiEwfMX4ctyUSPG9xZm/fo2x76O2jB2crsHtjrJUZb/Auxc434yszemYMzPjW6LxGHKVioeZ4XQqHZi6FCpA/4WAuVIgkCIeRUDHIEkbzUQneH+HEF76H12D0yRa7a7ACdjqBP/VJB8XgAHi0DYFdrAixIrwUg8EtQroGJ1MOdMQMRtzYxY0RN3ZxY3RNz8kj+I+dnxB8ojEu/IRO30fcwPlX4Ok7PhL+leNPWDqfErGks5XwKUcd2EqXo0SO0sWS4CBHn4glXY4e6Vgsk0jIZMQxsOWMWSjPcfPA2XO5e+Az5uiBj+f4eODjOT4e+HiWD/lX0vmR8KOcvoK+73j64Ek1bc4D4lLFmH2D/8jlFYFz7PjHMfbZ8sF82HMf3Kh9jLGk1aG8LMYB/GCO4aUZ52YMzfGMqBHNZllkLz37wX78LKau6K7DK902eY3u6J4vdbsu26Pnct23JUej5J2ub7uhXeGa5Klps8LI1kNzB5NjUa31hu6yibC6X+u2fHKJhOXy/in9O90uT7x/yet6Iuj+HnB9TURF1Rb1VNS31eTZNIyJpMnRYY8Fd3mPfxLdQ7WZesKmTAn0+ZRi/ik/idYccv4241s+44VuNtzeVAFdREm6uxC7X21THG8ssfsDN9G7dHdFF1HGufBNvzJKCvD1AX4w64QuXWf1gK+AQ/RmwI+Apw10d51muxvBKdRL44Agb/Rn0LVU6Blk75BQxo+2xK64G9VFpL57YRiPCyNviuV4UwqON0HLm9Apb5cY8bYv9Pbt/0A6WXyzr8T7j38H7FV9fD/93G3zryW/dWWn2ycrD+Inig/SJ4vMyc/qDPKziqKA50UF6RN1BelpaUF0Xl0QnhUYZP9QY+T1tMyI1WmlUaizYqNQx/WWLWYG/QA=",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "614523"
+    },
+    "B": {
+      "column": 5,
+      "digits": "543621"
+    }
+  },
+  "source": {
+    "booklet": "SM_202404_IB",
+    "date": "2024-05-17"
+  }
+}

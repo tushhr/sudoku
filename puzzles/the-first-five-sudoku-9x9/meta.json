@@ -1,0 +1,28 @@
+{
+  "slug": "the-first-five-sudoku-9x9",
+  "name": "The First Five Sudoku 9x9",
+  "variant": "The First Five Sudoku",
+  "size": "9x9",
+  "variant_key": "thefirstfive",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each digit outside the grid appears within the first five cells in the corresponding direction.",
+  "tags": [
+    "outside",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/et9-zzj-n1l",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zZbfb+JGEMff+Suqfd4Hr9frX2/JNenL9docqaLIQsgQckFncGpM72SU/O33ndklXmOiqpUqVYA9fJhfO7szZrd/qL/upVL01qkMJCQZmZg/SoX8IRrgdbtuq1X+k7zYt091A0HK366v5WNZ7VaTgizxmk0KoYQUIT5KzF676WshBPFD9zk/dPO8mL3I7o9eTHtxmh9w/ZQfhI5EXohQw1KKWMyk0IYIeE9iIpHxSELExB5JicSJRzIiSdqTKCCSIesjiUOO5QHrmAFWJUXCGp5JwhpenFT1Ptgk1ZyuB9jE85Gx0wshoyPgNaOUR5OMk7frY6ACdmJV2EYFrGPdWh3FbmxujnjrsVbh6ZIVik9l8aw0L8lWzhG28mqp3Bb4hPPx1q2wZcPSqGi0Cltx37OtsM3HEltRr4DKltS3Sjn6ZV9ThY1+ywcEB07xsbvHseMdMFKUTVN/m09xzFs6u0c/evQL7K7ZOuTrLc6x7DRff+ZrwFfD14+sc4U4YRzIMEEZQnRKYmSY4QySnAVSB5bjLnVoOe5SUweQrMGN4wY8djwGTx1Pwen0kM9YIxb6gGOliIWycSyNWJbjjliW445YjmMoaOO4AY8dj8Gp/BwLPDv6CeHT8YD8o49ZjobrCtC7LMeQsWksJ8N86CCznEmt3LoU1qWwgSRH0I+cfgT9yOlH0PfrY5y+wYwz2GCWkae/LuPyNMjTuDwN1ZnyxKbd8dZ94GvE15i3NKHBNZkUiO8G4Nsr+X8RDGbMYLGrq/lu3zyWy5XIeXRLZtv9ZrFqBqiq6+dqvR3qrb9s62Z19ieCq4cv5/QXdfNw4v1bWVUDsPtzXzZD4+W6WVZD1DbrwXfuxwHZlO3TACzKFg+u3dP6eehptW2HCbTlMMXya3kSbdOv+WUivouJWNabZzHBZAhkRs+4LO9uZPeLnUvHp6DsbvCQ+zXvpvSMs89DGgesFEK86sU7/p2kD264BZA/ORniPURbmPlHS37Pi+5WCopzydYkik39F3K1edB3ZLrAagrh1cP+Yv8GHGcpzbSL99PVfbok2nRJOpMureI/TjebvdidCP7RHwx/6v+7Gf63Q+G767a6OdtwwGd6DvRsbzk+ai/wUSNRwHEvgZ5pJ9DTjgIaNxXgqK/A3mkt8nraXZTVaYNRqFGPUSi/zTC2WPoB",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "472598613"
+    },
+    "B": {
+      "column": 7,
+      "digits": "378654219"
+    }
+  },
+  "source": {
+    "booklet": "ISC2024IB",
+    "date": "2024-08-11"
+  }
+}

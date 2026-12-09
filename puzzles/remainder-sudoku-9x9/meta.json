@@ -1,0 +1,28 @@
+{
+  "slug": "remainder-sudoku-9x9",
+  "name": "Remainder Sudoku 9x9",
+  "variant": "Remainder Sudoku",
+  "size": "9x9",
+  "variant_key": "remainder",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each digit between adjacent cells is the remainder of the digits in those two cells when the larger number is divided by the smaller number.",
+  "tags": [
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/t2c-qux-swo",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVbvb9s2E/7uv4Ig0G9EoZ+05G9pmg0D2qxrMhSFYQSyrcR6K5ueJDeug/Rv73MnxqYkD8UGDHghmzo94t09d9TxWO+W5stO+Z5KVZgoT/m4Ij/Bg6d0qPnv2eu2aMp8Ij7m66zYLPNK3LC2SPepuNpn622Zq4tdszLVRLx7/5tSH8pskYtMLIuHohH3lVkLXzRGpKLY4JZni5XI19vmm1jkZQlQNKtcPFTFUtQGcta0c1r9bLvNs6oW+T5bNOU3YTYwDh2eUpnHV8GlWJhyt96IbLMU4T4UZteUxSZfirnZvxavgrf4XZ0szvPmMc8xffk/EN00TKMWRc08qmOc5p4BVsJromnqXDSPxmo8rmCFppRZ9QCFzW49xw2GlsXXYkkEvvH7ep2V5XHCa9BRv1+r+6ys89GUcuwrbzaaSl8qGeDvy9l32S6S/M5wOhs9HT5Ong53k+nsWR3+PInJSbyZPGG8njzJSMvJVEYSlsmaklFKQHgC4oAAeDsCCQEXUkVKagISBpwZqU+AdoCIgOQE+AHrvDkZ8UOPEIRwnBOGhIxdpM82TGOrpUGM+Xus5TlIMESYDxifELaDsE/IeIBwalxfR84nhEPvIGzHRaIB55i1XD7xyzIcEc1abhSas+FqafbVmTPgPGZf7pwxr3AHGWQsZcSxE3tsx2EYj9m7wyces3fHTpxwxjrIwE7CfFxfCa8X1v2ItHw6SD8b2uvz0X7fuw77WdUhf5mOZa3Zl2unzbzDULexu0gbqROXTjgbrp22UDpIfy10G2kH4Wx0EOZzRFDbPlf4Z1Q4l2usZFZhE7y7wfbboH6ONTh8A71fWDvg8RZbhjqEPL7l0eMx5vEdz7mCn8DzVeAjnQH2Jj9WAZULyUGqgghBkByFKoiRKpLjsQroYyR5DN3E6ibQTa1uir7jt7q4q5CKknAvgi/QZ1+JCkKkjeQwgC8kg31pFWgsAsnagy+kjX1Bl7Ys9oVW5rW6uMNXq4u7Cqm42Q50I8szAs/I+orIlxNXZO1HsE8lzjJicflEln+E2CPLIQJ/2nWZD2wm1mYCm/Ths0ycnfwk1mYCm4m1mcCmE1dAnxvLyH9qY0kRC310ARbtEy/dJY8Rj5qXdEw9YjSahtTsu5f+/0KoFdpDxrWp0DvREu3zpak2eeU8o39XuUR3lLUp7+pddY+eLifcWxVjbdPtQKUxWzohdMDiYWOq/OwrAvPlw7n5c1PhrNB58Yhm3wHqv3YZSLrQoqgWZRdqqqLzzOXbQdZZs+oA86zB2axeFduuJSSlS6DJuhSzL1nP2/oU8/NI7uVILsx6K/G54HgS0+kjnRwu1OHXdjt8Oaaowx84fryfvJxW6AwylbwRYQ/hqQHEKysS/IknEHppDwYe5GvIMTY6iJ8h9ne1w4fJ9HCrJHl8wwZIlGvzFaxbRvQMznPENZVOZto3lp/1SJvhxc+IhyfiJLa8SerztkES73Zd7979B6TT2XO7Mt4/Ogq6TePftYCf7il7W32mOluAgM/UINCztWbxQbkBHxQWORzWFtAz5QW0X2GAhkUGcFBnwP6m1Mhqv9qIVb/gyNWg5siVW3bT2YilHw==",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "196852473"
+    },
+    "B": {
+      "row": 8,
+      "digits": "913278546"
+    }
+  },
+  "source": {
+    "booklet": "SM_202303_IB",
+    "date": "2023-03-03"
+  }
+}

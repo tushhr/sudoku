@@ -1,0 +1,28 @@
+{
+  "slug": "no-touch-sudoku-9x9",
+  "name": "No Touch Sudoku 9x9",
+  "variant": "No Touch Sudoku",
+  "size": "9x9",
+  "variant_key": "notouch",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Diagonally touching cells must not contain the same digit.",
+  "tags": [
+    "classiclookalike",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/o2n-1dw-npk",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVdb9u4En33ryAI9I0oRH1Ylt7SfCwWaLPdTS6KwjACxlYcoZLoleSt6yD97T0zUmJK9kWxCyywsEWOjjicMzOcYbNd2S9bpT36h57CjF8IiR5/NuWnwz11m7dFloprK27tdvkoblhbJLtEXO5MuSkydbZtH22divcfflXqY2GWmTBila/zVjzUthRatFYkIq8wZQZ7ZOWm/SaWWVEAFO1jJtZ1vhKNhWzabk2nbzabzNSNyHZm2RbfhK2wOXR4SW2/vvHPxdIW27ISplqJYBcIu22LvMpW4t7u3oo3/gX+F7lZ28oU2KElL/JqzeYbUW6bVlS2xS5Va3o2jSmzjsBb9dvVlXowRZNN5hQOPIvJXGqppI9Hy8V32QVUfmc4WUye9n+kT/u7dL54Vvv/HcTZQbxJnzBep08ySGQ6l++kCpWcyoWScUjATMIUbQ9gSkDiADMCpgdg5hEAPq9ATADYvAJsxVmRaAICBwhGVpJoxEN7/khHe2MmWrNW6CLMJXYRJhM5iM9sHL7aZzoOYR2wkw5BHTCfwRqOnWsr4OC5tiJGzl4CjjRoTsbnl2TESpoaZ+vuBqe6hearVnT0BXpXrO3zeIvsqn3A4wWPHo8Rj+95zSXs+H6i/BAu+jhGYaD8CEEiOYqVHyMYJMcahYhwkjyLlJ+AHMlJogLd6WJWgd/pYlZB2OliVkHU6wY+bIE+20JxTxFIkqcodjpsbCuELSSTbc1UQKmmfTwftjpdzCqgJJAceLDV6WKGrV53OsP+Pc8pfIx7WzHZcvyKu/0xQ+7jECMOLp+45x/Dd6oBlsE/7v1F9wp076+Gv7rnrImzEx/d89TgSceT5WjoFx1SlhFD3fmCGTL5gqR94tSd8xjyOOWUxlTOk8k8jLiJur/pfwuhrtX37mtbl6ZA9+rfz21dZbXznlVtnUk0MtnY4q7Z1g/o6TLlNqgYq7blPVRcqLB2Q413AObrytbZyU8EZqv1qfX3tl6Ndv+K5j0Amj+3BiRdaJnXy2IItXU+eOfyHSClaR8HwL1pceM1j/lmuBOCMiTQmiFF88WMrJUHn58ncicncmnLjZzMceqRoBldFUm6P1P7X7r293KnqP3vuCs+pC9XC10Yc8mtCF2El/oQLw/iJ/5O0nnfST3I1113jiB+hjhua/uP6Xx/qyQZfMcbkChL+xdod4ToHaTv4dhcOqHpvvT0eovUDc9+xjs48Cax403SmHfvGPHuEnv3/l8gnSyeu9R4f+vadm+Nf3YH/LSp7Prys/XJCgR8ogiBniy2Hj+qN+BHlUUGj4sL6In6AjouMUDHVQbwqNCA/Z9ao13H5UasxhVHpo6Kjky5dTdfTFj6AQ==",
+  "answer_key": {
+    "A": {
+      "row": 9,
+      "digits": "246598713"
+    },
+    "B": {
+      "column": 9,
+      "digits": "715842693"
+    }
+  },
+  "source": {
+    "booklet": "SM_202604_IB",
+    "date": "2026-05-01"
+  }
+}

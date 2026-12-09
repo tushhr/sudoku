@@ -1,0 +1,27 @@
+{
+  "slug": "anti-knight-sudoku-6x6",
+  "name": "Anti-Knight Sudoku 6x6",
+  "variant": "Anti-Knight Sudoku",
+  "size": "6x6",
+  "variant_key": "antiknight",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. No cell that is a knight-step away can contain the same digit. A knight's move is 2 in a line and 1 to the side, as in chess.",
+  "tags": [
+    "classiclookalike"
+  ],
+  "short_link": "https://logicmastersindia.com/s/g6t-w3r-vf9",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVTvb6NGEP3OX7Fa6dQv28j8MBi++XJJVTWXXptUpxOyojXe2CjAurBufETJ334zw1qA7erUVhVm/XjMzrxl902zW+mnnYjgCqZiIly4/HBCd/fDy4X7PjeFSti8Mjn7pcrXG8PuaDIL9yG72styWygx35mNrhN28/FnIT4VMlNMslW+zg17rHXJXGY0C1lewZ+S2Yapcmu+skwVBZDMbBRb1/mKNRqwNF1MN19ut0rWDVN7mZniK9MVJIc5FFLr53feJct0sSsrJqsV8/Y+0ztT5JVasaXeX7B33gf43equGqXPG5D3RKv5sTFqy+SzBDWygkyVkVZRI0vVibhgcxv+Q8NK/RcIaJiHKiTDSlSZ1kjz8pVCVbLBiGyjmuZC/Hp9LR5l0Sgnxc8K98JJucsF9+B2+eKNd5vC34iOF85L+3vy0j4k6eJVtH/0cNbDu+QFxtvkhXtTnqT8PReB4CFfCO6HSEAml9IDESEB1Q5EMEHCHxAuEkFPRDES8z5pTBHTPiL2kAgHBOkY5IjHOkCuS6K/HERHgssaNvLhDo6QgbhD4enJC5h2TZM9Gu/hI4jWp/EDjRMapzTeUMwVlHGDmXCnkNIDCdNYuBGsHHEEGzGDJSGegQdwNYhjT3gTnzD8C88NOj6MhBvOLIacoc0ZHuWMbM4IckY2Z+QB7nK6M4iPbXwM8fhZCY81uLGNj33AVkMcAIbv5sHiPtMSL2kMaAxp6RGeDsdJ/ZCc3V3/AeNRta6/1XUpCziy9vlS15WqB8+qMrXicHp5o4uHZlc/QjfgCZ19QVy1K5cwZUgVWm/RSCMyX1e6VmdfIalW63PxS12vjrI/y6IYEc2fOwkih1SW11kxpkydj57pMI6YUprNiFhKA+2y2eTbcSb4KGMBRo4lyid5VK3s1/zq8D13eKbLLXdSOJuwNTPsD3HSzkX7U+evQyMR7W/QID4mh36CXSLl5CvwBIV6AK96+JneI7q0Vp0Avu2MHQD8AvDYo+2nJG3vBceC7ykBQo7d0RqenkH0EhaW8sGn6d5YebYienv+Pd1+rxthpxvRsW67MNTdbezDzf8gOl68dlsz+Ue9etgC/11H+67199Z+uj7rQKDPmBDYs2az/InfgD9xFhY8NRewZ/wF7LHFgDp1GZAnRgPub7yGWY/thqqOHYelTkyHpYa+SxcOoW8=",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "341265"
+    },
+    "B": {
+      "column": 1,
+      "digits": "146235"
+    }
+  },
+  "source": {
+    "booklet": "SM_202501_IB",
+    "date": "2025-02-14"
+  }
+}

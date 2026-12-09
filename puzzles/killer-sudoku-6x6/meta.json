@@ -1,0 +1,27 @@
+{
+  "slug": "killer-sudoku-6x6",
+  "name": "Killer Sudoku 6x6",
+  "variant": "Killer Sudoku",
+  "size": "6x6",
+  "variant_key": "killer",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. The number at the top-left corner of each cage is the sum of digits inside the cage. Digits do not repeat within a cage.",
+  "tags": [
+    "math"
+  ],
+  "short_link": "https://logicmastersindia.com/s/ztr-8ob-z7g",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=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",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "153642"
+    },
+    "B": {
+      "column": 2,
+      "digits": "164523"
+    }
+  },
+  "source": {
+    "booklet": "SM_202502_IB",
+    "date": "2025-02-28"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "kropki-pairs-sudoku-9x9",
+  "name": "Kropki Pairs Sudoku 9x9",
+  "variant": "Kropki Pairs Sudoku",
+  "size": "9x9",
+  "variant_key": "kropkipairs",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Adjacent cells marked with a white circle contain consecutive digits. Adjacent cells marked with a black circle contains digits where one digit is double of the other digit. The circle between 1 and 2 can be of either colour. All possible circles are not marked.",
+  "tags": [
+    "consecutive",
+    "hybrid",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/2cq-s99-rln",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZbbxs3E33XryAIBOgHEMbeb2+OExdFHcetXQSBIBiURFtbr5bqXmJFhvPbc4ZL17pQ/dCiD4UkcnTImTkz3OFs28/1Qy98j75hJjDjE/mZ+QVZYn6ewT1xU3aVKtjPjV49lOxKlk3Lro0Flq9z9n4tl6tKidO+W+imYBcffhLiqpIzxSSbl/dlx+4avWQ+6zTLWVljUnK2YGq56r6ymaoqgKxbKHbflHPWasiyG/YM+nK1UhJe1VrOuuor0zWMQ8dsafTjm+CMzXTVL2sm6zkL1yHTfVeVtZqzqV6fsDfBu9P576BUd8Zhy5ayecDqY9ktQPNxUXaKzcpmVmHSdSdhHXOrZn1XflEDj/aE/aWVKYJ+2LPSWlW4UI0Cc2uLlVjR/RQ79Z0JXmNohsUTdgPAGpqq7lGpGvmj2AI2kzUw0lJwCxVErvsG3JDIlW7bkowOyi2TcHr58cYyPREfz8/FnaxaNRrT2eI3GY25zwUP8PP55Bsfng7+zcD5ZPS0+bV42twW48mz2Pz2Kmav4nXxhPGyeOJhzosxf8tFJHjCJzDpR4ScviDY55vdn192p4LLBqd4e43np+Mi+FMrdqxEEa0Egg8R3l5fWzwODnCf8CRx4rHnA88O7MRe6rQfB7TfhdP+QztJlDn9JhHF7Ngfe0dwN88kiZ18kozsOPxmbv5JdoRPfoRPfoRPTnk+xFOf8uDAA7f91OTZgUcUrws/4jdyn0tqzsWFu/OQHjmX9Mi5pOY53MfxvJ+bpz4w4w3KRmxCM74zo2fG2IwXZs971EcQ5CKIQl7g3DCLIEZQJMepCFIQIDn1cV0jOSRnsQhyBEJynovQH3Qxi5AeVJKDVITRoItZhLHVDQP4QjKNL7SABIGTnHjwhaIzviL4QgKNr0yEHoIlO14AX4MuZhGGgy5m+Bp0McOX1U3QZhLLM0GMqfWVkq+tuNLBPmbINg8p8rDNJ7X8U8SeWv4p+Kc2Xupxvo3XR7y+5ewT56380JVjZPD0B5uYd+PyX2wih/RgGxl58CkWHNonc3RnZozMmJgjTemeHI3GUWxa7fYn+W8h1A5sd7/UzVJWaAv2/5luatVs/UcjbBRHh+Ctrm7bvrlDc+SF6S/CYHW/nEJlG6q0XlFr3gHL+1o3yrlEoJrfu/ZPdTPfs/4oq2oHaP/o0QN3oKEyd6CuKXf+m7azgyxlt9gBprLDe1G7KFe7lpCUXQKd3KUoH+Set+VrzM8jvuYjPtPLFR+NQ3otow6cF5tTsfkRjXSrVYvNL2jBH4rNJXXgMTcXPW4Pswl3Ea4QI2ae4M399IfAiwR7Gf5H+p+MFm09G7b6HuRLyAn6NcTPEPdb8OaqGG9uBCcDb40BEvlSf0EQA0H6jxCmCHPMtxI1rNgXDOuR7sZTE8fLgiOa8DUaEgfeJO3ztpETb3sBXwyG/lXS+eR5OCj/b70dbb/7/LOO8H+vmLUtRt046xGwoySBOkvP4gfVB/ygzsjhYakBdVQb0P2CA3RYcwAPyg7Ykcojq/vFR6z2649cHZQgudquwvFkZKTv",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "digits": "892416573"
+    },
+    "B": {
+      "column": 9,
+      "digits": "497623851"
+    }
+  },
+  "source": {
+    "booklet": "SM_202502_IB",
+    "date": "2025-02-28"
+  }
+}

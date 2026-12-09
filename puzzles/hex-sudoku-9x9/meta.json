@@ -1,0 +1,26 @@
+{
+  "slug": "hex-sudoku-9x9",
+  "name": "Hex Sudoku 9x9",
+  "variant": "Hex Sudoku",
+  "size": "9x9",
+  "variant_key": "hex",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined region. Digits do not repeat along any of the three directions in which the hexagonal cells share edges.",
+  "tags": [
+    "diagonal",
+    "irregular"
+  ],
+  "short_link": "https://logicmastersindia.com/s/od7-qag-j5x",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVZRj9s2E3z3ryAI9I0OJFGWKL1dLkm/Ask1/ZIiCAzjoLN5thBZciW55/iQ/PbMUpQtyi6KFoVsmjNc7g65XFMbfRAKT+gJT/h4IvToK/3AfImn52PeFjpl/9MH9mG/qr7sWXJI2OtDtt0VWtzs201Vp+ztu1+EeF9kS80ytsrXecse62rLfNZWLGF5iR+dLTdMb3ftV7bURQGStRvN1nW+Yk2FftZ2Nt38bLfTWd0wfciWbfGVVSWcY44xqaunn4JbtqyK/bZkWbli8iBZtW+LvNQrVut1XpUv2Cvy1LBVxcqqBQuPcFxU5Rpz4PLRKGg3tdaIWutli2kNRXna5AhDo9ipbF2VWWFUN6zZZLVmerXWzQvx65s34jErGj2Ze4vJnPtc8ABfny++88bsF/9u6GQxeT7+P30+3qfzxTdx/P3cVefuh/QZ7V36zP0w4OmcRxy5IXdoQklMOGCiC5tIEaMGjJqNZ6l4ZBN4ZtYNF6GAN2J8nxgs5WQjzax4yJhZyYDp9MgBo4yflwPPiUcMdqS3kZ7xPIglfaN54EdK42ewUilNrMEqZKdwoEd2CgeapUyImfUMNts3W/4ZW95tA4RmNc7X/Qec7BaGp2VcjmDiGzM9MO1HJFEcpWlfmdYz7cy0b43NawRSXiKQzZCngegBVkzARzWOQGQBqnQEsF6AWMVj4OOkEIiCEZAKSyQg1RkolPvJgQX9iLwA2EADwjEIkVhynZBqB/id6jiajYBMsK8EQqynB8onM+vAgn4kugA4BQbQsnugIHRGyTwDK1RBqAt8G0chzgjYOBGW4IBQ2SxIUuAAKoBTfnpgvNmcJpRtF0Rd0ESSHAeo7oQkEbzNqGrNCFbqgqhLcEKZc0GfOYVsu8AeCkXHZQR61VjPCPR7QDvq29NLIFR2RyUdZQdE/VGmE9KDToF1oGgPXGDN6OyMgN3rhDbEBbQhKK9PpshuTRuaNjLFF9P/62Qyp6ttGmA1IghFIAKoF9PYYIkBMDPRtdPA2Ex9j2yoB4swFtMwEnBAdp6x85POLoD23ou1iz0xjTAMWzPDV92M0Jg6LmPS4YkEZCL7AJFAYZgZMdJ5ek7+sCkIT+pPQ/3EaUya6BPEXagZXVD2Dr+r6m1W4KKy+FaXba057ijeVMV9s68fcZfz1NxtwnDlfvuga5629d4yRVXt6L51zPJ1WdX66hCRdG9esX+o6hU5Hww8ZUXhEM0fe9y8DrXM62XhUm2dO9j8YzvMNms3DvGQtXjHaTb5zvWEPXEFtJkrMfuSjaJtz2v+NuEHPuHLarvjOHd4lUICno9JerwRx5+7K7B/VxDH3/AO8C493tErwJybWwcXhjEK0H197n4y49S7tfeoh/5ddzuG6H5Gd3yDHd+n8+NHwSnUS+OAunxb/Qm5nRTCEPuABc055e5gSfsaY4PRnXdjxPYDVyTLs2TqdpKpN5Zs10SSu1zev/1v9SaLb10ivH/0+jV8L/h3l/zf/hcdbK1V9dVyA91XnMteLS3LX1QX+Is6ooCXpQT2SjWBHRcUqMuaAnlRVuD+orLI67i4SNW4vijURYlRqGGVzRcT0/sB",
+  "answer_key": {
+    "A": {
+      "digits": "932154786"
+    },
+    "B": {
+      "digits": "497385621"
+    }
+  },
+  "source": {
+    "booklet": "SM_202303_IB",
+    "date": "2023-03-03"
+  }
+}

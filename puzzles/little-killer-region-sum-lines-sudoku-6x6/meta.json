@@ -1,0 +1,31 @@
+{
+  "slug": "little-killer-region-sum-lines-sudoku-6x6",
+  "name": "Little Killer & Region Sum Lines Sudoku 6x6",
+  "variant": "Little Killer & Region Sum Lines Sudoku",
+  "size": "6x6",
+  "variant_key": "littlekillerregionsumlines",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each number outside the grid is the sum of digits in the direction pointed by its arrow. Digits can repeat along a sum. The digits on a grey line have an equal sum N within each separate instance where it passes through a 2x3 box.",
+  "tags": [
+    "diagonal",
+    "line",
+    "math",
+    "outside",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/ajj-cel-9x5",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVVtb9s2F/3uX0EQ6D4RQaz3+Fual2FYmrVNHhSDYASMzVhCJdGj6MZRkP72nkvKjy3bw9ABg2z56Orq3HNJnet2NddfVyIRmQgzcSrGOIIkEWEUiHEaue9pf9yXtlITdlNa/LLfy6pShv3CPqtFqRt2t6pxq1EtEHGyZJ2wq7Wsl5US5ytbaINnP/wmxMdKzhSTbF4uSsuejK7ZmFnNElY2+FFyVjBVL+0Lm6mqQpDZQrGFKees1cDS+hz/vFwulTQtU2s5s9UL0w3I8YxLMfr5XXDBZrpa1Q2TzZwF65Dpla2gdM4e9fqEvQsu8bmi9GZVP6In3G/LudqWLVuHW7Son3zddqNrXho1s7QCSw39xPrC6L40qH7CLn32TDbMKEiF4ko3C/QPuhNf/B48G1oQSVRVL4w0skJ+w1qhnb9WsnIKbtlzaYtNh61aSiMttdxaSb0/F8rg0rKlbFtshy2MXi0KsFLvrmXxx/W1eJJVq0Y57Th2dzrK+ZgLHuA75tPv3L8Z/LsLn01Hr93nyWv3MMmnb6L73xZmW3g3ecX5dvLKg5BPcn7ORSR4wqegjSmQcRTrAykF3m8zzqJBBojGju7PDV0quFvShzu8ShZ5G9p884L6g+I+UZWLYpNI5Y4xuLI9g1sItxgHDBBy7eQE7nyPhkUXuvOlO5+6c+zON5AchSIGdSx4lIgYMoHCEL7yKBJhH4tFmHiUiAgq6YlUxB7FqUg8SlKR+rwUZvXPZtEGpaHIPHMSiBSrRc8GIgk8XyBiQhB+BWnjCL4mcQG2OgZOepw4v3tM3idKwqgzpnUifBaJ4HSTj3eHSjiMeZGgsMPhkDOBSIdjYDThcAKM1hw/eLKeJwNP1vNk4NnVQM06DJ6s58nAkxEPmvvi9ubCnSN3Ttx+pPR6jkZ5CO7/H+D4t5i80g+5W21qWcEz/fWFNo0yO9eqsUZx2Ie3unpoV+YJw49PnPmEi/mhMwhVWi/J/YNguWi0UUdvUVDNF8fyH7WZ77E/y6oaBFrMFojcDc1KM6uGIWvKwbVzyCBSS1sMAo+S/iraolwOmbAoQwFWDiXKr3KvWr3t+W3E13zEZ7pecmwqDBvReDqbdJ9E9yuGyM4cE90nzKcPk+6WxlPOnelh0JwSYsArnx8AfnH3CV344BiDAOMsxzxCCRpF+cEA6T5O8u5ecCr13hEQ5LX+BrleCl1D7CMayvnOkvg7/ZztK9KgOXeKNzf2dSMr3Oom6HUT2tfdN0a6/YY+3PwHos+mb35LTn/qT2J3wv/sePWT7B8tv+5tp81R5yF8xHyIHjVZHz/wGeIHjqKCh6ZC9IivEN23FkKH7kLwwGCI/Y3HiHXfZqRq32lU6sBsVGrXb/l05NAP",
+  "answer_key": {
+    "A": {
+      "column": 2,
+      "digits": "126354"
+    },
+    "B": {
+      "column": 6,
+      "digits": "614235"
+    }
+  },
+  "source": {
+    "booklet": "SM_202302_IB",
+    "date": "2023-02-10"
+  }
+}

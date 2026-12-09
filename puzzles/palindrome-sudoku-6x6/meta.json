@@ -1,0 +1,27 @@
+{
+  "slug": "palindrome-sudoku-6x6",
+  "name": "Palindrome Sudoku 6x6",
+  "variant": "Palindrome Sudoku",
+  "size": "6x6",
+  "variant_key": "palindrome",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Digits along each line are a palindrome, they read the same from both directions.",
+  "tags": [
+    "line"
+  ],
+  "short_link": "https://logicmastersindia.com/s/6bm-rxk-qg9",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVRhb6M4FPyeX2FZ2m/WKkCAwLduuz2d1O31rj2tKhRVDnETtIBzhtymVN3fvvNssglJTqvT6QRxhuG957HxvGaz0F82IsY1CcVYeLiCaGx/7t5dD0VbqpTdybKoF0ZXit3bXBZtI6a2slqXSlxs2pU2Kbv59KsQd6XMFZNsUSyLlj0jh3ms1SxiRY0/JfMVU9W6fWG5KkuQrF0ptjTFgjUaWLYuxuXL9VpJ09BUeVu+MF2jOHJsiNFf3/mXLNflpqqZrBfM3wZMb1qIVQs219v37J1/hfuKijVMlrpeulwKYdKQ0vWPxVE1qHlhRsmF1dVILNkuYq5bEmVU3ha6bt6jqvjt+lo8y7JRo8yz2ziejTLuccF9/Dw++8bdVvNvlk5mo9fuj/S1e0qz2Zvo/tzD+/QV4236yv2Ypxn/wMVE8IjPBJ+MiUC6Z2sKHvpEhAeETbnYp0yPU6YhEcGeSGwNyPxB2IjJjoAYz0p63EmKBZcGW/50j4/dcuHvJg5PXiDt2ib7dnzAEkUX2PHKjmM7hna8wQTBVEwSnqLS5BCFDoWHKHIIGYFD00AkgUVxIKYORYGICWHyjyjvoZZHJXysLUyEF2N/CMf4aFPP4SlcQLtCOPGFP0YBYPwL35s4PoqFF017jJokxuKjmnFfM0bNuK8Z+8CupjdFfNLHJ4hP+vhkqMGjhVkcAPcakgkwPpaPxX22+3tpx4kdI7unMR2q0SgLIuttd/0HTMe6N/6tNpUscbz750ttamUOnlXdGsVx0nmjy6dmY57REHhqfSIsV2+qOVLS1mx6ptR6TY4chBXLWht19hWRarE8Fz/XZkHFD158lWU5IJq/NrD+gMoLk5dDqjXF4Nke8gFTyXY1IOayRb9sVsV6WAl7MhTQyqFE+UUezVbt1/w24ls+4rmu1nyU4WiGOEnUSpK0uxDdL87qu54jut/RVj6l3SN1lYxzEVmXWbeHgB9dvO8Bf7YBsDIOkWsYY+Bb4AjdBPAR8Nj23V2adQ+C01wfbAGCvNJ/Q7HTQs/QO8eaMn6wK+5N3xT7GaldXFjJuxc74aSQhCMq2Asn6HQTOtZNK+t1u2/6dPM/iE5mb+6rjH/e0Q9b6b/tjK6B/dTp295t2pw1HOid54bsWXP1/Im/wJ84iSY8NRPYM34Ce2wpUKeuAnliLHD/4C2qemwvUnXsMJrqxGQ01aHPstl3",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "412356"
+    },
+    "B": {
+      "column": 3,
+      "digits": "412356"
+    }
+  },
+  "source": {
+    "booklet": "ASC_SudokuPages_Juniors",
+    "date": "2025-01-14"
+  }
+}

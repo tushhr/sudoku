@@ -1,0 +1,32 @@
+{
+  "slug": "little-killer-kropki-pairs-sudoku-9x9",
+  "name": "Little Killer & Kropki Pairs Sudoku 9x9",
+  "variant": "Little Killer & Kropki Pairs Sudoku",
+  "size": "9x9",
+  "variant_key": "littlekillerkropkipairs",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Adjacent cells marked with a white circle contain consecutive digits. Adjacent cells marked with a black circle contains digits where one digit is double of the other digit. The circle between 1 and 2 can be of either colour. All possible circles are NOT marked. Each number outside the grid is the sum of digits in the direction pointed by its arrow.",
+  "tags": [
+    "consecutive",
+    "diagonal",
+    "hybrid",
+    "math",
+    "neighbour",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/bg7-514-tg0",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zZZPb9pMEIfvfIpXe96D7fUa27ckbd5L+iclVRRZCBniBBSDU2OayCj57PnN7AI2OCqtVKkyrIfH45nZ2Z1Zlqvb4mElXZc+KpSOhCR9HfDXdT3+EnVwXc2qPIv/kyeralqUEKT8cn4u79J8mfUSehPXsJcIV0jh4euK4Ws9eE2EIL6uv8XrehQnwxdZf9+J4U4cxGuMn+O1UFrEiTgV0pciEEPYcvpEXAe2Nsg1SDeQYuSFDeQzUghqiwJGJw3rocfvNa2HAVvHRHYoZBQ1UGReVBuE+F2exc1mFn0p0rIsnkYDZK2iVGxmk1BWN9nFhQdGM5vdTzeaPElobrXe1eS5H2WTU3KUTc6U7poBZ+wob5zIo7xxfo+yyWk/xqZ2fGh6Ukxm5STPRoOB5ZzXsMU94p7brc+xdehzJIf6gUNrv6+PfXHOu8Pj8QrbXtaKxw88OjxqHi9Y5yP2kRc40uvDIPzgLr3IMXLkSEWOIOMuFTYwyx44bT6SFbi2XIMHlgfgoeUheGTtBwq+MFn2FcKXsr4UfBmOO3wZjjt8WY4eorTlGjywPAAPLQ/Bo40dDzYtd8g+Fotlvz0vB1uI5QAyFo7lfjseJ7JyJBXaBMsu5uViQUn2oe9bfR/6vtX3od/Mj7b6Gi1RY3FZRpzNeWkbp0ac2sapKc8UJxbtmpfujEefx4CXtE99rtdL4N/2y+3V/7cI+jhatlgW+Wi5Ku/SSSZi7vSS2WI1H2dlC+VF8ZjPFm292f2iKLPORwSz2/su/XFR3u5Zf0rzvAWWP1Zp2X7ZlFoLVeWs9Zv7Q4vM02raAuO0wjm3nM4e25ayRdUOoErbIaYP6Z63+W7OLz3xLHpiUswfRS9RaFcRHYlRXF/K+n86VXaHpqwvcSZ+iusBHYnm+KR2wEpoOugJW/Gan5N0ZqCLNogj1MgQbyDaHnRhyNc4qa+kID+n/DaJYl78RKwmDvqNSMeYTSIa+TBPzL8Gq+tSTzt5P1y1C5dEEy5JHeHSLP5yuNHwxayE81v/R5qn+p/18F82hWdbbUXZWXDAHTUH2llblh+UF/hBIZHDw1oC7Sgn0P2KAjosKsCDugJ7p7TI6n51UVT7BUauDmqMXDXLDG2LpTc=",
+  "answer_key": {
+    "A": {
+      "row": 9,
+      "digits": "384725961"
+    },
+    "B": {
+      "column": 3,
+      "digits": "631978254"
+    }
+  },
+  "source": {
+    "booklet": "ISC2024IB",
+    "date": "2024-08-11"
+  }
+}

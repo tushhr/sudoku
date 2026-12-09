@@ -1,0 +1,27 @@
+{
+  "slug": "exclusion-sudoku-9x9",
+  "name": "Exclusion Sudoku 9x9",
+  "variant": "Exclusion Sudoku",
+  "size": "9x9",
+  "variant_key": "exclusion",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each digit at the intersection of cells must not be present in any of those cells.",
+  "tags": [
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/l6i-lkt-0md",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZNj9s2EL3rVxQ88yCS+r5t0mwv27SptwgCwTBkr5M1IltbWW4CGbu/PW+GUklZDooWKFDYIp+fyJk3Qw7p4+mh+XySKqSvySR6fCKV8aOzhJ+Q+VDe77p6W/wgb07dY9MCSPnL7a38WNXHbVDSCDzLoBRKSKHxKLF86RcvpRBSLYNz/1tx7ldFuXyW/e8OZg4uijPat8VZmEwUpXglZCRFIpZSRDERBpbYLoiciMgRsSEid0TCBMSMRJoQAWV/EezFM5qxUY/I2YY3RYVqxugLJSpku55nFbLh1GNUSkzsMZotewEow5YTn4mIyTwm4jE3LlMqYsu+r5gZ304y85Vwgr24dDRGmgyWtfUFy47h/CAKx3CSoZOo2FLsHulwgzhBdoxlYnaPwBzDhvwxVjQS50wnY4bcIM60r8guu6/IKGvJxjZQ414Y5xnNkjwBRrMlbBI3zbAlf5pdtAnDkrz4TRRejrHJRszOdMRr7eXf2CLw8m9stq0gMKgexTX0YayhVIqqbZsvqwVqtqNCHPdMPHuDebc8W3N7j6KUveH2R25DbmNu73jMG/jROpe8ETRvCKlpuxGOU6lTxEU4VThLIJ9wFkudIyeE81waZeeil0bbuegl54RwpKSh/UHjjYYvBM2+cD4lyCThJIQvJIx9RfCF4NlXJg0VKNkJNXzZueilMXYueviyc9HD1zA3wRlI24kxYkwHXyn58uJKrX30wEMeUuTB15MO+lPEThuSMfSnQ7x0ANOuZIx4sTctJs1eftSgU0GnsjbRT+Oio4UxckjbmjHyoCgWLNp7XrrX3EbcJrykKZ3CQVBGMd8D/if5fzG4ZXChiGNTr46n9mO12YqC7yHJ3OG0X2/bCVU3zVO9O0zH7T4dmnZ79RWR24dP18avm/bhwvqXqq4nxPGPU9VOJ2927aaeUl27m/zmepww+6p7nBDrqsMtfHzcPU0tbQ/dVEBXTSVWn6sLb3sX83MgvopAbJr9kwhKg6s8pws7L/p3sv/JHl7jlS77d7ixfy76BV3Y9nKn44AHacA3Dr7n94ReDxdiCPx2wIAfAG1iVneW+bUo+3spyM8rnk1Q7Js/odXqoN9QukY0pfDyYd/Y/zTj/Utn2s335Ronl6CVS+iKXIriP5abL5/tSoT/6N+Sf+r/uzP8bw+Fr0O1Ne3VggN9pebAXq2tgZ+VF/hZIZHDeS2BvVJOYC8rCtS8qEDO6grcd0qLrF5WF6m6LDByNasxcuWXGY4tRt8A",
+  "answer_key": {
+    "A": {
+      "row": 8,
+      "digits": "924371865"
+    },
+    "B": {
+      "column": 8,
+      "digits": "728514963"
+    }
+  },
+  "source": {
+    "booklet": "ISC2026IBv2",
+    "date": "2026-08-15"
+  }
+}

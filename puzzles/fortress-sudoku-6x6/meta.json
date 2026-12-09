@@ -1,0 +1,27 @@
+{
+  "slug": "fortress-sudoku-6x6",
+  "name": "Fortress Sudoku 6x6",
+  "variant": "Fortress Sudoku",
+  "size": "6x6",
+  "variant_key": "fortress",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. If a shaded cell and an unshaded cell are adjacent then the digit in the shaded cell is larger.",
+  "tags": [
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/hlt-j4n-wgq",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVRdb9s2FH33ryAI9I0orA9Llt7SNBkKpFm3ZCgKwQhoW4m1SqJHyaurIP3tPfdSni3bw4YNhWzy8Ojy8pDUuc1maT5vVIwnmKqx8vAE45D/0Zh+u+e+aMs8FdfGtjZvGnHHM0W0jcTVVlfrMlcXm3ZlbCpu3r9T6kOpF7nQYlk8Fa14tKYSnmiNiERRo8v1YiXyat1+FYu8LEGKdpWLJ1ssRWOAdeti3Hy9XufaNiLf6kVbfhWmRnLM4RBrvrzyL8XClJuqFrpeCn8bCLNpy6LOl2Jutq/FK/8tfu8eoahZ6SVoXpaCdS029YC0EL78HfrrllQ5aU5Ir/MwvGhEqe1Tbl+rn6+v1aMum3yUeXya49kok55U0sffk7Nv0p24/MZ0Mhs9d7+mz91Dms1eVPfbHk738C59lkEi00DJcOw6N4o87mLXTQPuEt91NMLkW0z2Y5lm8o1UIebImZJBREQooZBUgeCIyZ4ImYj2xGRKRLAnIiYu9knjkAhsdBcxnRzlSJjAvv8ihjog10uf0X7aiY6V1Bb3+3CHL6tF3G7hyckLTLvmyT639zg71QXcvuV2zO2E2xuOucIyXjhV3gTn6UPCJFFejCMmHOP+pjhZwlP4gs6VcOIrf4zDBUavfA/bJj6KlUfSGCNn1OeMjnLSbTFGzrjPGfvALqc3RXzSxyeIT/r4ZKjBowtmHAD3GpIQGIfsY3MfeYuX3IbcRrz1mD6q0SgLIna7e/4Hpi+8Lwa3xla6xJfejy+NrXN7MIahbC7x0cvGlA/Nxj7CZDJlyyjm6k01x5RDqjRmTU4ekMVTbWx+9hWR+fLpXPzc2OVR9i+6LAdE88cGBWBALQq7KIdUa4vBmD/GAVPpdjUg5rpFCW1WxXqYCYcyFNDqoUT9WR+tVu33/DKSWzmSC1OtJS4VVSeiopKk3YXqfnJ221Uf1f2CqvI+7W6pqGRSqoC9wEE+4NUefuT3hC57z46Bb52hQ8BPgMfe7D6kWXevJC31hhMQlJX5E3KdFBpD7BwbyuTBkbg3fXXsVyRPX7Di3Yudblqr101b6HUTdLoJHevuN0a63YU+3PwA0cnsxV3J+F+WdlejD0vff6tk/2j5bW87Y886D/QZ84E9a7KeP/EZ+BNH0YKnpgJ7xldgj60F6tRdIE8MBu5vPEZZj21Gqo6dRkudmI2WOvRbNhsx+g4=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "516432"
+    },
+    "B": {
+      "column": 3,
+      "digits": "132645"
+    }
+  },
+  "source": {
+    "booklet": "SM_202304_IB",
+    "date": "2023-03-24"
+  }
+}

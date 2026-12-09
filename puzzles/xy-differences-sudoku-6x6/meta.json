@@ -1,0 +1,30 @@
+{
+  "slug": "xy-differences-sudoku-6x6",
+  "name": "XY Differences Sudoku 6x6",
+  "variant": "XY Differences Sudoku",
+  "size": "6x6",
+  "variant_key": "xydifferences",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Horizontally adjacent cells marked by a circle (or diamond) contain digits whose absolute difference is equal to the first digit of the corresponding row. Vertically adjacent cells marked by a circle (or diamond) contain digits whose absolute difference is equal to the first digit of the corresponding column. All such circles (or diamonds) are marked.",
+  "tags": [
+    "converse",
+    "math",
+    "outside",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/lcu-04z-r2t",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVV/b9s2EP3fn4IgUGADiMD6YcnWf2nSbAPSrFuydYFhBIxMx1ok0aPoxVWQfva+o+TaslUUK1bYpk+Px7t3J71TtZ7rx7WIRSSCsRgKD59gGAo/ivCbuN+w/dxkNlcJ++uWnWeLhTKqTFXFrl0EFm0i9mYji1WuxOnaLrVJ2OXbX4R4l8tUMcnm2UNm2cLognnMahaxrMSfkumSqWJlP7BU5TlAZpeKPZhszioNW9rGpzkvVyslTcXURqY2/8A0ONAZ52L00yv/jKU6Xxclk+Wc+ZuA6bXNs1LN2b3enLBX/jm+P2uT1bq0MkcMOf8bFEvrCFSskOaRvLGBpLLQiJOSL9I4EhV7WupK4WLbBZaB0T9rmVNhRH+RmcqyH3K1sIWu7I8te71wu6k2RlUrBM7KB2J9wv5Uxmbpd6Zj9eqrbJrmbft0ijtSrV33XeaKSaNaSifi14sLsZB5pQZTej48MZwNptzjgvv4eXz2kTfPF//o4Mls8Fz/njzXd8l09iLqP3bmeGdeJ89Yr5Jn7o944g56LhrCjglA8C0QxAQEOyAcEhDuAREBp1yEgkcEjNyR1zsgPjwSBwdZxj4Boz2gSwx0PUf6FqRdwpHg0uDG3l1DCBZ+28R9G/6IGIwFb5t8d33Nhe82qN6+jTFR7NuYeP0bwfgLOUKv9wSKuXAl+W69wa0RdeDWc7cO3Tpy66XzeYPiPT8SHt0UH40JYuGFqIDscCy80aSxRxPhUdPJjvHYjMGA7DGGzwStdv4jnEUnnY2YYRszPIgZtjFDxKQ2uviIOWpjRvCPWv8I/lHrj7HW4RC3/jE4xC2H2IeNRvso7r0r8cytoVsjV3pMz+xgMPXB9/MHfL/VJgG1E/VKm0LmEFJ7faZNqczeNWaEURya4pXO76q1WWBu8MQpUjisXBf3OLIP5VqvaBx2wOyh1Eb1bhGo5g99/vfazA+iP2GCdYAKYwgk96E0M2nehazJOtdOIh2kkHbZAe6lxduoWmarbiQ0pUvAyi5F+SgPshW7ml8GfMMHPNXFig+mAb0MaWZNkvpU1D81mt8ON1H/hqH1NqlvaWZNuRMztOCcIC0I4rP53u2TddYOjiHsK9gRBhHMW5gH0qzfJdP6RnDK9NqdJ5MX+l+wbZjQNbjeo54p3+tIs9PO3jYhSfrUEd5u9NAOdrTJbGiTdUi7rYtoN/fz7rIJ9L+Snsxemjsy/E8vjv15/G2D7KuK37Sq06ZXeIB7tAe0V2MtfiQz4EeCooTHmgLaIyugh8oCdCwugEf6AvYFiVHUQ5URq0OhUaojrVGqfblNZwNnfQI=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "216534"
+    },
+    "B": {
+      "row": 4,
+      "digits": "453612"
+    }
+  },
+  "source": {
+    "booklet": "SM_202404_IB",
+    "date": "2024-05-17"
+  }
+}

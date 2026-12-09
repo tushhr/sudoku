@@ -1,0 +1,28 @@
+{
+  "slug": "mathdoku-6x6",
+  "name": "Mathdoku 6x6",
+  "variant": "Mathdoku",
+  "size": "6x6",
+  "variant_key": "mathdoku",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Some boxes contain four numbers between adjacent cells that are the result of a different mathematical operation (+, -, *, /) of the digits in those cells.",
+  "tags": [
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/cci-mgd-bz4",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVVdb9s2FH33ryAIFNgH11kfliy9pWkyDEiybslQFIYR0DYda5VEj5IW10H623suqcCS7GHYisEWfXR0eXl4qXNdNSv9sRExPsFUjIWHTzAO7RWN6UsfD9ddVucqZdey3tAUFu0idrGTxTZX4qypN9qk7Or6ZyHe5XKpmGSr7CGr2drognms1ixiWYkfJZcbpopt/YktVZ6DZPVGsQeTrVilgWXtYtx8ud0qaSqmdnJZ55+YLpEcc2yI0Y+v/HO21HlTlEyWK+bvAqabOs9KtWILvXvNXvlvb3Wh6EZVCC1rielr3RhWNsVCIfdC1Y9KIcHqD0gvayusclKkUVafUVWT10yv7c7Wa2UosEA1FIZsKXOmt8oA6pJ98z3J+oGG72j48VuaSGnspiq3aV0pt9Jr8cvlpVjLvFKjGdUa13w04x4X3Mfl8fln7k6Kf7Z0Mh897X9Ln/b36Wz+LPa/H+D0AG/TJ4w36RP3pzyd8TdchIJHfC54HBIx4ViK0oNIiDg7RPiO8bDa5IWaji0FTQfKt9S4SwVDKvBdVCdX4LuoTq7AnxxPjIZUOHYiuoxNFXQYrASmkzv07Ia7s0InoMvYxbp5JnZWN88k7s1CfT1b5Q8vVY4FlwYv5v0tLFGjwC/FxYTBA0y7tJN9O97h1MQ+sONbO47tOLHjlY25wDJeOBXeBCl9nN0kEV6MihCO8eZMsXPCUzg5QdUJJ77wqUbA+BU+1YL4KBZeBM0WI2fU5owGOeM2Z4yccZsz9oFdTm+K+KSNTxCftPFJX4OXtPFJANxqSEJgnLuPzb23Wzy3Y2jHyG49ptd5NJoFke1P7vMVmLx1a+3EbrQpZA6Ptffn2pTKdO7hcqM47MYrnd9XjVmjRfDUmlVYznWRHpVrvaUW1COzh1IbdfIRkWr1cCp+oc1qkP1R5nmPqP5s0KZ61DIzy7xP1Sbr3duXscdQN+sRC1mj6VebbNvPhKL0BdSyL1F+lIPVisOen0d8x0d8qYstx6HiREJqZ0m6PxP7n5y7Xvqe2P+Kfnad7m+onc249RO8YIN8wIsDfG+fEzp3pDcGvgGO0NYAPwAOvbl/l872d4LTUm9sAoK80H9BrpNC9xC7wIZmvFMS96Tty+2K5Okzq/jlwQndwUE3Qaeb0FB3uzHS7Q70/up/EJ3Mn92ReP/qT6Xb+v5bJ/tHy+9a22lz0nmgT5gP7EmTtfyRz8AfOYoWPDYV2BO+Aju0Fqhjd4E8Mhi4v/EYZR3ajFQNnUZLHZmNlur6bTYfWfQF",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "541263"
+    },
+    "B": {
+      "column": 4,
+      "digits": "316425"
+    }
+  },
+  "source": {
+    "booklet": "SM_202502_IB",
+    "date": "2025-02-28"
+  }
+}

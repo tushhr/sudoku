@@ -1,0 +1,29 @@
+{
+  "slug": "slow-thermo-missing-arrow-sudoku-9x9",
+  "name": "Slow Thermo & Missing Arrow Sudoku 9x9",
+  "variant": "Slow Thermo & Missing Arrow Sudoku",
+  "size": "9x9",
+  "variant_key": "slowthermomissingarrow",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Digits along each thermometer cannot decrease at any point from its bulb to each of its ends. The digit on one of the ends of a grey line is the sum of the other digits on that line. Digits can repeat within a line.",
+  "tags": [
+    "line",
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/5os-n7p-l68",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVdb9s2FH33ryAIdE9EIVJfH29pku6l7bolQzEIRkDbTCxUEj1JXh0H7W/vuaQyy3a2YQ8DBtvi9eH9OPdS97LfruznrZABfcNMYMUnkpn7qSxxv2D83FZDbQp2U9sv7HZtusayH9j7qu+r9oFddB3gG+eQ5bucXe90s6mNuNgOa9sV7OKz7tfsym5r3VZCfKz10jDNVtVDNbD7zjZMssGynFUtFqOXa2aazfDIlqauAbJhbdhDV61YbyHrwet4e73ZGN31zOz0cqgfmW3hHDZOBcReqUu2tPW2aZluVyzchcxuh7pqzYot7O41e6Wu8L0iZz3TtUVGzhZBkWdjBtOxpW5bO7CVWXZG9yCPuO0j21gw9hmQ8WJbLygRZ27vHWbaVf/ah0DhRs62xdeQCmVGKiRr5GgeGVFjVe+2+m3zrGWJj7eHNtUEJEj3NRu5gyTrDKoxsC/VsEYN9Kggfnr7VtzrujezUrqjDuazkksuuMJP8vk37l8I/s3B+Xz2tP+leNrfFeX8q9j/ehCzg3hTPOH5oXjiYc6Lkr/hIhI84XPB45CAnCMUuQeaEJAdgNSZpAcgcxoXBx+5IiA5aMggJiSeIDIjJJogoSQknCBRRAgS/ROJU0KQp0eQhHSp/PacSiq4prf67gYv8AC9Z37x2QbM3jpj5Z63RVnORSlljMZSIstFmogkFHEAlDaiUMgQRyBTKEQilyLNCE/QfxGwMMKaY00IVQoS0BgWSQQkSkQUizifz8U+xDGI/ZV7Bu4Zu+c7pJHGIkNtwDdRIkXdIMFtgpoSht3ASVkgcr+bE2NvglVIhUISDL4BUndwAt6oD8mSOHpvWMHZe8EKtqMbCX1F+ijMNUgplQsV4dVQePFQCEUHQXKcCpUiHsmpxOiBM5KzWKgcDkjOcxFKb4tVhMrbYhVh5G2xijAebUFKRSDuYmGcJUiY5CRALLwSLlaEWCDrYmUiDJAQ+cHJhdLbYhVh6G2xIpa3xYpYo22CkZmMPBPkmI6xUoo1ySv1/rFCHuuQog5TPnRYTkbu6cgf75BKx3xpXssxX4l85chZEudJfeTIU4Kn9D6xHucln32ihtRKTkYd6JAVDu2Te6cv3TNyz8S9YSkNgNmspMM++eDI/08Izbnxavpgu0bXmHfj/0vbtaab/Dft0BmO0cd7W9/12+4eFxUv3OAUDmu3zQImU6i2dkNT9gisHlrbmRe3CDSrh5f0F7ZbnXj/ouv6COh/32qQnELLqlvWx9DQVUf/3cw6Qho9rI+AhR5wx/franPsCUU5JjDoY4r6sz6J1hxy/jrjOz7jS9ts+KwMcfdEdLXkxf5C7H/0Q/j5DhL7n3G3vC/2H+hqKbkbuxhmbnbHEK+9voL4ye2TdDlOcsxXXEXuvsCcxCgvz0b4/mNR7m8Fp1BvnAMSeWP/AF1Phf6D7AIJlXxSEr8z3pFjRBr9F47x88Ypb2iFB94ket4knfIeEyPe/kDv3v0HpPP5V38kwb+64Kc35PmF9/dXkZ/9/zhMdmPb2e7FzgP8QvMBfbHJRvysz4CfdRQFPG8qoC/0FdDT1gJ03l0AzxoM2F/0GHk9bTNiddppFOqs2SjUtN/K+cxJ3wE=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "835796142"
+    },
+    "B": {
+      "column": 9,
+      "digits": "946278513"
+    }
+  },
+  "source": {
+    "booklet": "SM_202302_IB",
+    "date": "2023-02-10"
+  }
+}

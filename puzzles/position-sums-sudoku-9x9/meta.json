@@ -1,0 +1,29 @@
+{
+  "slug": "position-sums-sudoku-9x9",
+  "name": "Position Sums Sudoku 9x9",
+  "variant": "Position Sums Sudoku",
+  "size": "9x9",
+  "variant_key": "positionsums",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Digits in the first and second cell from the top and from the left are A and B for that column/row. There are two sets of clues outside the grid: The ones closest to the grid give the sum of A and B. The ones further out give the sum of the digits in the Ath and Bth positions in that direction.",
+  "tags": [
+    "math",
+    "outside",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/hfw-ui5-yn4",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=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",
+  "answer_key": {
+    "A": {
+      "row": 9,
+      "digits": "693571284"
+    },
+    "B": {
+      "column": 9,
+      "digits": "852369714"
+    }
+  },
+  "source": {
+    "booklet": "SM_202404_IB",
+    "date": "2024-05-17"
+  }
+}

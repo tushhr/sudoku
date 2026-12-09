@@ -1,0 +1,30 @@
+{
+  "slug": "xy-differences-sudoku-9x9",
+  "name": "XY Differences Sudoku 9x9",
+  "variant": "XY Differences Sudoku",
+  "size": "9x9",
+  "variant_key": "xydifferences",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Horizontally adjacent cells marked by a circle (or diamond) contain digits whose absolute difference is equal to the first digit of the corresponding row. Vertically adjacent cells marked by a circle (or diamond) contain digits whose absolute difference is equal to the first digit of the corresponding column. All such circles (or diamonds) are marked.",
+  "tags": [
+    "converse",
+    "math",
+    "outside",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/8no-lwz-l1u",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVbvj9pGEP3OX7FaKVIrrSL/wth8u1ySttLlmvSuTSOETnvGHG5slq5NQzglf3vejJdgwChq1UoVYI/f7My82fHsUK9n5v1a+Z5KVZgoT/n4RH6CB0/FYcw/z31ui6bMx+L3d+J5MZ/nNl9meS1u2IVIN6l4sdHVqszVxbpZGDsWV69+Uup1qbNcaDErHopGzK2phC8aI1JRLHHLdbYQebVqPoosL0uAolnk4sEWM1EbyLpp17T2erXKta1FvtFZU34UBhzIhpdY8+FJcCkyU66rpdDLmQg3oTDrpiyW+Uzcm81T8SR4ju+PxhZbs2x0CR969gcoLhsmUItK2/e0GgoE1ZWBn4zWIgyTqMWHhalzPOx2QRRg9Odal5QY0Z8Xtm7Ed2U+bypTN9879mbO2sxYm9crOC6WD8T6qfgtt02R/cd0GrP6Jpt283b7dIGK1GvefY5cC21zR+mp+vnlSzXXZZ0PJvR++MqbDibSl0oG+Ply+lm2L5j8zHA6HTxufxk/bu/Gk+kntf11LyZ78Wb8iOv1+FGGgRxPZCrhmbwpGQ4JGHWAhIDhHoh4BcLvgGFIQNIB2ORCqkjJmIBkRADo7Vak/lHYlJ1Ge8D3I0Ke7Z34QXq8JmS/HbJ+xFZhF+E1Hbr+0Dvwg53weT/eYT+Y+lBJbfHO3N2gxxqpgq98+jSRT9wTJV0B725unCKize1TxMSpV0Ep9ilGtMd9ioR2sldBfPsUadyvGI4o9z4FV6tXcYbVMD2TYOydSTAOzsSII6pWr+Kcq7i3HijwSy5zwNdbdILahnx9zlePr0O+XvGaF3ghAs9XAVU4QMv5QxXQW0hykKogQv4kR6EKhkiZ5OFIBSMkQ/IItomzTWCbOtsUo8BvbXFXYeBsvQixUAWOlaiAupPkMEAslI1jxSqIsSckxx5ioc4cC7aJs00wXbzWFnfEam1xV2HobCPYRo5nBJ70srJMsTp5UUexDP/U+iwjly4f6jGWkXvkOETgTyViPvCZOJ8JfNK7yTJx7uxP4nwm8ElnBsvw2ckrSHY+sf+pyyVFLvSSBijaWy7dJV8jvsZc0hEdfYPBJKT5e/iJ/18InfBu5F8bW+kSJ717vjR2mdvOM4aYzSUOfVmb8q5e2zkGmxzzyFCMLdfVPUy6UGnMiub1AVg8LI3Ne1UE5rOHvvX3xs6OvH/AiD0AasxJkOxCWWGz8hBqbHHwzOfsAVLpZnEA3OsGf5fqRbE69IRNOSTQ6EOK+r0+ilbtc/40kBs5kJmpVhKvCyoS0lBNx9s3avtDO8d201dt32Cqvhpvr2moTiRmCp8evAiHEY6Qr+Jb1pN06YahB/kacowhB/EdxOPpsn09nmxvlaRQz9gBibIyf4FuS4WeQfYeCU1kZ0tajft34CLSKXjBjHeKHt7hnjeJLW+Sjnm7xIh3W9C7q9bRv0o6nX5qS+L9rb823bH+z87+bx4mG9d2xvZ2HuCe5gPa22QOP+kz4CcdRQFPmwpoT18BPW4tQKfdBfCkwYCd6THyetxmxOq40yjUSbNRqG6/TaYDlr4A",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "567849321"
+    },
+    "B": {
+      "row": 7,
+      "digits": "725418963"
+    }
+  },
+  "source": {
+    "booklet": "SM_202404_IB",
+    "date": "2024-05-17"
+  }
+}

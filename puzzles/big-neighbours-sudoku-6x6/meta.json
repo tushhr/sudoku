@@ -1,0 +1,27 @@
+{
+  "slug": "big-neighbours-sudoku-6x6",
+  "name": "Big Neighbours Sudoku 6x6",
+  "variant": "Big Neighbours Sudoku",
+  "size": "6x6",
+  "variant_key": "bigneighbours",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Digits in shaded cells are smaller than all of their orthogonal neighbours. All shaded cells are given.",
+  "tags": [
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/pv0-6c4-wr2",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVRrb9s2FP3uX0EQ6DcisB6WLH1zXsOA1OuWDEUhGAFtM7ZQSfQouXUVpL+955JKbNkeNmwoZJNHR5f3Hj4O6+1Sf96KGE8wFkPh4QmGof1HQ/rR4+H/kDeFStllvmJTla/Wc701Nbu341m0i9jNTpabQonJtllrk7K7978K8aGQC8UkW+arvGFPRpfMY41mEcsrdEou1kyVm+YbW6iiAMmatWIrky9ZrYFl42LceLnZKImqaicXTfGN6QrJMcaGGP31nX/FFrrYlhWT1ZL5u4DpbVPklVqyud5dsHf+9TVlqmlUvZZLfKDCNZNGsbqURaEMlUUCyNFPJCc3TBvMaaUrWbDqbfIXbIKYkyyr/IuqLsRvt7fiSRa1GmS0fPjPBhn3uOA+/h6ffedu8fl3SyezwXP7R/rcPqbZ7EW0f+7heA/v02ceRDwNBB8NbRf5tovd2zhw3ch2iec6RyZEIscUOXzkyPglFyEy8JngwZiIgEMoiRM8xNiMjw4IO2SyHxKhZAb4FhFDSm9IYoe8RaC2lz6j/fSqIBZcGmzc4z2OTIO41zqjkw8YdmsH+7Z9wHqINrDttW2Hth3Z9s7G3KCMF46FN0p46kPCKBEeLRThGHsyxhwJj3HsE4gnnPjCH2LBgNEL3wsdH8XCi7BIFiNn1OWMjnLGXc4YOWlBLPaBXU5vjPiki08QT3tkcV+DR5tmcQDcaUhCYOyij8l9tFO8sm1o28hOPaaDMhhkQWTN7J7/genUdi6fagOH4PR271faVMocvKuqMYrjIPNaF4/11jzB/Ty1NhCWq7blHEMOqULrDVm0R+arSht19hORark6Fz/XZnmU/St83CPqv7ZwaY9a5GZR9KnG5L13exh7TCmbdY+YywY3ZL3ON/1MWJS+gEb2JcrP8qhauZ/zy4Dv+IAvdLnh2FTsSEgXRZK2E9H+Ancd3Cii/R03xfu0ndJFkXEuAusFG+QD3uzhR/ud0JUjvSHw1Nk1BPwEeOzN9kOatQ+CU6lLm4AgL/UXyHVS6B1i55hQxg+WxH3pbryuInl6YhW/fnjVTbU63TSFTjdBp5vQse5uYqTbbejj3U8Qncxe3JZ4//K6dhfu4dX3326yf7T8rrOdNmedB/qM+cCeNVnHn/gM/ImjqOCpqcCe8RXYY2uBOnUXyBODgfsbj1HWY5uRqmOnUakTs1GpQ79ls4FFPwA=",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "digits": "465123"
+    },
+    "B": {
+      "column": 2,
+      "digits": "264135"
+    }
+  },
+  "source": {
+    "booklet": "SM_202501_IB",
+    "date": "2025-02-14"
+  }
+}

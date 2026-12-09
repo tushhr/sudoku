@@ -1,0 +1,27 @@
+{
+  "slug": "scattered-sudoku-9x9",
+  "name": "Scattered Sudoku 9x9",
+  "variant": "Scattered Sudoku",
+  "size": "9x9",
+  "variant_key": "scattered",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column, outlined region and the set of shaded cells.",
+  "tags": [
+    "irregular"
+  ],
+  "short_link": "https://logicmastersindia.com/s/26t-3nr-tr1",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVffb9s2EH73XyEQ2BsxiKR+WH5Ls3YY0GbdkmEoBCNQbCUxKlueLK+pg/Zv73dHnSzZGTYMGDDYFvmdj3cfj3f0effHvmhKbUJ6u6nGiFdkpvyx04Q/Yfe6WbVVOQuuF0Xblk25DK73y/rjPsiesuD1U7HeVqW+2LePdTML3r77Sev3VbEogyJYrh5WbXDf1OvABG0dZMFqg6EsFo9Bud62n4NFWVUQBu1jGTw0q2WwqzEvWq/j1xfbbVk0u6B8KhZt9TmoNzCONazS1J++s5fBoq726w3N6n1brTYg2ZQPq3oTFJslW9+VbVDfB7vHYokvye/ue/3zmzf6vqh25SQ3HIRwPsmVUVpZfIyaf1U73qv6yuJsPnk+/Dp7PtzO8vkXffjtOJ0ep9ezZ5WEaua0SpwfEh5MaLsx7sapH6OoG1M/xrQalq5gyWVqlqtXSkewo+ZakXKuLgYC1nAK/IkzpHCTq2wg4CXYgAhSEBgL2EZyFExBLVfxUZCB08hLZk6WZOw2GgjY7fQoMCGvGfg1IesMrJgQwRqxNyGTSwcSwzpDy4b5Di2bs1WWtzDYk7FMeejdMcOhjjuNlYnY+1AnYu9DOwnbQRp5CQ7TzJ7x/CBHmmpVNEjf22sUTgs9Odr47Asse8OLLT9vkGb64Pj5Az9Dfsb8fMs6r+HGWtSxRUpZcMAEADQ9QJVbsPAg09YhNAxcCADuHhgAhMgDC4B89sABgK0HEQCi5EGsLWUkgwimqQYYJFiTCp0UdCiDGGRGO6oJAphoR2fHIMH9RKFkYDLthAEm2lG9MIjSgVoMNao/D6YaAgFQi7sYuDgBEAMxnMY4Vg8iAKETw0/c7dTFFqBnQKa76DiLNU5M061qJToZ/BgJ7xRBzDo/NqG7VsILpxBI3HAK4pSPMRIDdFiRRDRCRGULmACIAWzbpmI6xTEeAUynEvgE1lIxTXQSOTkExEpAbATWRwBrkVgjIKGyEbbQMyAQ9d+Qtd40/PQghempmOYfHtnPFPuhW8irwVoPkBQQiGmskdPmHKXq9AYovL0fMBiBVNRSGOjTEolkJZEwAeh3StHpAdSo5r0fBJFuR3/aOHq603wqI3cEkBoEx805ugy9GtLfSL4ZSn/JREO5IzlqsIauOQ+QfH2V0BopZ0yQiZL+KGdHt4qvEsprMYDadnI+mACIUwRxAKAmVwCbluRzSIojwIUCwQD0dEIKiEQUBwyBhIoCMgRGrBnETS4uTGBaQoV860vTZjiSTM4UwBlhYCiiPQADIwYsdkr3r98c7UdChTIbAIqoZEhGd1V/2qi5rM9RgGl/wMhRr4YL+He+hi/5GfEz4es5pR5hMskRceq5hq/k/yWhVuh639yjl0Mz1PV8V3WzLqojvqybTdkMcLlpm1KhT1K7urrddetn3GVplm326zssGYqqut5S1zYSrh42dVO++BUJy+XDS/p3dbM8sf6pqKqRwLe/I9Fi1SyqsahtViPMP8ojybpoH0eCO3TIVbl7XG3HlhCUMYG2GFMsPhYn3tbHPX+ZqCc1UYt6vVWT3FGnTn1oNjtc6MOPvjeRhlUffkEj+m52uKI+NFdKO+4JWMli+rqbot1AjpICSS+7DifE/Mp3MhGmHzA9bVIO72f54UYr8vWKDdBUres/wddzIQy2d9hRrgYx8d90HXXnkZqbC6YsXwjx6ZE47aEjTlPPm2anvLtNEm9/ordv/wPS2fyLPxPzD/8O+FZ+2AP+u5bub++Vp67u6ubF0oP4heqD9MUq6+RnhQb5WUmRw/OqgvSFwoL0tLYgOi8vCM8qDLK/KDKyelpnxOq01MjVWbWRq2HB5fMJz74B",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "694237518"
+    },
+    "B": {
+      "column": 9,
+      "digits": "839172645"
+    }
+  },
+  "source": {
+    "booklet": "SM_202503_IB",
+    "date": "2025-03-21"
+  }
+}

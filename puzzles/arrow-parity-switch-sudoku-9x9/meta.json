@@ -1,0 +1,29 @@
+{
+  "slug": "arrow-parity-switch-sudoku-9x9",
+  "name": "Arrow Parity Switch Sudoku 9x9",
+  "variant": "Arrow Parity Switch Sudoku",
+  "size": "9x9",
+  "variant_key": "arrowparityswitch",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. The digit in each circled cell is the sum of digits along the path of its arrow. Digits can repeat along an arrow. Adjacent digits along an arrow (including the circle) must have different parity (odd/even).",
+  "tags": [
+    "line",
+    "math",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/qij-6ct-mqb",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=zVbbbts4EH33VxAECrQo0YrU3cA+OLduu0nqNAm6jWEEii07SnXxylLiOmi/vWdIeS3bSRcL7MPCtjg85Jy5UDP0vB4XX2shLfo6rsCIjxO6+qcCT/8sjVviIqnSuMt6ZVk8sH5UJtU3dv6QVKNbdq6JWLgI2eEiymZpLHp1dVuUXXZ88l6IfhqNYhaxcTJNKjYpi4xJVhUsZEmOIY7AEWczEI7iNAXIqtuYTctkzOYF5Kgye4x+NJvFUTln8SIaVek3VuQgh47eAudeqH02KtI6y1mUj5m9sFlRV2mSx2N2UyzesBfqAN8LmDCEK91RUo5SbDJOzLUT8zpjxcRsnLMoLfKpxmdRdUsLGqWUvGEHZs8oylkZw0V4qrdj3uzoje+QiLzapFuts5dJPkrrcdKYMO68Ylk9r9htdE/uTiZxSQQzk/+XxXj8Nr6P81dvxMejIzGJ0nksPny5Pd4veg8HvT/vg+rqSr6z6vfW57uju9efsj/eJ3Ypj06D/kn/JFHT3u/7e2fe4WuvX88vq/j+LJN7d5dXF5P+52movh2eXjnLq4+W++Fq8va+d/lbZ0AvA37DzoBLLrjCT/LhD25eJ/5Dw+Gw87j81H1cXncHw+9iebkWg7V43n3E87T7yG2Hdwd8jwtHcI8PBXc8AmwOU0QvuCsJCFpASIC3BjybAHcN+IqA3po0sAgI1ztCDbSsSEvrtMxIyyXEaSFKa7UMSaV9aWvZWqvlnXR2EFfz+C3E03v+5kFypE7Rl1WKfMH1y3J9jvKquFCrMN2dBagdaWWlnxdIuVja3QGGgRMKTwnfFUGA4pdA/EB4rnCVcG3MQhswlhRNpPSFtHHoDlDXB0KgrQBgwVND8B5odks/Xf081lYP4bhSoVAODkfhbQGHcn0ju75QPo6VZF+i2yB6kgN0nxAZJTkMhS2NLkZhK6OLUdiO0cUobLfRhVuK3h1tCx3MQ45J9izYQga1LQe2gsZWIGw6c+KxFGwZXYzCto0uRtgyuhhhq9H1AvA3fnqI0W9s+WSrFRcdkJbhm9/kwUce2v74jf84E+U3/vvw32/iRYu2ZROvRLyy8VmSz638yMZPCT+l4cS4GZdccSKH0sSCETLFgkP7rI9uXz8d/fT0kfpUtZ3OAHcF3RTtj/f/Qqg5NbfSaVFmUYom1cz3izKPy9Yc/bSMOfoVnxfp9bwuJ2jS1/p24V3TUdsrG1heZzcga0NpUczosnmCYbW0ASbTvCjjJ5cIjMfT56ho6Qmqm6Icb/n0EKXpZix/1RGCbkPmutmAqjLZmOsGs4FkuAY3gJuowt+E+W0y22RCkjcdqKJNF6OvuNI2udfp+N7hC97hoyKb8c4AlUMn/LgMu8szsXyHjtm6iMTyDBfMSXd5SvfLgHOBjsWzOq0S/CsoYJUwtDx0qAEpuRAPDQe6KV5+Widp34DSgnxqWrcD8QvE7R687HcHS1twMr+nCUjkWXGPEIx7NEcANwhywFtpEmixq7uzMUitu6eDWC2sQoHbz4YCTVCtQiHRhELSdihNrBSKOffrY0NEcVz8R3GEw+/m4Kx/9V+gfek9d4f9+sb5xxa2aIq9KH9R7+vFbfiJqgf6i8JvrT6FP1PjrdVtfKegydndmgb6RFkD3a5sQLvFDXCnvoE9U+LEul3l5NV2oZOpnVonU+1yHww7WvoJ",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "172438596"
+    },
+    "B": {
+      "column": 4,
+      "digits": "714392586"
+    }
+  },
+  "source": {
+    "booklet": "SM_202603_IB",
+    "date": "2026-03-27"
+  }
+}

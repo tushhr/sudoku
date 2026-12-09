@@ -1,0 +1,30 @@
+{
+  "slug": "arrow-skyscrapers-sudoku-9x9",
+  "name": "Arrow & Skyscrapers Sudoku 9x9",
+  "variant": "Arrow & Skyscrapers Sudoku",
+  "size": "9x9",
+  "variant_key": "arrowskyscrapers",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. The digit in each circled cell is the sum of digits along the path of its arrow. Digits can repeat within an arrow shape. Each digit inside the grid represents the height of a skyscraper in that cell. Each number outside the grid indicates the number of skyscrapers that can be seen in the corresponding row or column. Taller skyscrapers hide shorter ones.",
+  "tags": [
+    "hybrid",
+    "line",
+    "math",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/i7n-nvi-1qr",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZbb9s2FH73ryAIdE9EIOp6eUvTdhjQ25YMxSAYgSIzsVBZ9CR5dRy0v73fIelYst0NA/YwWJejj4fnxnNxv1nozxshJV1BKjwBSoRRbG4pfXMT6uF3Uw+Nytll1+kv7Cd2/fmxr7pyrbqeXRtBLNtm7PW2XK0bJS43w1J3OXv77hchPjZlpVjJFvVDPbD7Tq+YZINmGatbvFRZLZlarYdHVqmmAciGpWIPXb1gvQZdDpbH7i/Xa1VCq9qW1dA8Mt1COPYYFhj3wr9ilW42q5aV7YIF24DpzdDUrVqwO729YC/8VzeQb6XtN1Z1VzXgsBb0xoJ+s2L63jL2rGx0+2DwdTksacGgFI8L9sryVGXLOgX7BvalHpYQDsCwsH6JYF1A9+uDK3Xb1wt18BZbO9WrFpIIW6r6YTmQppL1z/G28YEGMvWCGXHtZnWHFfg5FVi3i7oqB2Xl7bnuR9JohWTBzjt4rFS7j3+lOxiz1hABv8kF3bnAXrCbsmkgaixnSZp7nPpAOlrVk7Piw5s34r5sejUrKLvwm88KLrngPm7J59+4zUP+zcDZfPa0+y1/2t3mxfyr2P1+INMDeZ0/4fk+f+JBzPOCX3IRCh7zueBBQsDLAxCmBGQcukmf4FFAQHgAEnnEIWVECMx5RvyMkHiEhEbMmCfxj+UkISHpGDH2PiuHF9L48sfel0RwkzC31xRK8O19Ol3Atjdms2+eN4iN2AV5UYSpCAIRhHNRhJkIIryfLxmFQsaZkCneaTBeSlKRAZQe6DgQcSiSTKT0lUiBlpD4tD9BX4gS3KmQIamAl5AEiUkEybC3QLSEDNA5QvSRMAESRQI6oTLL8JX6IpUijkVkuanbSJHFIkvmcOGVccQzz8g83xoHXyNGfuwJP8Hx+MggKPQzz9KZJwLP4niLwLc43oiFwwPgkcMj4LHDY+Cpw1PgmZOPIPgJ0sfoSqELR250IbiexfGGLovjDV0OR0MNKNOMLuCxw2PgqcNT4Nlejg+ZDvdIPlLH0OHULw9JYugYNPLC0MnUHg/JamgcvnR+SfglkehEh+CnsjA0+EPHb5JlFJ/I8UeYDxGS29Cwc+xX5OxEWgWRsxOnHURkJw7tkzm6K/MMzTM2R5pQJc9mlKuuMTz/kFz/J4Qalhtx73W3Khs0Lvd9pbtWdaNv9O5OcfQw3uvmtt909xh9PDcdUBjMNuEJ1Gi9pvk0AeuHVnfq7BKBavFwjv9Od4sj6V/QqidA/+emhJFjyE6/CTR09eTb9J4JssIYnAB35YD/CP2yXk8lIShTA4ZyamL5uTzStjr4/HXGt3zGK71a81kR0F8UmhFZvrsUu59tC94PE7H7FUPiXb57TzOi4KZ9onsYJnQvtJBn8pNZJ+rK9XF0OswU0+XR19CSi5NWvPuYF7tAcFL10gggkq/0XzDXmkLfMPYODhV8FBK74oad00gt/NJYvF84Yzd69N5uIq3dRB3b7Rwju+2B3r49GH3zXxmdzb/aI5H/alKPJ92PBtfug8BFH4awtLn+fir8Y5vZuoLU3dmaBHymLIGeLT+Hn1Qg8JNaI4Wn5Qb0TMUBPS46QKd1B/Ck9ID9oPpI6nEBklXHNUiqTsqQVI0rsZjPDPUd",
+  "answer_key": {
+    "A": {
+      "column": 4,
+      "digits": "125349786"
+    },
+    "B": {
+      "column": 5,
+      "digits": "368271549"
+    }
+  },
+  "source": {
+    "booklet": "SM_202504_IB",
+    "date": "2025-04-04"
+  }
+}

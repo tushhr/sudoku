@@ -1,0 +1,29 @@
+{
+  "slug": "rossini-sudoku-9x9",
+  "name": "Rossini Sudoku 9x9",
+  "variant": "Rossini Sudoku",
+  "size": "9x9",
+  "variant_key": "rossini",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each arrow outside the grid indicates that the digits in the first three cells in the corresponding direction are in ascending order in the direction of the arrow. All such arrows are marked.",
+  "tags": [
+    "converse",
+    "neighbour",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/nuw-92y-top",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zZbfb9s2EMff/VcQBApsABHotyW9JWk6DGizru0wFIYRKBITC5FEj5IX10H6t/d7FO1IsbyHAQMG29T5w+Pdkccj1W4K9bARrktfPxaOgCSCMDI/1/XMz7GfL2VXyZR9Um1bNiX7bAazZJuwq21WryspzjfdSumUvf/wqxAfqyyXLGNFeV927E6rmrmsUyxhZYOHzPIVk/W6+8ZyWVWArFtJdq/LgrUKctb1Ov34bL2WmW6Z3GZ5V31jqoFxjDEqWj2+8S5ZrqpN3bCsKZi/9ZnadFXZyILdqu3ZG+8tvleknWnoU29bFvLFadkUZZ51su19EzeuW/ZYdisb3l2p244Msp+6ElETa+SWUFUwcvfzfia50lq2awWzzT1MaZl3pUJ42gSetbnsu5QupN6PetFTdwaYaM/YOZy1m330rbFSZ/pBFmfit3fvxF1WtXK2oPzhs5wtuMsF9/Bz+fI77zPNvxucLGdPu0/p0+4mXSyfxe6PF/Fz+oT2On3ivs/TBb/gIhA84kvBk4hAxGGfbKJxPSLBgHgxEX9AQqNz/mLGnRs7h1Fw5xqnX/dO54KbSd5c3MC9hzF+OMTXB0yW/GNMQUzgZBIH7jSeA4dHOCSMwF/hiGZ5rD0nfKw9nzYST2PXmTbuOif0/RP8xJT6FB34YdHd6IR+HExmw42n0+HGtPAT+okzrZ9MZQQb5J3ZJp5pv2C7ip1v2remdUwbmva90bnChvIiR3hzbB8PxTAPhUdOSU4c4Ts9x1P4Xs/xFD5tN5J98NDyEDyyPAKPLY/BE2s/8uELm8/4iuELu9n48uGr53jCV8/xhC/Lcfr6oeUheGR5BB5bHoMnezsebFrukH0kxcjBeF4OkmLkCDISauT5OB4HCTJyInzXzsvFvFwkguQA+oHVD6AfWP0A+sP1Ca1+iMuENpWREedwXqGNM0ScoY0zpHWmOJG0P03qLk0bmDben07Ps9kC7u0Rd/jM/1+Ejl57NV4rXWcVjmD7/1LpRurBf9l0WnKcxrxV1U270Xe4MnlqznJhWLOpbzFkiCql1nTRjGB53ygtJ7sIyuJ+Sv/WXD2jjsesqkag/WuDu2aE8lLn1Rh1uhz9N7U7InXWrUbgNuvwPtGuyvXYEhZlHECXjUPMHrJX3uqXOT/P+JbPeK7qNZ8tPOGh5um6S9Ldudj9gptncC+K3e/YXB/S3TXdfAuOO8mcHkbJh3jViziWsDGpn+Blr+lAvO5vxADiV4j9wty870d8TBe7L4KTmwszhEReq78Rax8G/Uekt5jNgg/Wo++xd3av69IJeG6i3Xf8c8wknozZzuk/jjmhmqV0OCffNw7FPXj1GL4R/Ltjf/IciYzOnJzNtrbklJ6sOuCJwgOdLDDLj2oM/KiayOFxQYFO1BTo67ICOq4swKPiAjtRX2T1dYlRVK+rjFwdFRq5GtbaYjkz0g8=",
+  "answer_key": {
+    "A": {
+      "row": 8,
+      "digits": "759431628"
+    },
+    "B": {
+      "column": 1,
+      "digits": "219586473"
+    }
+  },
+  "source": {
+    "booklet": "SM_202604_IB",
+    "date": "2026-05-01"
+  }
+}

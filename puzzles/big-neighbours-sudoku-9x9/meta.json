@@ -1,0 +1,27 @@
+{
+  "slug": "big-neighbours-sudoku-9x9",
+  "name": "Big Neighbours Sudoku 9x9",
+  "variant": "Big Neighbours Sudoku",
+  "size": "9x9",
+  "variant_key": "bigneighbours",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Digits in shaded cells are smaller than all of their orthogonal neighbours. All shaded cells are given.",
+  "tags": [
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/81f-s7h-m4z",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVti9tGEP7uX7Es5NtyePVq+du9lsLlmvSuhCDMIds6W0TWupKcOD4uvz3PzO6dJdulpVAotjSjR/PyzK5mttnMzZeN0kP6+yMFiV+gR3x5o4ivIeND9VC0ZT4WF8VC3OXFYjk1m7oR9xxDJNtEXG+z1brM1fmmXZp6LG7f/6ro+lBms1xkYl4silY81WYltGiNSERRQeTZbCny1br9LmZ5WQIU7TIXi7qYi8ZAz1prY/2z9TrPkDjfZrO2/C5MheDwYZPafHvnXYqZKTerSmTVXPhbX5hNWxZVPhdTsz0T77yrK4rUkFezzOZ4QYkbkdW5aFZZWeY1pUUA0DFPRKeohalR1sJUWSmqt/rPxDlsjqIsiq95daZ+u7lRT1nZ5IOUVhDXZJBKLZX0cGk5+SHtHsgfDCeTwfPu9/Hz7nGcTl7U7o+9Otqr9+NnGYRy7CsZJCwibYUFo5hF7FsRWTFiMRqySOy7xDrooeektdXaGmvP4X5gZWDdtMuuQxtNh87e8dCRs2NCYHwHxj5sUnkhVQCGcgLuDGAhNC+FkhQtlX4HQJgUxm9ABH6pjPfACKWmMtgDCRj0LPSQkbCDaLDqhdUe23Qya49TdwJrj+me7/nrAKuSyqRjEzC/0SuCyvX4GffPr/XHSmY1PtLHe3RIC7u3yOHRG/jdsLfH9wdsvtr5fL/i+5DvId9v2eYaeTwvUR5tlIevLPCVF2KNSA9j5cUolPRYo7WxDKSPQuUl+I5ITxLla+sLqXzP+kIqP7C+kMoPna/vIReK5lwYFxG2kPRoiFxYHs4VIBdK5Fwj5dPHRnGGHnJZX0jl+9YXErmsLyRyOd8IIylyPCPUGLtcMeXq1BXb+JDQ3TrEWIcun9jxj1E7NQjr4B+7emkealevRr3acdbEubM+2vHU4EmfFethvy79GhNrSI3FOtZBUy3YtE+8dZd8D/ge8ZbG1O2DQRqEPJa7v+j/hdBQc+fAnakxQDHc3POlqau87jznVVvnEnNONqZ8bDb1Ew4HOeYpqRirNqspXLpQacyaJngPLBaVqfOTrwjM54tT9lNTzw+if8OY7wHNnxsM8R40K+pZ2Yfauug9c/v2kFXWLnvANGtxhjbLYt2PhEXpE2izPsXsS3aQbbWv+WUgt3IgZ2a1loPUpyOczpFkvPuodr9gIHUOHLX7iIPk/Xh3R+dIKqXyeXqwkQf1eq9+4vekXVpQD6Hf2dkZQP0M9XCc7T6M092DkpTqggOQKlfmK+haKvQMslMUlMrOktg37kB0GWkKnjPj1xevvCmX400lON6kWt6kHfJ2hRFvu6GPt/8B6WTyYrdE/8PT3J6Q3dPi383+vx0mW9d2pj7ZeYBPNB/Qk03m8KM+A37UUZTwuKmAnugroIetBei4uwAeNRiwv+gxinrYZsTqsNMo1VGzUapuv6WTAWs/AQ==",
+  "answer_key": {
+    "A": {
+      "row": 7,
+      "digits": "364721958"
+    },
+    "B": {
+      "column": 8,
+      "digits": "971862534"
+    }
+  },
+  "source": {
+    "booklet": "SM_202501_IB",
+    "date": "2025-02-14"
+  }
+}

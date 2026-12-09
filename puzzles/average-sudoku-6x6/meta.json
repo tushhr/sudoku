@@ -1,0 +1,29 @@
+{
+  "slug": "average-sudoku-6x6",
+  "name": "Average Sudoku 6x6",
+  "variant": "Average Sudoku",
+  "size": "6x6",
+  "variant_key": "average",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. If the digit in a cell is the average of its two horizontal neighbours then the cell is marked with a horizontal bar. If the digit in a cell is the average of its two vertical neighbours then the cell is marked with a vertical bar. All possible bars are marked.",
+  "tags": [
+    "converse",
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/nbv-fy8-59n",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=rVVvb9q6F37Pp7As7dWsjSSQf9JeUNpNq1p+7dr9eleEKgMGsjoxS0LLUnWffY+dcEmA7a66VyHOk8c+5znH8Tlkq6m6XzEPl+OzNrNwOe2Oud22/unLwn0d5VKEpPcgUj4X5MoYEnftkpM1j5dSsN4qX6g0JGfnHxm7kHwiCCfTaB7lZJaqmFgkV8QlUYKH4JMFEfEy/04mQkqQJF8IMk+jKckUMM/LNaU9Xy4FTzMi1nySy+9EJXAOG7MkVY+v7D6ZKLmKE8KTKbHXDlGrXEaJmJKxWr8hr+zjjzMjUTqELa+UM0PzKi81I1EO6lERJBMVtyrJuSSJiOaLsVohBqwug92Yxzy9h85jlC/gtG415ukb8mJdMHk0eZHo3yZGsYclS5Vl0VgKzWSEp6KyeIOdYP97/57NuMwEO/3y9ej4vvd40vvrbffWcT4PZq+/Hl9+/jq9+b912Y7epu2B9JPzi+Mj+fpDcXu+wAE4Ee5FpiYLKfiUF7c3p2uZvPfni5nVP130/RlP2tk3/zp4OLp896411KcH96g1pBZl1MZt0dEPWp49+sPQwaj1VHwKn4q7cDh6ZsXnLfS38Cp8wjgIn6jTpuGQHlHWYdSlI0YdVxMdCintHqytCahtCM+YuFvC72iiuyUCs6K3cQopywh+2Qh6jPIU5+3uCp85h+HGqLs3AbNrBM0Kx4zHZmybsWvGMzjt+Mz2AhrCXEPtChBVZwfWBjptJFLCjl2DjoGejQVbaCGlEnacGuwCIqATSFoQsrrQtJF0N2CW3haNPXwlH6oa++gDAbQ0DmxmawVgPJmtJTTvesxy/QrDp1v5dHd8epVPDz69yieCsrzSp+VjvU7caGG9ztzgZgxWUK0PHOAqhqADjORsJHdjPlXfjB0zumafPX10Wq2h45ruVl7/AutzXHW/gUpjLnGeq/e+ShOR1t5FkqeC4mjTTMm7bJXO0BXvTBejYVmB9ZkGl6ziMZzVKanUUje1Ax42Uw0ymicqFQenNCmm81+50lMHXI1VOt2J6ZFL2czl2wrtpkFNonQim1SeRo13Uz0NJub5okGMeY6/oGwRLZuesMnNAHLeDJHf8x21eLsdzy26pi06UfGS4pAwFJFuRUFY9FjxAe2g1rNYcYledB4WA92KhrRsAPFKovkqqaBacShu01i6gCelDxvwxsxr1C9Jqw08KLsSes4nLfEFr7tNprgIh8U1o3r+yDjRkMbqAWmUIep3JDFGokNa2yqkg5zLVluJ6t7UM4lsJv4kHVjC1SYdDct0NNpNp8pXp1J++7uz/z6PYPRcfrz2i/466l39T5p02Tf/scGsqyJX6W/qfDu5Sx+odrC/Kfja7CH+F7Vdm93l9wpZB7tfy2APlDPY3YoGtV/UIPfqGtwvSlt73a1uHdVugWupvRrXUvUyH45aBv0E",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "digits": "251634"
+    },
+    "B": {
+      "column": 6,
+      "digits": "356124"
+    }
+  },
+  "source": {
+    "booklet": "SM_202604_IB",
+    "date": "2026-05-01"
+  }
+}

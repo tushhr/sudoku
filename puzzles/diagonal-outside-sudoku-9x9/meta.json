@@ -1,0 +1,29 @@
+{
+  "slug": "diagonal-outside-sudoku-9x9",
+  "name": "Diagonal Outside Sudoku 9x9",
+  "variant": "Diagonal Outside Sudoku",
+  "size": "9x9",
+  "variant_key": "diagonaloutside",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Digits outside the grid must appear in the first three cells in the direction of the arrow.",
+  "tags": [
+    "diagonal",
+    "outside",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/q9d-hr5-qup",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zZZbb9s2FMff/SkIAn0jClE3S3pLcxkGpGnXZCgGwQgUW7GFyqYnyavrIP3s/fOQjiRba7wBAwbZ1NFPR+dC8pCsNzP1ZSOk1D8vEo6AJPwgpL+ULv0de90VTZkn7KLI5mqVlezDpqmLWc5uyQqLtzG73GbLdZmLs02zUFXCrt//KsTHMpvmLGOzYl407LFSSyZZo1jMihVueTZdsHy5br6xaV6WgKxZ5GxeFTNWK8hZY3TM99l6nWdVzfJtNm3Kb0ytYBzfkEqlvr5xz9lUlZvlimWrGfO2HlObpixW+Yw9qO1b9sa9wO9CG6v1K8rhxeNyU+997CN5LCqwZlHlOUVY71/MiiqfNoVaMfVIIKsQwFvx4epKPGZlnY9S3Z+4JqOUSy64i7/kk+/c9Dz/TjiejJ52n5Kn3X2STp7F7vdWjFrxNnlCe5M8cc/nScrfceELHvKJ4F6oQRBy+LJkrIkXRh0UaeR6QQfFhPyW+A6RcYdITSQMtsgY9zvfha5G4yhukXSIda1Lab4MOsakS2r+uPup8eB2EpIhobM2aRlRN6AzWqUooO86WcuI+kYGnbRlRLb60Uame14Q+lpSj/+x7/Gx4DTA97eY2w309j2f7ivEXJobxbyYL/aK2uVJijqOkxT14J2iSGN6kqIe6pMUD5KRuh1UHEhmUJHmzykWzayCJmn8zKSZbCdp0hQ8yfs+89dt0nwNBqaMmbfW24udQRs0nU/T7MzDVzQ7Y/eKZmfwfqKJErmiQnGpvcNqJXYetRfUOtQG1F6TziVKyg0d4Y6RoItlcRwIN8Y01XLsCM8xHHfhuYbjLjwsXiR74IHlAXhoeQgeWR6Bx9Z+6MEX0iFfEXx51pcHX4bjDl+G4w5flmNf9ALLA3CsqcYXeGR5BB7v7biwabmj7WO4Sfb7eTkYMpJDyBgUksf9eBzUOMmx8KTNSyIviUrVsg99XWMkQ9+3+j70u/0TWP0A23yAyU4y4uzmFdg4A8SJ1dLIup91nBi0zzR059T61IY0pGO9PY1GKfzb3e7lGv+/iN6F7WHlRlXLrMRubJ/PVbXKq85zvmqqnGNj5rUq7+tN9YhDDE9oWxfEVpvlAz7polKptT5p9GAxX6kqH3ylYT6bD+k/qGp2YP1rVpY9UP+5yRBkF02Lalr2UVMVvWcq3x5ZZs2iBx6yBke9elGs+5bQKf0AmqwfYvYlO/C2bHN+HvEtH/GpWq75KPWwmvj64BMnuzOx+0Vv0u0JSex+w8nnfbK70QeflNOShNWDlFyIl634md5r6dxAiVUKB6UU2zhc6B08PVqGdx+TdHcnuHb1jgxokS/VXwjXhKKfEewDEkp5p0vMG3uCsx71KnhGEe9fDMTttXFr0cStpcO4bWI6bjOg99f/QdDx5NkMifOPjp/dg9G/W/tfXUy2tuxUNVh5wAPFBzpYZJYf1Rn4UUVph8dFBTpQV6CHpQV0XF2ARwUG9jc1pq0elpmO6rDStKujYtOuuvWWTkYk/QA=",
+  "answer_key": {
+    "A": {
+      "row": 9,
+      "digits": "857219463"
+    },
+    "B": {
+      "column": 2,
+      "digits": "963872145"
+    }
+  },
+  "source": {
+    "booklet": "SM_202302_IB",
+    "date": "2023-02-10"
+  }
+}

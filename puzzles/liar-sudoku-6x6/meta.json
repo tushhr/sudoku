@@ -1,0 +1,28 @@
+{
+  "slug": "liar-sudoku-6x6",
+  "name": "Liar Sudoku 6x6",
+  "variant": "Liar Sudoku",
+  "size": "6x6",
+  "variant_key": "liar",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Digits placed in the cells with given small numbers must be one higher or one lower than the small number in that cell.",
+  "tags": [
+    "consecutive",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/ijv-r17-p0u",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVXtc9q4E/7OX6HRTD9V0/ML+G3mPhBCeukllDTJ5IqHYQwo4NS2OFsG4kz6t3dXtn9gIL27393YFrvPSvsi6VmyfC6+5cyGp6MxjenwtDVNfZZ6S1Rjd6GMuEeuwiAlt2oVsbYW6W+DeBVx1s3lUqRgv75kbBgFM04CMg8XoSSPqYiJTqQgFgkT+OHBbEl4vJLPZMajCEAil5ws0nBOMgFyIMs55fpgteJBmhG+DWYyeiYiAeewRk1Jxead0SMzEeVxQoJkToytSUQuozDhczIV2w/knXEO7zk6y8gKc5vXMTF+RjahXJJFuOYJyeIAMkryeMohZJxnkkw5hORkGS6WPCUCXtAisQEFUi397C8rfUMN6PwDRGafLy7YYxBlnH36urzqie7mvPvH2pGjkf5Ryy+1h6eLp/df4t8vQzPVLwbO8Hp4HRqL7m+9sxur/94a5tm95OubWD97uh/dPQ4fFq7x3B+M2sXos9b5NHr8Zd29/7Xl40HBN275VKeMGvDpdPydlsdMvyvYHbdeii/eSzHx/PErK+53orMTb70XGAfeCzU16vn0jLI2oxYdM9rWEWhTCIXuAXUQ6O5muGpGp54BjnRwZNkWwpCCrhapVTgJNddADTJGzTZUzFozlQ0Doma1UTMrrfRZaY6mbJVPR1MRqnXOnk9I6Gtdmc1okMI1mtzCBZZ1bmDoHBlg2YXaFkONd7BTrDDVeK5GTY0dNV6pOX0Io7cdpndc6hmwGx2X6TbERdmG03Jgq1B2gHq4Byi7BjM0U8nwywwdqkLcspmOqSkZfFqVT+vAp135tMGnXfm0DZBLn7oD891qvgvz8biU3MxBd6v5rglylYPbBrkDMhT3oErsqbGtRkuVbuMVarV801INpXz+hYz3ueo5A5EC1eBeV3pPpAlP93SeyJRTuOI0E9Eky9NH4PtE9Q7qlSTctzSwkr8NKBJiha3khIfa1ADDRSJSftKEIJ8v3nKFphOupiKdH+S0gV7TrOXPPICi96FZmM6iJiTTsKGry91A4kAuG8A0kND1s2W4anqCTW4mIINmisG34CBavNuO1xbd0hadiXhF4ZIwuGnYklyv6LLiY9kh6t7FihvoSddeMcCW5NOSn3EeyRB6voCoFQZ8UwsNEPs78UHZUepVrUcDefC/lgF9wD/ifzH0/OKOUQx/phygSGOxhhLK9FCHAqZQpE/3tomZYKjabd3rgBddVURt+JulgKu6FBTLUlA6LKWqFUspz31y9d/X4Y5fy4PT/9HfR9n7y4b7//XPv2w024rsIv0J33fGQ/gE6wH9CfH3rKfwNzi+Zz3EjwiNyR5zGtATtAb0kNkAHZMbwCN+A/YGxdHrIcsxq0OiY6gjrmOofbr745aSfgA=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "645123"
+    },
+    "B": {
+      "column": 6,
+      "digits": "416352"
+    }
+  },
+  "source": {
+    "booklet": "SM_202601_IB",
+    "date": "2026-01-31"
+  }
+}

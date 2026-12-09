@@ -1,0 +1,27 @@
+{
+  "slug": "the-greater-sudoku-6x6",
+  "name": "The Greater Sudoku 6x6",
+  "variant": "The Greater Sudoku",
+  "size": "6x6",
+  "variant_key": "thegreater",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each digit between adjacent cells is the larger of the digits in those two cells.",
+  "tags": [
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/gsn-d0i-rrp",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVRhb9s2EP3uX0EQyDeiMCVZsvQtTZNiQJq1S4aiMIyAthlbq2R6FL24CtLf3seTPFuyh2EbBln04+PxeHfUu2q7MF+3IsETjsVQSDzhMKI3HvqffyTeh9wVOmMPK83eW62ctuyeNrN4F7PrnSo3hRaXW7cyNmO3H34S4mOh5poptsiXuWNP1pRMMmdYzPI1/rSar5guN+4bm+uiAMkcvC9tvmCVAVausWn2q81GK1sxvVNzV3xjZg3n2EMm1jxfBFdsboptuWZqvWDBLmRm64p8rRdsZnZv2EXw7vrgbqbds9awXfyGKNeOYqhYXlEQhbJLZGieaEY7sOYDNJVm7tk05m/Ezzc34kkVlR5MfJXwTgcTLrngAV7Jp995U2P+neh0Onipf8le6sdsMn0V9a8HOD7A++wF4132woMxzyb8LReR4DGfYgg8AU+S3AueDHtESsTlYUuQpJ6JuBjtmcYmPmbI7+iYiXq7Qik9Ex4zYc9PKEc9P2EQ9/xEQzodBfqTGSUdz0heUgm+7EuQCK4sbvnxHt+XQ7L7RLGht4BtN7Q5oPEBJRV1SOM7Goc0jmi8JZtrHCOjsZAjVCpAHUepkL6wHie41jEy93gMgfhKeZwGIhgif2D8i0CiXp6PEyFjxEwYPuPWZ9zzmbQ+E/hMWp9JANz4lGPY+xTpLNinrX3ajUGmrX0aArcxpBEwbiJAcp8pxSsaIxpjSj3x39pgMAljkn3z/AfsP/y2JdwZW6oCAmjnV8autT2aQ3BWc2iBV6Z4rLb2CSLkGSlJELfeljNsOaYKYzZezx0yX66N1WeXPKkXy3P2M2MXPe/Pqig6RPX7ViHIY2qe23nRpZzNO3P6GDtMqdyqQ8yUQy+tVvmm6wlF6QbgVDdE9VX1TisPOb8O+I4P+NyUG45LxY1EvtekWf1J1O+bFrFvSqL+hGbzIavvfK+ZcNITtEBGAeD1AX6mdY+u2j4zBL5rZB8BfgHsa7P+mE3qB8H9UW/JgYe8NH8g3CYUP0ewMyQ04UclaVbaptme6DV9SRHvF87EHR7i9rCJ26N+3G1iPu7mQh9v/4eg0+lrcyXyH3X849b37zrZ30p+18rO2LPKA31GfGDPiqzlT3QG/kRR/sBTUYE9oyuwfWmBOlUXyBOBgfsLjXmvfZn5qPpK80ediM0fday3yXRA6Ac=",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "digits": "452136"
+    },
+    "B": {
+      "column": 4,
+      "digits": "453621"
+    }
+  },
+  "source": {
+    "booklet": "SM_202502_IB",
+    "date": "2025-02-28"
+  }
+}

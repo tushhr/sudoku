@@ -1,0 +1,27 @@
+{
+  "slug": "scattered-sudoku-6x6",
+  "name": "Scattered Sudoku 6x6",
+  "variant": "Scattered Sudoku",
+  "size": "6x6",
+  "variant_key": "scattered",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column, outlined region and the set of shaded cells.",
+  "tags": [
+    "irregular"
+  ],
+  "short_link": "https://logicmastersindia.com/s/wkb-aev-jav",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVVdb+M2EHz3ryAI9I0oRH1+vOXSpCiQS69NiuIgGAFjM7FwsulKci+nIPfbb5aUbMl20aJFIVviDJfkcJe7bP7YqVqLBE+QCk9IPIEX2n/s0W947su20jm7W6i21bVesrvd0nzasfglZlcvar2ttLjYtStT5+zm/U9CfKjUQjPFluVz2bKn2qyZZK1hMSs3+Gi1WDG93rZf2EJXFUjWrjR7rsslawzaqnU2brzabrWqG6Zf1KKtvjCzweQYY01q8/k7/5ItTLVbb6hldm1VbiCy1s+l2TC1WdrZG90y88SalVqik9Ztvhc/X1+LJ1U1elZI6wJvPiu45IL7+Es+/8obu1f+1dLZfPba/Zq/dg95MX8T3W+HZnpo3uWvPIh5HggepPYTuU8i7ScL3IdMYH4Lcz/jecHfcREKHvM5BkZEXByIEGMLNCGShGFOj4joQMSWCEaEfzQksRbYx56wFuGBSC2BzQ9ENl0WcmX+ivfHQXQiuKoRhYc7xL+F3SA+OunAsGs72Lfve3hLdIF9/2Dfnn1H9n1jba6wjAwjIUM4yycNYQyQDCABgG8dSAEgyYFMSPKQBRFCG2EjDuCgk2csiH0hE4TDgiQQMg17kIZCZtiHBVkkfK9XgIbwZa/AlxMAMzmYyRCgn8CXAUA/tS99gH5RX0qAXo7veQCD0DTDosMWEmwuHTYXY9vJsO0IDon3DoGrosFV1BPteyYAE9CZdGaYOtr7bQwiOJHOjFMAJ6Z7bWOQwCwdC03GQuNhnXjcQ7NROjiAkNBRdGAckhQ92dCToYdyxwEEKxuClU2CNR5DQukMDz2+t/f1OAoEvD0YB8sbx5SAOwc4m7/bE3pp36F9x/bkJlQFZrMigMf3z39oU0nqK+6tqdeqQmnq8aWpN7oeYb1pa81RpXhjqodmVz+hEvPc1jhhuc1u/YghY6oyZks1c0KWzxtT67NdROrl8zn7R1Mvj2b/rKpqQriLZ0ItynpRTam2LifY1pIJs1btakI84n6qdLMqt9OZ4JSpgFZNJapP6mi19WHPbzP+wmd8YdZbjqAiIiHdAlneXYjuR1dPh+tCdL/gGnifd7d0CxSci8CWMmvko3nVN1ElcX7IgNjLvip7aN+6chui+RHN49rafciL7l5wWuudnYCafG3+hF6nhTDUPmJHBR/5xPX091m/ItXkCyt56BiEJwfhtIdeODWdbmod6+43SbpdRB9u/gfR2fzNxUT+w8vY3bHjq+vf3UR/m/Mvfd6Z+mzqgT6TfWDPZlnPnyQa+JOUogVPswrsmcQCe5xboE7TC+RJhoH7iySjWY/zjFQdpxotdZJttNQ44Yr5zLa+AQ==",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "325146"
+    },
+    "B": {
+      "column": 5,
+      "digits": "426315"
+    }
+  },
+  "source": {
+    "booklet": "SM_202503_IB",
+    "date": "2025-03-21"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "classic-sudoku-9x9",
+  "name": "Classic Sudoku 9x9",
+  "variant": "Classic Sudoku",
+  "size": "9x9",
+  "variant_key": "classic",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box.",
+  "tags": [
+    "classic"
+  ],
+  "short_link": "https://logicmastersindia.com/s/1xr-57e-qk5",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVbfb9s2EH73X0EQ2BsxiKJ+WHpLs2YYkGbdkqEoBCNQbCURKpmeJK+ugvRv73cnpaFkDwMGDBhsk6dPvLvvjryj2/3Gftor7dE3CBVmfIIk5J+/jPjnjZ+bsquKVJxXeduWa3HNyiI5JKI45PWuKtTZvnu0TSou3/2i1PsqXxciF5vyoezEfWNroUVnRSLKLaYiXz+Kot51X8S6qCqAonssxENTbkRrIefdsGbQz3e7Im9acrXuqi/CbmEcOryksZ9/8M/F2lb7eivy7UaYgxF231XlttiIO3v4Uf16caHu86otFpnmQL3VIpNaKunjp+XqqxzSIb8ynKwWT/3v6VN/m2arZ9X/8Spep08Yr9InaUKZZvKNVIGSkVwpGUQEQF2zTSVDn4ClAyQzINIExA7ARgMHiAkAzRcgDghIHIDdOirxcqay9AgwDsA8HBsJ83BWJGZGTHts5Ow1XO0xk9BdM6eiNdOPXGTuW/vs3LVj2Jfr3XAqndxqw95dy4a9u3YCjsLVCub51QHzce2E82TokDPqronY+3eGOBKaD8bHl4MRK5k3OJu316iKDuu+5zA8egO9C9b2ebzBSVO94fEnHj0eQx4vec1b+PH9RPkUoo9zHBjlh0g2yWGs/BhBkBxr1DEIkbxEXScIl+QkUUYPupiV8QddzMoEgy5mZcJR1/jwhQSzL/SGCKGQHHnwhWSwrwC+kCr2tVTGw6aRHc+Hr0EXszK0vSQbD74GXczwNepGS9gfeUaIMR59xeTLiSse7GOGPOYhRh5cPvHIP0bsVCksg388xovmZ/QYr0a8euSsibOTHz3y1OCpB5uYp3HRYWcZOdRDLJghUyzYtA+8dec8BhifF4sMnZf6rvuJ/l8Itcqx31/Zps4rtMzx+dw226Jxnott1xQS3VO2trpt98097gGZcu9VjG339R1UXKiydkfNegKWD1vbFCdfEVhsHk6tv7PNZmb9c15VE6D9c5+DpAuty2ZdTaGuKSfPXLITpM67xwlwl3e4JNvHcje1hKRMCXT5lGL+KZ95q19jfl7Ig1zIta13cpHxbUy3U5L2Z6r/eWhvL9eY6n/DTfUu7a/oosoktx10DF7kQ3z7Kn7g9ySdjz3Sg3w19LkA4keI8xbWv0+z/kZJcvWGDZAoa/sX6A5U6Blk7xBQJp2UDG/Ga3b0SJ3vjBm/vDjB27zyJnHgTdKc9xgY8R429PbyPyCdrFC3tCXeP/9HcK+Ff9fkT3QN1Ue8JiZni8NYa7Y5WW6AT1Qc0JOVNeJHxQX8qIzI4XElAT1RTEDn9QTouKQAHlUVsL8pLLI6ry1iNS8vcnVUYeTKLbJs9Q0=",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "781564329"
+    },
+    "B": {
+      "column": 5,
+      "digits": "718369254"
+    }
+  },
+  "source": {
+    "booklet": "SM_202604_IB",
+    "date": "2026-05-01"
+  }
+}

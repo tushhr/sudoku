@@ -1,0 +1,23 @@
+{
+  "slug": "extra-region-renban-sudoku-9x9",
+  "name": "Extra Region & Renban Sudoku 9x9",
+  "variant": "Extra Region & Renban Sudoku",
+  "size": "9x9",
+  "variant_key": "extraregionrenban",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each dotted cage contains each digit from 1 to 9. Each marked line contains a set of consecutive digits, not necessarily in order. Digits do not repeat within a line.",
+  "tags": [
+    "consecutive",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/8hc-6ct-ule",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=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",
+  "answer_key": {
+    "A": {
+      "digits": "895426371589231764"
+    }
+  },
+  "source": {
+    "booklet": "SM_202504_IB",
+    "date": "2025-04-04"
+  }
+}

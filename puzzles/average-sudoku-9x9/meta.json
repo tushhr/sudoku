@@ -1,0 +1,29 @@
+{
+  "slug": "average-sudoku-9x9",
+  "name": "Average Sudoku 9x9",
+  "variant": "Average Sudoku",
+  "size": "9x9",
+  "variant_key": "average",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. If the digit in a cell is the average of its two horizontal neighbours then the cell is marked with a horizontal bar. If the digit in a cell is the average of its two vertical neighbours then the cell is marked with a vertical bar. All possible bars are marked.",
+  "tags": [
+    "converse",
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/c5b-sw1-d0c",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=zVZZb9s4F333ryAI9KlEK2pbDPTBWVq0aDJJm36ZxjAC2pZtNbLoSnLjKmh/ew8Xx5KTdibA9zCwRR4d8m4kL6+q9VTerBl31N+LGXr8fB7rx41D/Tiad9hFVudpnwy+paWYp+SjFibJJiHHG7Fc5SkbrOuFLPvk/clbxs5yMUmJINNsntVkVsol4aSWJCFZgS4VkwVJl6v6O5mkeQ6S1IuUzMtsSioJLGozx8iL1SoVZUXSjZjU+XciCyiHjJ5Syttn7iGZyHy9LIgopsTbeESu6zwr0ikZy80L8sw9wv/tTFsxOiEurPFK08KGJmckq0HdSoJ4suZKFrXISZFm88VYruEGZht/t+JLUd7A1G1WL6C0LTUW5QvyZLtg6mzyJKP3ItriAFNWsqqycZ4qpiKiTK3EC6wE++v1azYTeZWyd5+/HBzdDG6PB3+/DK4879Pp7PmXo/NPX6aX/+PnTvaydE7zuDg5OzrIn79prk4WOAPHaXhWyckiT8VUNFeX7zZ58TqeL2b88N3iMJ6Jwqm+xhfJt4PzV696Q3WA8Ix6Q8opoy4eTkc/qTmC9Kemk1HvrvnQv2uu+8PRD9Z82sF4Bz/279Ce9u+oF9H+kB5Q5jMa0hGjgacIn8KUUg8iUUS4I8JAEcmO4I5mYP2ecWPFDHZqua/nxK05Ad/XE2hnohYTOh3jcJpr1z9vXY8YFSUO7/VHHJga8+6tBw9GIHeB+Fnj6fZIt45uA92+h9bQYaEPzRDXEKoM9L0dDFwNowAQ62VhaMSikIWhZRX0NfQTFnrhDloTITRYvYC+mcsdyCVGhcFbPtrDWFTgBDdObKYrGGLH9AwfM7DI99h4zXnCAm55YD8xvnA/YpFntWtstHP4G1nXDbbzA2cPm0AUDtQWbLFv7fo++Ba+1+lD1vqjsZqDzTrGdrhuwlwfsbk48b7HXHVGFA4i5kYQUjjiuGXhrMJxwNwEC6BwkjCPG1n0zHONLHrm+UYWPfMCK+u5sAWntC3c3Or0KYwtdyMsjLblwxaC07Zi5jlwVulxXNgysuiZ5xlZ9LBlZNHDlpUNUR3URmmMGCNrK1K2WnFFRj96YLsOEdah7U9k/cchdCPrP46eG9l4VWlSG64x4uXWZ658bq0Pt35y+MmNTvTduPhWJ9aQm1jQA6tYsGmXOj8PdevrNtS5Fambp9cb+oGukO1f+N9i1AVrK/OpLJcix0Vr3w9lWaRl6z0t6jKluHNpJfPral3OULGvdYWlfVMa2iMdrlgvx1DWpnIpV6rgPqJhO9Qhs3khy/TRIUWm0/nvVKmhR1SNZTnd8+lW5Hk3lq9r1MEONcnKSd6l6jLrvOu7uMMsRb3oEGNR4/OoWmSrriYscteBWnRdFDdiz9pytxw/enRDe3QilyvaGyJzmKdqZNJvBqx5Y+rWtpiy5hxF8qS/ramqUg6pqSrLdY5vA5lL2LYcCsaQBpQFgMdGkwt4qccVOrRl0QE+NYUMBfGDMvQZr/uVqznrD5sLRtX4gVaiIF3KbwjGOKreEcoY4Q5pa8EQFCI3Xlujqt4NnhwOJKFqG46CJhyF9sOx8apQzAm4fv//jyMZ/TBb6Dzpy6b9qfBvCr+pN/94gW1sqsvyD9m+G9ynH8l5sH9I+9boY/xvMrw1us8/SGfl7MOMBvtIUoPdz2tQD1Mb5IPsBvebBFda93NcebWf5srUg0xXptrJPhz1NPoF",
+  "answer_key": {
+    "A": {
+      "row": 7,
+      "digits": "291875463"
+    },
+    "B": {
+      "column": 7,
+      "digits": "896137452"
+    }
+  },
+  "source": {
+    "booklet": "SM_202604_IB",
+    "date": "2026-05-01"
+  }
+}

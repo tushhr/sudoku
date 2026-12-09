@@ -1,0 +1,28 @@
+{
+  "slug": "odd-sum-pair-sudoku-6x6",
+  "name": "Odd-Sum Pair Sudoku 6x6",
+  "variant": "Odd-Sum Pair Sudoku",
+  "size": "6x6",
+  "variant_key": "oddsumpair",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Adjacent cells marked by a circle contain digits whose sum is odd. All possible circles are not marked.",
+  "tags": [
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/x65-e5q-olw",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVVdb6NGFH33rxiNtG/TyHwEDG/ebFJVymbTOtVqZVnR2ExiGmDcATcOUfa377kDLsZmVXWrCjMcDpd7z8xwrsttop+2IsThTcRYODi8sW/PYEw/Ohycd2mVqZh9SpKfZtuc3crUsJl9mwW7gF3uZL7JlJhuq7U2Mbv++IsQt5lcKSZZkj6mFXswOmcOqzQLWFrgouRqzVS+qV7YSmUZSFatFXs0acJKDSyrJqZ5X242SpqSqZ1cVdkL0wWS4x0bYvTzO/eCrXS2zQsmi4S5O4/pbZWlhUrYUu/O2Dv3wzT5A5KKyhYsWS7NEz19gchValaZQoaikshqa5bsea1LxUrMOC2ZTpIzNoXSjS7LdEnR9qWSSaNYoas24Zn4dHUlHmRWqtGcFg/nYjTnDhfcxenwxVfeLD3/auloMXqtf4tf6/t4vngT9e8dnHRwFr9ivIlfuRvxeM7fc+ELHvCF4L5DRMBRitKDmBCB1HsiGBOB8n8TNmLa5QhdIrwuYuIT4XdEZKsc5IiCXhWoc6zGL3uNoeDSYHPuZ/gsKsTtC58PPPDHpNEVvFnW+9ms5R2qO8C73jDvkfAB3v8eT9MY4M/DAR7Tu7KTdO14h70RtWfHD3Yc2/Hcjtc25hLL4fgT4ZxjTZAPV+GEmCzhEN/HBBMkPIEBI2wD4cgV7hgTBMZVuA7EEx+EwqEltBg5gzZncJQzbHOGyElba7EL3OR0JoiP2vgI8bS5Fvc1OFEbH3nArYbIBz4HxuQ+2yle2NG3Y2CnHtJHOxrNvcC2leb4D5gcNNuaBxgYHmp7z402ucy6+wttCmUO7mF2ozjsxUud3Zft+7E1p7Bcsc2XeOWQyrTeUOPokeljoY0afESkSh6H4pfaJEfZn2WW9Yjyzy0aSI9qvrgeVZm0d2/t02NyWa17xFJW6NrlOt30M2FR+gIq2Zcon+RRtbyb89uI7/iIr3S+4dhe7I1P7SuK66mof276wb7PifpX9K+PcX1D7WvOrbHgChvkAl528LN9TuiibSpj4Jumr/mAXwCPm0Z9G8/rO8Gp1HubgCDP9V+Q20ihe4hdYkJzfrAkzZO2D7cVyd1Tq3j/YK970un2Ot0EG92EjnW3EyPdbQu5/h9ER4u3Zkucf/Unctisf6yn/aP5d63ttBl0HugB84EdNFnLn/gM/ImjqOCpqcAO+ArssbVAnboL5InBwH3HY5T12Gak6thpVOrEbFTq0G/zxciibw==",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "156324"
+    },
+    "B": {
+      "column": 5,
+      "digits": "156243"
+    }
+  },
+  "source": {
+    "booklet": "SM_202503_IB",
+    "date": "2025-03-21"
+  }
+}

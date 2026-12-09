@@ -1,0 +1,28 @@
+{
+  "slug": "remainder-sudoku-6x6",
+  "name": "Remainder Sudoku 6x6",
+  "variant": "Remainder Sudoku",
+  "size": "6x6",
+  "variant_key": "remainder",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each digit between adjacent cells is the remainder of the digits in those two cells when the larger number is divided by the smaller number.",
+  "tags": [
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/s1f-f9y-25d",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVVRb9s2EH73ryAI9I0oJNGSbL2laVIMSLOuyVAUghHQFmNrlUSPkhtHQfrbe3dSYovyMKzAYIs+fbw7fiTvO9e7zHzbiVhEQs6EJ3z4SG8qgiiCZ06P139u86bQCfusS5VXmbbshoJZtI/YxV6V20KLs12zMTZhVx9/E+JToVaaKZbl67xh99aUzGeNYRHLK/jRarVhutw2j2yliwJA1mw0W9s8Y7UBWzWdTxevtlutbM30Xq2a4pGZCpJDDLlY8/AmOGcrU+zKiqkqY8FeMrNrirzSGVua/Vv2JngP34tDxqVuHrQG9+wvIFo1RKNmeU087Os+zT0BFATTSNPUmjUPpo942EAWdCmUXUNAtSuX8AOJsvx7niGBR5qvS1UUrw5vxe+Xl+JeFbWepHjCvvAWk5T7XPAAHp8vfvDuhvgPgueLyVP7OXlq75J08SzaPw/m7GDeJE8wXidPXIY8SfkZF1PBI74QPJ4j8O4ABFNy8ThUAA87JEIEVjsgMSJA6YDMRlGU+RgJPTdPTFHHeWajqDlFDRDfjZoHI0SOkKmTR4buTmXori4jd+8ycjnL2GUoY/d85Iw4H/vMRnlGu5Bzl8/Uc/c+9Winxz6+y2fqj32GpwHl4VORfH0pklBwZUFFdzeg34YL/6VYxhMQdknBAY23UHSilTS+p9GjMaTxinwuYBk/iIQv4aQCqGwZCx9rCO3pTPh4E2iHc+Hj+aIdgyDwHNGeQWPC8yL/EGLhnsiGnFidZDs5sSLJhpxYi5QfcoZ9zgj88XbJBv+o94eWN+AQ9/4xcIh7DnEANpxyAJv7Qls8p3FKY0Rbj1GNk0kaAN/XD/D9VRtbQ99yr42FTgIton8/N7bS9ugdupnVHLoFr01xV+/sPXQ4nlCvEYR1LWgAFcZssV8OwHxdGatPTiGos/Up/6Wx0DkHEw/Q+gZA/fdOAcljaJXbVTGEGpsP3qkYB0ipms0AWKoG/qnqTb4dZoJDGRJo1JCi+qac1crDnp8nfM8nfGXKLZ+kEtp1iN14nrRnov3QdY2Xti3aP6Adf0zaa+zGKSc9gRbIKQDzojcR/kIOiJ53qO+BfQ12BH0azK9guuJsPyVpeys4rvWOEqDJS/Md+HZc8B3YLmFHKT86k26m/1/pV0RRnxHll4kTxOWBOJodb7Rc3v0mkXd3o3dX/wPp+eK5uxPvP/0pHve+X2tl/6r5fa87Y09KD+AT6gP0pMp6fCQ0wEeSwgXHqgL0hLAAdbUF0FheAI4UBtg/iAyzujpDVq7UcKmR2nCpY8GliwlZPwE=",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "digits": "326415"
+    },
+    "B": {
+      "row": 6,
+      "digits": "245361"
+    }
+  },
+  "source": {
+    "booklet": "SM_202303_IB",
+    "date": "2023-03-03"
+  }
+}

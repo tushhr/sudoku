@@ -1,0 +1,27 @@
+{
+  "slug": "point-to-next-sudoku-9x9",
+  "name": "Point To Next Sudoku 9x9",
+  "variant": "Point To Next Sudoku",
+  "size": "9x9",
+  "variant_key": "pointtonext",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. If digit 'X' is placed in a cell with an arrow, digit 'X+1' must be placed in one of the cells pointed by the arrow.",
+  "tags": [
+    "direction"
+  ],
+  "short_link": "https://logicmastersindia.com/s/8bf-hqb-wrr",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVbfb9tGDH73X1HcMx/EO/1+S7qlL123LhmKwjAMJXEbo3aUyfZaKEj+9n7kybF0UjFswIDB1h396Uh+5B153h1u6y8H4ki+LifM+MSc62PzVJ9I8Yiu1vvNqnxFZ4f9Xd1AIPr14oI+VZvdajaXFXgWs7lhQ8biYbN4bi+f58YQL2aP7e/lY7ss54snav84iflJvCwfMb4rH41LTDk354ZiMqlZkElyAc5OQBoJAFesjgCwAPD7AlgBXA9Qo3EPSAVITkAWBysyVemvUJW0BxSBl1yJ9XjkSj3rAaqSn4BCVYoTwDaMjm0YHtswPnaha3aqNVgThsg+170Y2YVBcqxa/TVxmEyOwzg5DgPlZBgpdpt1zz8e9zwjUzVN/XV5iTO2l4NDRs0kxxfnyzeGrBwJsQU7ISw0Xlb3zBQSgxutLwZuX2COJHVTuKR9zIYj8Ts2z5Gwn8BZ/E7hkvwJ+3rgp3DhGaYBKb3QxFodr1Bf1Dodf9Ix0jHR8a2u+RlbYG1BNnamtKjg2JFNMi8nGdkMjkTOGG0B5EXOE7IFAhS5KMix18VMznpdzORir4uZXNLpOgtfCFZ9odVIgCKnEXxhr9RXDF9IrPrKyUnyxU5k4cvrYiYnJ19khz4mZ1V9xfDV6aZoZ2nHM0WMWecrE1+9uDJvHzPkLg8Z8tDnIz1BZcQu7UBl8M+6eKWXchcvI17uOLNw7uWHO54MnnIYVE6GcfHRJnLIPhbMkCUWbNoH3brXOsY6prqlmTTU2WweJ9rS+5/0/4XgwsDdYHb1Zrk7NJ+qm5Up9Uohxe4P2+tVM4A2df2wWd8P160/39fNavKVgKvbz1Prr+vmNrD+tdpsBsDuz0PVDJVv1s3NZgjtm/Xgt1bjANlW+7sBcF3tcaHu7tYPQ0ur+/2QwL4aUqy+VIG37Snmp5n5Zmbmpt4+mBn6S0SF3L1F2b6n9o2/VI63M7Xvcfn+UraXcvf6e1ragS5Cc0FPeBE/6HuRXnc3UwT5XSdD/AjRJ2b51iO/lfP2ioz4OVdtEc22/gtcPQ/5DabXiGZuevnwb/zfk+NFKD3t7Md03YmuiJ6uSBN0JYr/mG6xePI7Ef2jPz79C/Hf9fC/bQrfumqrm8mCAzxRc0Ana6vDR+UFfFRI4nBcS0AnygloWFGAxkUFcFRXwH5QWmI1rC5hFRaYuBrVmLjqlxnalkrfAQ==",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "digits": "812379456"
+    },
+    "B": {
+      "column": 5,
+      "digits": "471528936"
+    }
+  },
+  "source": {
+    "booklet": "ISC2026IBv2",
+    "date": "2026-08-15"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "extra-region-sudoku-6x6",
+  "name": "Extra Region Sudoku 6x6",
+  "variant": "Extra Region Sudoku",
+  "size": "6x6",
+  "variant_key": "extraregion",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each marked region contains each digit from 1 to 6.",
+  "tags": [
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/vs5-r4u-okf",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVRhj5s4FPzOr7As9ZtVxUAg8G2b7p5O2m573T1VFUIrJ2ETtIBzDrmmrLa/veMHXCDJ6U66E8QZhveex8bzdvuVft6LEJc/FRMhcXnBhH7t3V8PeV1kMbs+1Eaxz9k619WO3VM6Cw4Byw6q3BaZuNrXG21idvvhVyE+FWqZMcVW+Tqv2ZPRJZOs1ixgeYW/TC03LCu39Xe2zIoCJKs3GVubfMV2GljVbUybr7bbTJmdnWpZF9+ZrlAcORRi9Lc37pwtdbEvK6aqFXMPHtP7usirbMUW+vCWvXHf47624aUyz6ANLQRZVa1yLGgw20DtW2SJjzc34kkVu8xJJO3UJHUSLrngLn6Spz94u5v8B9FR6rw0n+OX5jFO0lfR/H6E9/ELxrv4hbshjxP+jgtf8ICngntEoKKkmoL7E0t4A4IiMEFPTF1L+AOCIq6ORQOqMYgIKWV6JGYUEQyI6UlERCkDHRFF/JWCBUla1td+WaHgyuCzPN7jQNSI66VNz14g7YaSXRofsE2i8Wh8T+MkThJ/JvxITHEqpT2Y00i0TDBJBWKSUIrQFaEnZr6YYQQmZualqDClOrdU/xoSJZLlNOKxC/moJUNsgcUhvu1MtngGP9iFWxy5wp14hPEvXOm3fBAKGcw6jJpBVzM4qRl2NSFK2v0n7AK3NeUM8VEXHyE+6uKjsQYZdfGRB9xpiHxgfA8Xi/tCS5zT6GN8dZzEC8jZ7fUfsD3xnefvtClVgZPfPc+1qTIzeM6q2mQcJuA7XTzu9uYJvYDHZCFBXLUvF0gZUoXWW2vYEZmvK22yi68sma3Wl+IX2qxOqn9TRTEidn/sFUQOqWVulsWYqk0+eqbDO2JKVW9GxELVaJe7Tb4dV8KmjAXUaixRPauT2crjml8dfuAOX+pyy52E+rJtMlHcXInml7Yr9N1INL+h4XyIm7ntNwkn/+H8U5ALeH2EX+i9RfOutQTAdx0G/Ap46uXmU5w0E8HtVO+ogIW81H9CbivFPkPsAgtK+GBL2jddt+xnwXG9IsX9iwu6vaNuC1vdFvW60Qp63XY5Vnf7QR9vj6If/i/RUQp32U8y+edWP+yP/6bdnbesC94WTUAxoZ3MOXRe0+ai3UBfcBzYi87q+DNzgT+zkZ3w3ElgL5gJ7KmfQJ1bCuSZq8D9jbFs1VNvWVWn9rJTnTnMTjU0WZL+BA==",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "354126"
+    },
+    "B": {
+      "column": 3,
+      "digits": "534621"
+    }
+  },
+  "source": {
+    "booklet": "SM_202301_IB",
+    "date": "2023-01-20"
+  }
+}

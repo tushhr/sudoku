@@ -1,0 +1,29 @@
+{
+  "slug": "even-sandwich-sudoku-9x9",
+  "name": "Even Sandwich Sudoku 9x9",
+  "variant": "Even Sandwich Sudoku",
+  "size": "9x9",
+  "variant_key": "evensandwich",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each digit outside the grid indicates that the digit is sandwiched between two even digits in its adjacent cells in the corresponding direction. All such digits are given.",
+  "tags": [
+    "converse",
+    "outside",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/s96-7kw-w67",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZhb9s2E/7uX0EQ6DeukETZsvQtTZPhBdqsXTIUhWEEis0keiuLniQ3roMU+yH7dfslfe4oV5SdYdiAAYNt8vSId/fckXd0s1naTxsVBioMlZ4qzPjE4VTF44lKdMy/oPtcFW1pMnH22VTiMq+WD8XiXlyyCZFuU3G2zVfr0qiTTXtv60y8efs/pd6V+cKIXCyLu6IVt7VdiVC0VqSiqDCZHDbMat1+EQtTlgBFe2/EXV0sRWMh561b4/Tz9drkdSPMNl+05RdhKxiHDi+p7cOL6FQsbLlZVQIEhd5qYTdtWVRmKW7s9qV4Eb3G96y3iNdNsTS916JaFou8NY1zTrhbWTSi6aIma6Z9MEhE+4AgKCO8qCEyNOXL/yPuquWoGCVDC1vXpllbuKjuoFGbRVvY6qU4QejNZk8K6jXYFDCLV+KP337/AT+xMnnViMoOVppt0YAb2Qfb3qT66fxc3eZlY0aziDc2mI9mMpRKRviFcv5Vuu2XXxlO56PH3c/Z4+46m82f1O6XXpz24mX2iPEie5Ray2wmT6SKlZzIuZI6IeBVD8RjAmA63AMTAvTYQ1gnBKPvyJTXeEBKAFS/I+OAEM/KOGSdqYdEbNdfw3RjD2BHaQ9M2GzCANIDwNHtgYStemQTNuqo8YopM3FeHMA2PB5hwG605zgMOFGeVhjGrObIuEUIZsgmjNi7M9QhHFPoJSJ02+Q4u0UxR+GbHjNJZN6D3MZ4ahP27xtKOJLQ26vQZchLSJgwpe9ZxeEJ+Qh93B+hRMm8RuleX6JptFi3P0rHL6B2zsoRj1c4kmqneXzNY8DjmMc3vOYMbqJxoqIEOxPh7CehiqYIheTpWEUpjhfJaao0QiEZs9IRKJAcJUrHThez0mOni1npidPFjObpdKNJAF/YPfYVwxfiZ19TpQNkh9YHEXwh5+xrorRGIknWAXw5Xczw5XQxK02ZJTmBLh0q5jwBf8cTM+TOVzodxkVHjv3CftDFEiAWn0/QxR4g9qDjEIADnU3mBg44tE6GzbizGRNnLz90uliGzbizGcOmHxc1BpaRQ+oJLCMP1A0ibNoH3rpTHmMeJ7ylCfWg0Wg2Tvme8j+T/xZCrfZyU9/iDkCz7e7IC1uv8rJ/PrV1ZWrvGfdFbST6sGxsed10+hl3ccVYtVndQCVr602HlNau6X4bLCvuKlubZ18RaJZ3z62/sfWSjHsvHvKyHADNrxvcTQNoUdSLcgi1dTF45joeIKu8vR8AN3mLfxfNfbEeWkJOhgTafEgx/5QfeFv1MT+N5FaO5MKu1nI009gaTddcmu3eq92PrsPt70O1e4977m22u6Brbia5FaGN8KII4lkvfuD3JJ12bTKAfNH1PogfIR62td27bLa7UpJcvWIDJMqV/Qy6jgo9g+wNAppJLyXuTXdfdx6pHZ4w4/2LPe+k56173iQ63iQd8u4CI95uQ6/f/Auk0/mT25Lgb/3Z8G+Nf3YJ/GVX2XZVZ+tnCw/wvvaG6LNF1uFHdQb8qKLI4XFRAX2mroAelhag4+oCeFRgwP6kxsjqYZkRq8NKI1dHxUau/HqbzUcsfQM=",
+  "answer_key": {
+    "A": {
+      "column": 3,
+      "digits": "581624793"
+    },
+    "B": {
+      "column": 7,
+      "digits": "175286349"
+    }
+  },
+  "source": {
+    "booklet": "SM_202402_IB",
+    "date": "2024-03-08"
+  }
+}

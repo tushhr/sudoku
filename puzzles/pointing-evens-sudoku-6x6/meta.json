@@ -1,0 +1,29 @@
+{
+  "slug": "pointing-evens-sudoku-6x6",
+  "name": "Pointing Evens Sudoku 6x6",
+  "variant": "Pointing Evens Sudoku",
+  "size": "6x6",
+  "variant_key": "pointingevens",
+  "rules": "Each row, column and region must contain the digits from 1 to 6. Clues outside the grid correspond to the number of even digits in the diagonal indicated by the arrow.",
+  "tags": [
+    "diagonal",
+    "outside",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/vm8-2ib-qqs",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRfb5s+FH3Pp5j87Ads/gR4a7t2L123Lp2qCkURSWmDSkJHyFoRtZ+9517IiIFqv1+lycI5Odj3nmt87mZ7mz9spY9h+9KSCsN2ND/aCvgh1sK4SsssCT/Jo225zAsAKb+dncm7ONsko4h2YkxHkVBCCo1HielrNXmNhCB+V/0Id9UsjKYvsvrZQr+Fk3CH+SLcCe2LMBLHQjpSeGIqha2IQFTVEM4BgUQg3M4K1yLiqI3hOkTY7RbPJsI7IMadoGOPCKclfA6KCv8QARFuSyhLG0FQkeK6bvZ1jaWIiyJ/mk1wjiUdTlNfRMfcDuLrhUl6v2wWcpn/ZSGX7/ZSQcgZy9E8X+HkZWXz/Jlni2eX53NecwrhamxL5SO3RlG+K1WAoyIcjOmSMOYLo1EIYa2ktnG+hG1batLN6x3s3WOKgxNm7BkxVYCTYuwD1/Hxi1woi2IqX2rV5FWUt+G1ZWrQ+BqMcaF1o0dDj8Zl0Cjumks84dnh2ePSx3QlR6PIDuqLzQO6PophDHhAbPJsttkWd/EiESFbRzK33q7mSWFQWZ4/ZunaXJfer/MiGXxFZHJ7P7R+nhe3nehPcZYZxObXNi7MzYu0WGQmVRap8Z9vl8Gs4nJpEPO4ROPYLNNHM1KyLk0BZWxKjB/iTrZVW/PLSDyLkVjkq0eBrwQXBNRjgrC6lNWX2qP7LiSrSzSZr2E1oR5T9yO63LxIA5628JrfEzppjG4BXzQY8AawPpjZec18D6PqSgrKc8y7CYpV/htaax30H0rnqCYSB+dRv6mb8L6vkEOP3pdrt3IJ1nIJDcilKv6x3GD6Un8J6381+MOm+LGO9FfrPjduy4tBw4Ee8BzYQW81fM9e4HtGooR9L4EdsBPYrqNA9U0FsucrcO9Yi6J23UWqugajVD2PUapDm6FtMXoD",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "digits": "164352"
+    },
+    "B": {
+      "column": 2,
+      "digits": "365421"
+    }
+  },
+  "source": {
+    "booklet": "ISC2024IB",
+    "date": "2024-08-11"
+  }
+}

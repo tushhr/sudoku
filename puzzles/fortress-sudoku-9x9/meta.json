@@ -1,0 +1,27 @@
+{
+  "slug": "fortress-sudoku-9x9",
+  "name": "Fortress Sudoku 9x9",
+  "variant": "Fortress Sudoku",
+  "size": "9x9",
+  "variant_key": "fortress",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. If a shaded cell and an unshaded cell are adjacent then the digit in the shaded cell is larger.",
+  "tags": [
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/4wm-4wo-pfr",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZvb9u2E37vT0EQ6DuiEPXX0rs0TYYCbdbfkqEoBCNQbCXWKkv+SfLqOkg/e5870jNle9gwYMBgW3d6xOPz8Kjjud8s2i8bpT36BlMFi0+op/zzpzH/PMY9dVcNdZmJ67YburLvxS1Hi3SbiqttsVrXpbrYDMu2y8T7D++U+lgX81IUYlE9VYN47NqV0GJoRSqqBqYs5ktRrtbDNzEv6xqgGJaleOqqhehb+MVgxpj4Yr0ui64X5baYD/U30TaYHDE8pGu/vvIvxbytN6tGFM1CBNtAtJuhrppyIR7a7etX/lt83z1CUL8sFkCZlcYWjdg0I7CD7sVvkN8MJMooMzqsTHd41Yu66J7K7rX6+fpaPRZ1X05yShl+s0kutVTSx0/L2Xdpki6/M5zOJs+7X7Ln3X2Wz17U7teDOz24t9mzjLXMAiVj35jAmNCYiE1iTWzM1JiUTeoZY8K1ZwK1Z8ZqbQZr3wzTgR0XGB4d2PGhodChjQttXEgsUHoDpRSTyzdShVAmZ0pSUC6nEumgFABAdC4jB8A0OaVoD0TQwQn6A4CgXAYOwCypA0DCaI6Y50gc4Jg2To5YEma5OEintOUyPIygBI5otYeNOUJ4jKOE0z3KACd+JE57nANHjPZ4RQ45b9NoBbxho7zokBPjzhMye+wgJr3uzBGvwtUccXLcmSNmd6NMil0uej/H89A7Oman19XJBl4bnT3j+nn/8iRKFh1q+v4Wp8mAcfutiU4eIOyag32+3qFg1C7g61u+enyN+Pqex1yBxvdT5VOmfFRmGCifVkt+lCg/QS7ITzTOP2glfxopP8V+kJ+mKtAmFlYFvomFVUFoYmFVENnYwAcX9pu5cKZS1siPPXAhO8wVggv5Za6pCugdonk8H1wmFlYFgYmFBZeJhQWXjY1xbsdWZ4w1JpYrIS5nXZRO9qEtsXlIkAdXD50n7GPtdKiwD/2JXS81DW3Xq7FebTVr0uzkR1udGjq1mRN2vC69nxM5pLecfeRB01qwaZ946y75GvI15i1N6IScTPIw4t7lfuL/FkKNwLbMm7ZbFTUagr2/bLum7Jx79J2ulOgNsm/r+37TPaIXyYw7i2Ks2aweEOJCdduuqd+NwOqpabvy7CMCy8XTufEPbbc4mv1rUdcjoP//Bn1yBM2rbl6PoaGrRvdcviNkVQzLEfBQDPij0S+r9XgmJGUsYCjGEosvxRHb6rDml4ncyomct6u1nOQBmnNMvTfNdhdq95M5xfZNWu3+h+b7IdvdUO/NpVQBnx48yId7dXA/8XPyLu1R6MG/MUdeCPcz3OPTbPcxy3d3ShLVG56AXLlqf4dcI4XuIfYBC8qlkxLzxP6JsIx0Cl6w4v2DvW7isrppCVY3uUY3ece67cJIt9nQ+/f/guh09mK2xPub/4DMvwu3Wfyzs/8vD5OtLbu2O1t5gM8UH9CzRWbxkzoDflJRRHhaVEDP1BXQ49ICdFpdAE8KDNif1BjNelxmpOq40ojqpNiIyq23fDZh7wc=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "413956827"
+    },
+    "B": {
+      "column": 3,
+      "digits": "693154287"
+    }
+  },
+  "source": {
+    "booklet": "SM_202304_IB",
+    "date": "2023-03-24"
+  }
+}

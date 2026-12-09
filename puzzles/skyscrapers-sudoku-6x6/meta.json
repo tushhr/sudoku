@@ -1,0 +1,28 @@
+{
+  "slug": "skyscrapers-sudoku-6x6",
+  "name": "Skyscrapers Sudoku 6x6",
+  "variant": "Skyscrapers Sudoku",
+  "size": "6x6",
+  "variant_key": "skyscrapers",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each digit inside the grid represents the height of a skyscraper in that cell. Each number outside the grid represents the number of skyscrapers that can be seen in the corresponding row or column. Taller skyscrapers hide shorter ones.",
+  "tags": [
+    "hybrid",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/p9v-w4u-up7",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVVdb9s2FH33ryAI9I0IRMqWbb2laTIMSLNuyVAUghHQMm0LkUSNklfHQfrbe++VXH3YbbECg2366Ig895AUj8rdyj7txExMxXgiPCHhM/Ymwg88MQ4Aw88j3hMPSZWakN0/PZex04VxJbun4SzYB+x6r7MiNeJyV22tC9nt+9+F+JDq2DDNVskmqdja2YxJVlkWsCSHP6PjLTNZUT2z2KQpkKzaGrZxyYqVFrCu6j71eF0URkNVs9dxlT4zm4M4jKEuzn5+o65YbNNdljOdr5ja+8zuqjTJzYot7f6CvVHv4HvdKiZ5maxMW9SZwpnS5FVJ3NYkm23F7BqmUH6bdm0TrKHnC0Zy+S5bwh0o90PBY7d1Rw7voJjO2dKw0pj8uA6xdTC4sPkqyTc4QWZdM8EL9qDTFKS6OlssXcLqV1gjN+WF+OPmRqx1WppRhFsI27sYRVxywRX8JF984fUjwL8QPV+MXg5/hS+HxzBavIrD3y2ctfA+fIH2LnzhvuRhxN9yMRY84AvB/RkSEw6lUF7wiYfEZdtjMkVi3PYI1GDIdIwEGDwSs2AwRHqTHgNuJHn6dPQ0FVw7WLLHe1wP6He0Mjm5AcNuaLCi9gHmKA4+te+o9aidUHtLfa6hjISjIac+DxVYmPpCzsAT4tlEyDlMEvF8KpQ3Jwz/QinwhlhJofxm7EzB2CNGHZg+4XFfE1eBcAC40Z9NAcOSk34AtWoe/gEf+Vnfg4RlQCw9wI0fCX4k7IOCyX2kKV5RO6Y2oKlPcfNHo8ifU0zUH6j/qxifxCZA7qzLdApPZHN9ZV1uXOcaTpAzHB5OXtr0sdy5NQQLD+nRFsTVR6tHpdYWePp7ZLLJrTNnbyFpVptz/ZfWrQbqn+EA9ojyn50Gk10qTlyc9qnKJb1rehh7TKarbY9Y6gqSt9wmRV8JFqVvoNJ9i/pJD6pl7ZxfR3zPRzy2WcFHkRIKHys8/vPwcCkOv8H56uSEOPwJ5/99eIwLDIGI07mCM0FdFcDrFn6k+4iualJ6gO8ABxAGAD8BHJ7Rw4cwOjwIjgXfkgBCntl/wXZtCK/B9BImFvHO0tR3GntNRTzblz/z7be+Eda+EQ19NxND3/XGPt7+D6bni9d6a7z/FsWKchX9NiGpKIo7MaogBCLut4RP2dzJ1dM4p2yGDfvWg0Q7VcaUxB3R7+R7p0dAPn4Y+OSjU7Z+A3TKziEwe6Lz4YuneUd0VCWmXb+PJJmOrpTkpSMsJen0+pCbb8rdt8+vvUx+mrr7JvmsOxt+QJ/JP2DP5lzDn0Qd8CehhgVPcw3YM9EG7DDdgDoNOCBPMg6478Qcqg6TDl0Nww5LneQdlupGXrQYEfoK",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "digits": "456321"
+    },
+    "B": {
+      "column": 5,
+      "digits": "625314"
+    }
+  },
+  "source": {
+    "booklet": "SM_202404_IB",
+    "date": "2024-05-17"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "parity-lines-sudoku-9x9",
+  "name": "Parity Lines Sudoku 9x9",
+  "variant": "Parity Lines Sudoku",
+  "size": "9x9",
+  "variant_key": "paritylines",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Digits along each line are either all odd or all even.",
+  "tags": [
+    "line",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/mir-pqh-ovg",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZRb9s2EH73rxj4fA86UhIlvaVds5euW5cMRSEYgZK4jVEnymR7LRSkv73fHeWJkl0MfRgw2CI/fyJ53x15R2/3t+2nPXEiX1cQenxSLvSxRa5PonxCl+vdZlX9RGf73V3bARD9dn5OH5rNdrWoZQSe5aI2bMhYPGyWX/uLr7UxxMvFU/9H9dRfVfXymfo/R1iM8KJ6QvumejLOm6o2LwylZHKzJJNmQmBl1nVB6AgXEaUQ2UhkTogyIgohzsZFcx3hxxH53EqeCwFnDoSfT/FqNh2JIpnpKHXRYiQ4SWdDONExkVZO1HK0LrOOySPGqakoBux45gCHSMa2UrUe+cQhuJMxOiu2lSkTK8zVVqwwxDP2NAT0H1vYXdY9fn/YY0+m6br289UFztRODsqwT9nRC0w718lW20ucGeqdtj9rm2ibafsaBvKEPOxjJZ+RRzwF5VRCN1DJVNqALM4/xACiB4Z9xQWxhUvAhdBhNHrgQKMn5mE4UoYZp0FxSewQZ8EuBQ460BNn2LUMDryCRGtLsikWs0iZ1JGVMAvOPFkPoYI9Iw+xgOAiI1vCiOCyJMdhLnpyNsxFTy4Nc9GTy4a5zsIWwqC2kNs5hAhGnKyHWLWVwhYcUlsFOXFa1oHTjsNc9OTk6Al2KBxyoNRWClvD3Bz1Ix905vDRD7a82Ir88mF99MBDHDziEOuRTVQM32UbFUO/H/yV4sWDvwx/edDMojmKDw86GTolmRRnU7/4sCZiKBurGHGQjbXYtHd69l5qm2qb63nzUsEWizrFBs8++f+LQYVGMTbbdnO13XcfmpuVqbSGk3IP+/vrVTehNm37uFk/TMetPz603erkKyFXtx9Pjb9uu9vZ6p+bzWZCbP/aN9108s26u9lMqV23nvzWYjFh7pvd3YS4bna4wbZ368fpSquH3VTArplKbD41M2v3o8/PC/PFLMxNe/9oFrXDNVjKZVdW/VvqfwnV+HAdUv8Wt92vVX8hl124GKVW6SAL+GqE7/S9oJdDSU+A3wwY8D1gCMzV68D8XtX9JRmx80JnCzT37d/QGnTIbyi9hje1ieIR3oT/A4cbRAru2fflulGuwCBX0Am54sV/LLdcPoedSH7on0Z8I/3oBRNq+L8WhS9DtrXdyYQDfSLnwJ7MrYE/Si/wR4kkBo9zCeyJdAI7zyhQx0kF8iivwH0ntWTVeXaJqnmCiamjHBNTcZqhbCn6Bg==",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "digits": "598473126"
+    },
+    "B": {
+      "column": 7,
+      "digits": "714562938"
+    }
+  },
+  "source": {
+    "booklet": "ISC2025IBv2",
+    "date": "2025-06-01"
+  }
+}

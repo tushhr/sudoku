@@ -1,0 +1,27 @@
+{
+  "slug": "clone-sudoku-9x9",
+  "name": "Clone Sudoku 9x9",
+  "variant": "Clone Sudoku",
+  "size": "9x9",
+  "variant_key": "clone",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Digits in the same corresponding cell in each shaded figure must be identical.",
+  "tags": [
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/7j9-yfa-01b",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVVRj9s2DH73rxj0rAdLsi3bb3ddby9duy43FIURBE4u7QV14pvjrIWDu9/ej5SNSEmKDQMGDI5F5rPIj5REan94aL8cpIrpZ3IJiSdROb86z/iNGY/l/aZv1uVP8ubQP7YdFCnf3d3JT3WzX0cVzcA7jyqhhBQarxLzl2H2Ugkh1Tw6Dr+Xx2FRVvNnOfxxUvOTOiuPIilEaaRIDYtsFKkTloXNWeQxC6WdhTJurkom6YxU4qxU6sxURnZgews2o0RZiVshE3gXcymSjIAUEXP8AGBVieIEpKALgIx9IOEJsAkBiQewUyzLBOQIqRLGA9ipR1ucO1Uxwq7EzSlUFTOP9ecwUeYhih17TEqz59xHsGAhl2HPXjjKsGffD21UOCdlzz57ps+tsnBtsA2qPGL8OG2GlaLuuvbrYoZD1tPJmXJPL77A7o6tNY/3OEVyMDz+zGPMY8rjG57zGjxaF1LTKdE4p4mROsV2kJ5aqS2CIN0qHH6cINLzVOoC6ZJeFNIoZwspjXa2kNIkzhZSmnS0NRpcWDzmQkHR6SM9i8GFxWCuBFw4Z8yVSxNj2chPrMHlbCGlMc4WElzOFhJco22Gos3GODPkaEcuS1xeXtb5h4Q+roPFOvjx2DF+i9zp/LKO+O2YL3UMNearkK8aY1YUs7c+aoxTIU7lfEKGeanJJ9ZQuVwgoVMu2LQPvHWveEx4zHhLLbWNKKqSlBuX/2T/LwRtER1Q7NtmsT90n+rVWpTcOCVju8N2ue4CqGnbp2azC+dtPu/abn31E4Hrh8/X5i/b7uHM+9e6aQJg/+eh7kLj1aZbNSHUd5vgP9djgGzr/jEAlnWPa2P/uHkKPa13fRhAX4ch1l/qM7btKefnSHwTkVi12ycRVQZ3T0E3TFEO7+Xwi2u20x0kh/e4Yn4thxndMO42onbAkzTU1yf1A38n7dXYsWPob0cd6keobmEWbxzyW1kN91IQzy1bkyq27V+I1cVB/xHpEtlUwlsP98VdwtMFQT3t5sfhmlO4pLpwSbsSLmXxH4dbzJ/dTsT/8Hp3167f9f9dD//bpvBtrLa2u1pwgK/UHNCrtTXiF+UF/KKQiPCyloBeKSeg5xUF6LKoAF7UFbAflBZ5Pa8uiuq8wIjqosaIyi8ztC3WvgM=",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "284796315"
+    },
+    "B": {
+      "column": 1,
+      "digits": "198327645"
+    }
+  },
+  "source": {
+    "booklet": "ISC2023_IB_v2",
+    "date": "2023-05-28"
+  }
+}

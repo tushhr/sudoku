@@ -1,0 +1,27 @@
+{
+  "slug": "greater-than-sudoku-9x9",
+  "name": "Greater Than Sudoku 9x9",
+  "variant": "Greater Than Sudoku",
+  "size": "9x9",
+  "variant_key": "greaterthan",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each inequality sign (‘<’ or ‘>’) between adjacent cells indicates the larger of the two digits is on the open side of the sign.",
+  "tags": [
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/k4s-3ol-nuy",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVdRb9s2EH73rxj4zAeREkVJb2nX7KXr1iVDURhGoCRuY9SJUtleOwXpb+99J3mW7DsMGzBgsC2dv/Pxvvuoo8nN7rb5tLMuwTstLN3plbmCP77I+ZMwntjL1Xa9rH6wZ7vtXdOSYe0v5+f2Q73eLGdz/II+i9ncOGONp48zi2/dxbe5MdYtZk/db9VTd1XNF8+2+/1gFgfzonqi65vqyaTRVHPzwtjMmtws6JIAiDQSj0tACoBS/QXkALID4BIPpBwjAQhxOyAFkGKEeEbODqldlh1HZUwvHyFhyo/KcFzM+30x0Zq6bZsvVxck3haK7HMFwZNxjLdm9bD8vKvXq+2fe0epODIwIM6nDsggRkBCMQIySRHBaQ5tqADtxAhMl+jQKg+oXMoRNUcBuqJDk6TQ6BaQRBwKdCVHqUlSauqWkESMwGMiRigPQ0iUiQpedYCu6IAkAqvglRkMXpEkeGWiQqqoG7gNRAckkRzcBhKrTKtca4M8hYP6+dQBSUQHJEklB+oQHZBEcnAdUo4cdUgROR5q0QG6ogOyizk0ujlklyKiNlTUJIkYSnRoknA7iw6l8phgBkWHMoMxAV3RAUlEh0I3OmUGo9OGcook0WtDcTuLEcqzG7mdpQhe9EWHMoMxUx6GmGmS8P+HFBHEGaT/z3P+F/V8vaRdgu1Svv7I14Svga+v+Tev6P/W+9J6dDV1O92tx18K7BCtj0QBdnS0uaGSYRfBeiylsMvSpq6PpbtNsZjB9tGmWEJgZ86mYYhNPeUihTgXbZiwUYGdJ5SLtOZcGeUisThXYVNsTDBO4ilXH0t3m6Z9LN0pVx9Ld8o1xOa0KcsHnjnVGIdcEblGdcV+fLqTPegQSYcxHzQs21Q7epRt4h+HerEjdEO9jup1A2cHziN93MDTEU/Xj0n3aV144NkmDfGMs006ONRCk/aOp+4lXzO+5jylEdvC2WyeBd6Yjl/5/wuhbS/tcM2mWV9tdu2H+mZpKt4YW8YedvfXy3YCrZvmcU2P+wRcfXxo2qXoAri8/Sj9/rppb49G/1Kv1xNgQ23VToNvVu3Negpt29XkO+9LJ8h9vb2bANf1lo4Fm7vV43Sk5cN2SmBbTynWn+qjbPeHmp9n5quZmZvm/tHMaGFIbIkTRFl1b233U7/x358xbPeWjhA/V90FThD9aQPLAf/Ik/nqYL5jP6yXw+khIfvNYJP5nsxemKvXPfJrNe8urUGeFxwN09w3fxDXnge+E9NrqmZuRnr0nv6QtT+sYE070+mmB7owe7qwBLqo4j+mWy6e+5lI/tHxbXz6+Xdr+N8uCl+HbmtaseEIFnqOULG3BvykvQg/aSQkPO0lQoV2IvS4owg6bSoCT/qKMKW1MOpxd4HVcYMh1UmPIdW4zWjZYus7",
+  "answer_key": {
+    "A": {
+      "row": 7,
+      "digits": "361572498"
+    },
+    "B": {
+      "column": 7,
+      "digits": "835967412"
+    }
+  },
+  "source": {
+    "booklet": "ISC2026IBv2",
+    "date": "2026-08-15"
+  }
+}

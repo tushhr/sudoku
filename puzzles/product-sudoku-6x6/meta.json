@@ -1,0 +1,28 @@
+{
+  "slug": "product-sudoku-6x6",
+  "name": "Product Sudoku 6x6",
+  "variant": "Product Sudoku",
+  "size": "6x6",
+  "variant_key": "product",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each digit between adjacent cells is the product of digits in those two cells.",
+  "tags": [
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/r1j-026-ml6",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVRdb+M2EHz3ryAI9I04mPq09JZLk6JALk2bFIeDYAS0xMTqSaZL0Y1PQe633+5KriXZRdEPyKJHw9VyltRssyvM552I4fIXYi4kXP48oDua4w8vCfdD6Sqdsjtril3u2D29yKJ9xK72qt5WWlzs3NrYlN18+FGIu0rlmilWlM+lY0/W1EwyZ1jEyg38aZWvma637gvLdVUBydxas2dbFqwxgJXrYrr31XarlW2Y3qvcVV+Y2UByeIdCrHn5zrtkual29YapTcG8vc/MzlXlRhdsZfbv2BUGbnb1Slu20u5Fa4gsfgONG0cKGlY2JGHbF2ieurVhArWZRjP3YrrYd+Kn62vxpKpGzzLcHLiXs4xLLrgHt+TLr7zbWv6V6GQ5e21/SV/bxzRbvon21yNcHOF9+grjbfrKw5inGb/gIhA84ksYFki8PxJeTMyCi0jwkJiFj4w/H1DJHCkZDimKkqDzQPlSIhUNmWiSPJhTjDdIHgQBZRpGBfTeKCqkqDFF0v0DAzVLqvzTofJQcGXhXB/v4YtyXHiHHTidgNeu6WWPxgfYSdH6NH5P45zGkMYbirmCZWSwEDJMeOrBcYWJkDHsFOIYTnMBtSJegB0Sr8OJJ7w5bB1g+BeehLKQj2IhURphyBn1OaNJzrjPGUPOuM8Ze4C7nHIB8XhatBbEJ318MtYg8fgI+4B7DUkAOAQMxX2kEi9pDGiMqPQYP7HZLPMjMnl3/QeM33vfBG6NrVUF333/fGnsRtvBM5jMag4W4I2pHpudfQLj8ZQMJIjrrDmiKmO26OARWT5vjNVnp5DUxfO5+JWxxST7i6qqEdH8vlMgckjlpc2rMeVsOXqmj3HE1MqtR8RKOeiczbrcjjPBpowFODWWqD6ryWr1sea3Gd/zGc9NveVwqHAiAbaYJG0vRPsD2vLYi0T7M/SYD2l7iy0m41z45AUKAmuBIf6EH2ke0WVHyjng2649BAA/AZx6s71Ls/ZBcFzqPSVAyGvzB8jtpOAziF1BQRkfbEk30/fKfkX09AUpPkwcdMujbiyh142w041oqrsvDHV3B/p40yX6X0Uny7fuSOQ/avTD1vfvOtnfWn7f287Ys84D+oz5gD1rsp4/8RnwJ47CBU9NBewZXwE7tRZQp+4C8sRgwP2FxzDr1Gaoauo0XOrEbLjU0G/ZckboGw==",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "354261"
+    },
+    "B": {
+      "row": 4,
+      "digits": "621354"
+    }
+  },
+  "source": {
+    "booklet": "ASC_SudokuPages_Juniors",
+    "date": "2025-01-14"
+  }
+}

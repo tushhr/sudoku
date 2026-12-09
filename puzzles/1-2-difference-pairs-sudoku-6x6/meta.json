@@ -1,0 +1,28 @@
+{
+  "slug": "1-2-difference-pairs-sudoku-6x6",
+  "name": "1-2 Difference Pairs Sudoku 6x6",
+  "variant": "1-2 Difference Pairs Sudoku",
+  "size": "6x6",
+  "variant_key": "12differencepairs",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and outlined region. Adjacent cells marked by a circle contain digits that differ by 1 or by 2. All possible circles are not necessarily marked.",
+  "tags": [
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/lcj-vzj-hvs",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVVtb+I4F/3Or7AszafxdpMQ8ibtB0rb2c62HTpt1acgVBkwkDaJWcfpC1Xnt8+9TjqQQGffHgWcm2P7+F7H5yQvpvK+YD5cHYtZzIbLtSzz98yvRC12GetERMT+xSE9meViUuj4QZA+j1VOLgwN8Z48cvjE02UiWLfQC6kicnJ6zFg/4RNBOJnG81iTmZIpsYmWxCNxBjfBJwsi0qV+JhORJAASvRBkruIpySXEXJdjyvl8uRQcVhVPfKKTZyIzIIc5ZoiSjx+cHpnIpEgzwrMpkYVO4kxMiRLzWGZ75INzAL/u9A6SyrRZMicpV/cwZvwMaU5iNUkEcGSaA69ZNS/TmMazmVA4zCbS3J090oWclzLP4zHOMpNzwpUgmdQkExOR51zFkGm5yB77cnTEZjzJBft8szjpye7jQfd/D4EeDOxPVnFsXd8d3X38mv5xHLeVfXQW9E/7p7Ez7/7e2z/3Dj96/SK/0uLhPLX3764Gl7P+9Tx0ng/PBu5q8MXqfB7Mfn3oXv3WGuKbg/+oNaQ2ZdSBv01H32j53uk3A4ej1svqa/Syuo2Go1e2ulqHwTq8iF6gPYteqOPRaEj3KXMZ9eiIUddHoE1hKaRntGMh4G0ADgLuGvBsBCCfH0C7McULEOiuVwmapIGLABRQApCdbXK8ecvRZ5QrOBC3F3AUNWXOG21nR4dj+ANGyxd4e3FR4SGmuo23bcx4B+5gWtu4a+Ee7MJ387gd3NVdOFbQxKHsI1O8Y9pLeGds1TbtgWkt03ZMe2LGHMI22W7A7E5IIwe2sBMy24dNwNiHcxNA4RgH4AohJI9x6DAHE4YY7syxoVjEPZ/ZuLUmBk6v4vQanH7F6QOnX3H6DsQlpx3A+LAaH8J43HwT13Oww2p82Ia4yiF0Ie5ADMVdmxJ7pnVN65nSfTzMrdaw7RmvK6//EKOyKvc7kyrlCSiseu5JlQm18QxmowQFsdFcJrd5oWZgQLfGxWhU2sFmTw3LinQMZJtQIuUSjW0Hw1tXDYznmVRiZxeCYjp/jwq7dlCNpZo2cnrkSVKv5c8CjLAGlee2BmkV156NOGtIyvWiBoy5hg9SvoiXdSbY5HoCmtdT5PfgxXXu9Xa8tugTbdGJTJcUDgmDk4bmGEarLlt9Kt3mzUXZ6hzc8TSiqXwQFA1ySMGLQKJpkegYvkASVq4w0JyZDAoG4f0Ir00/Rr3KyiyIz0qfcyG8gbBpVat+NFxdMoop7BsCDMs0qhTxGYoYQ6FDurFVrA0dlflXC6J1dMtCqo6/WQpQvZWCYVkKRs1SqlqxlMqzTkqi/2cd4ei1fHn2P/qYbX40/p2H/qXZPFWCl+onml93NuEdygf0J+Lf6N2Fv6Pzjd4mviVqTHZb14DukDagTXUDtC1wALc0Dtg7MkfWptIxq6bYcaktveNSm5Ifjlom+g4=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "236541"
+    },
+    "B": {
+      "column": 2,
+      "digits": "615342"
+    }
+  },
+  "source": {
+    "booklet": "SM_202601_IB",
+    "date": "2026-01-31"
+  }
+}

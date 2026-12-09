@@ -1,0 +1,18 @@
+{
+  "slug": "distance-sudoku-9x9",
+  "name": "Distance Sudoku 9x9",
+  "variant": "Distance Sudoku",
+  "size": "9x9",
+  "variant_key": "distance",
+  "rules": "Classic sudoku rules apply. Clues outside the grid indicate the distance (in steps) between the digits in the corresponding row or column. Digits must be placed in order of appearance. Note* Due to Penpa formatting constraints, clues for columns will be horizontally oriented at the top of the grid for online solving, and are to be read and understood as seen in the example below.",
+  "tags": [
+    "outside",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/zdu-ukz-sq1",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=1Vfvb9s2EP3uv2LQZwWQSOqH9a3r2n3p1nXrUBRGEDip2wZ14s5x1sJB+7f3vbsjJdoehgHDgMG2dHemeMe7907k3R/3y+2qrCt+fV/ijk+oe/m5vpVfZZ+X17v1aviufHS/e7/ZQijL50+flm+X67vVbGGjzmeLwhdl4eR3/rW4u3+z+XBffF0UdQE357OH/a/Dw/5iWJx/Kfe/j2I/ir8ND7j+PDwUvi4GPHnmBkxYl0VbnJeFd2psh2Zi9DT6s5CNDDS6s3k2sqGxwePTka2ODEOYGDsau7M+G9nTGGCczjnXkOZDNxqDeG/P/HRkI487GCdztuJdR9U0dLLEg1G9jApnzdRYV9Upa22+u8zqxPmhNYizHsFnVplhElPdiP9sHMpUS7Fey/WpXJ1cX6KW5d7L9Qe5VnJt5PpMxjxBiZ0DzBwy7YAY10FGkCIDgg55FXleOo+FUvYVZOBC5BoywhfZQQYKRPaQsQCRA2TUXOSmdMHmDJiztfEtxncWQ4cY5jb/vC59pc/iXvpan8W99OYL99IHfRb30rf6rG/BqSg3GN9q/L7pS+gmYzwRIXIL2eZp4IvpFjlAthga+Gp0Xb5xkGMMnFPz4B3GE6QSJ2Jwloc55q8thz1yNdf5XUuqWw7hC7rlB3k2X1KjYM9yfGs5bJHDzuwdxneWtw51IYZFhq/O8twxzzZnB1+d1aVDXTqLp4Mvq4VHGxpzjlzVcV1cSxzDuliuaqy9tlzVyBVpIDJyVVuuatS0tlwxP7XFTIwFizMgTqsF7vm6eou5R8xziy1gTqsRbBNfiMGwjTtwYngIrKmtBXiGPq7LcO4rxmw56ZGHKuYTeeutRsBYymdA3gxjwoVgz7KO9NtXVLAA8l0VjkKkqmDJDEMV+AhYjyokDSZThUjAilRBagJCUQW4ILdEaTE1yaUKnLbRKUMmLUQBLyRmVTABiaEKpmaGVIFTlkMVhENuqIJAmXhRiOo+Ou2xnj6up2fO0jBMwF6qCl9yceoeTplaVciLGE6PQOcx0DmWwA5BxVcoJVuEKqh3ZU6lgJWF4yt2EsuBr1DyKuaAeGETVwVOCSpV2IliOKAvDDYBOe6iUwcCOFsPBEWcKoAc26kqwBD7qSpsYOZUEMiOqgoCZUtVBUtgnxMFpZdGpwqcRlAInCNcPIAkeFYFE0SICUsi+DxgKXRQPwiH/UUVBMoXavqHXS6tNP1DHsccMFVC5FT6mCppUQkUxA57V+JCwg7fPIklfPVkLBnxxuYUi8WOl0FsLBb7Vlwpm09Wn7RS5oAtNqUq+pFipVSxq8Uyyusv4+nIEkTNpquxkQsTkCeICfjYF3U29oMp0UcCsrXHvLFvT1mS0Cu4ZsfVQInEKcTG0vPFNcVO9CN4S9hhj09IJJnY5CMBE5nkdZGoye7C90jqSKm7cBeQehW3AVmvGjsSX1AxVXz7TIk+oTPfLZFMfDFlLBm5gFynlob+L3sbVRBBKiNSJbsbVeA0stEhB7K/UQWBRj8Ouw7Z4ShGuQ2KZXTcB8UcAG94YVPBFuuVbLQeyzXItZUNWMet9my2AJy46c8/zf/PhoMHzhbF3WZ9cXe/fbu8WhWDHE1Ksd3e31yutplpvdl8XF/f5uOu391utquTf9G4evPu1PjLzfbNweyflut1ZtDDVma6ut5erXPTbnud6cvtdvMps9wsd+8zw+Vyh4PZ3fvrj/lMq9tdHsBumYe4/LA88HYzrvnLrPhcyG/heTCUk9t82L8o9z/yoDWe8cr9Cxzdfhr2T3hyWxQ4G8gGX058DuITFfsK8isZQOtjtWJiHvVwKtHnXkPUvFw8U8svw2L/sizo6Ht5mmJxs/kTocoUol9tbi6xmEUxSYf+YyfQ5A4UeCQBx39OhO3HsClq1JQOo7Yl/gdRa0Gqf3R+/jeOZ3ErvH8+2QuLEjfDosTdsChxC0wl7cP3z/+2HX02Bm+2J0kM8wkew3qSr2Y/oizsR+Skw2N+wnqCorAeshSmY6LCeMRV2P6Crpz1kLGM6pC0dHXEW7qaUndxPvsG&a=RZJbqoNBCIP30mcfZryOaynd/zaOGuFAIaBJPvmn3++P/n+fey7Jh0qZYlRIR5XeqJGNOvFo0B19lKNJ3nrXd9d3Y+cP/pvo54McL5cZHF4uJ1QO9nLRJ4ycCHpl7xNDrzg4ErhDBXs15NTh00Cv7l26PDvoteVZwG9v5wm/H/T7+pyR9+W5ot/BLXzHit7bgne42N1Z6LYUuUkLNvSZTE1R21nQHhaznYVs5xIXuDzH84SMJXSGYWMJn5ZYy5tbAoSHI96dzheTe/hGL2eYeJG805I8uZRpSR1e9mP0P+v3Bw==",
+  "source": {
+    "booklet": "Happy_New_Year_2024_Sudoku_Contest_IB_v1.5",
+    "date": "2024-01-01"
+  }
+}

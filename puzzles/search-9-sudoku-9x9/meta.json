@@ -1,0 +1,27 @@
+{
+  "slug": "search-9-sudoku-9x9",
+  "name": "Search 9 Sudoku 9x9",
+  "variant": "Search 9 Sudoku",
+  "size": "9x9",
+  "variant_key": "search9",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each arrow points to at least one 9 in the corresponding direction. Each digit in a cell with an arrow is the distance from that cell to the nearest cell containing a 9.",
+  "tags": [
+    "direction"
+  ],
+  "short_link": "https://logicmastersindia.com/s/phn-oes-nq1",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZNbxs3EL3vryh4nsOS3O+bnda5pGlTuwiChSCsZSUWsvI6K6kJ1rB/e94MVxL3IyhaoEAhiRw9kXxvZnaG2h3ums8H0iG/bUaY8Yp0Jh+TJfIJBQ/pZrOv18VPdHHY3zctDKLfrq7oY1Xv1kHJK/BZBKXSipTBR6vFS3f9UipFehE8dX8UT92yKBfP1P15NrOzeV08YXxbPCmrVVGqS0URqUQtSEUpAzFOknNJxSEDoDoBloHcA3IGIOQIJAkD6RlI4zEwZskyBpIzkMsWb4UOoxGNDoUn8hAtuzyx2pjxGiv6PTHayi7rIZFwZR4SS6D8k2NhvziHTsdjr3QiwfPc0smQHWnQkowPx2SkpKq2bb4ur5H8PWcUSWGB8fGHy+VrRYZhDtpp/QmWjGUTOGW9YB3BGZPaCaxDxpMZnJ2cnq41i0Eoxrhl2qlILeKnclygZ86XcJ9i4AVHy/M340HCJ5kRjlBfScCNjDcoCOqsjD/LGMoYy/hG1vyC1BiTk4mQO5yHmQznmu04JZOCiO1Uo46RKrazmEwOYWznOVnt9mIma9xezGQjtxcz2bjfaw244K5woTfwU8R2EoILT6ZwReBCCIUrIxviOedzQgMutxczWev2YgaX24sZXP3eBP0n6XUm8DHtuVLm8vxK3fmYYfdxSBEHXw+XudjwnZ82saGfq130QIPu/dXwV/eaNWv24qN7nRo6uaLFjod+6eOZiCE/emIjDpp9QdLeS+peyRjJmEhKU+6AQVBGsfRg/5X8vxB0eDRztWvq5e7QfqxWa1XIHUCCPRy2t+t2ANVN81hvHobrNp8emnY9+xOD67tPc+tvm/ZudPrXqq4HwO7LoWqHm1ebdlUPoX27GXyXahwg22p/PwBuqz1uwN395nF40vphPxSwr4YSq8/ViG179vk5UN9UoFbN9lEF6Bch5XxZ5kX3jrrXrrkfr1Pq3uG2/LXorvmydBcrtwNZhOaCnnAy38vvbL3qb4gQ9tvehvkBpgvM8o1Dfi/K7oYU81zKbjbVtvkLWp0O/g6lt/CmVF483C/u/8TxQuKedvFjufYsl00nl60ZuezFfyw3Xzy7TIT/6J+Kf1H+ux7+t03hW19tTTtbcIBnag7obG31+KS8gE8KiQmntQR0ppyAjisK0LSoAE7qCtgPSotPHVcXqxoXGFNNaoyp/DJD2xLrOw==",
+  "answer_key": {
+    "A": {
+      "row": 9,
+      "digits": "524613798"
+    },
+    "B": {
+      "column": 1,
+      "digits": "829431675"
+    }
+  },
+  "source": {
+    "booklet": "ISC2026IBv2",
+    "date": "2026-08-15"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "unordered-distances-sudoku-6x6",
+  "name": "Unordered Distances Sudoku 6x6",
+  "variant": "Unordered Distances Sudoku",
+  "size": "6x6",
+  "variant_key": "unordereddistances",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. The clues outside the grid give the distance between two digits in that row or column. The digits are not necessarily given in order from the clue's direction.",
+  "tags": [
+    "outside",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/9qe-4r7-xs9",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVRdb9s2FH33ryAIFHthA4uSbVlvaT6GAWnWLSmKwjACWmZsobLoUVTjKkh/e8+l5MmKPQwrBsH00SF577mkzi2rpflSiRhPGIuhCPCEkfQ/OZz6H7FDPPeZy3XCPhbGLrXVS3aZlU4VqS7ZnQ/Dxrsxu9qpzTbX4rxya2MTdvP+NyE+5CrVTLFltsoce7RmwwLmDBuzrMCfVuma6c3WfWOpznOQzK01W9lsyUoDrFyzptmvtlutbMn0TqUu/8YMNNAev8SapzfygqUmrzYFU8WSyV3ITOXyrIDmhdmdsTfy8h7x07yCdkyV2VJ3GVfZ1+Zt2dbHFto9aQ1RT6aRUDYSIQvpmLFtujNGYdsVympWGMcKjRMqlc2glEIXtNcfYXMQlImU/FJip9Wpy0xxJn6/vhaPKi/1YEZ3gmc+mPGACy7xC/j8O2/ujn/39HQ+eK7/TJ7rh2Q2fxH1xw7GHbxLnjHeJs9cTniCjW+jJOSIzsd8jtAxkRJkdEBOiXzHRdQS4ZCIEKsgZb8qDJp4YY+UDTlORh0ZjRpSHpIjLyfCyoPMsY8ZvR0lKPBvckzkeSdnGjaiw8NKgqHPEh6mRuWBr/8z1U9VTQRXFjf4cIdP1WHdPv7oaALbrv1m6cd7nKeoQz9e+nHox5Efb/yaK6QJJqEIYmiR0BSPRDBFoYSnE/KWx95nErUSloGQISoiHIZC0mn59RH27jHFgUyPx72YwRRX6HEM3MTHP3Lh0ihmEAsZtHkDytvyctjXIHF1HqMPyFaPhB4ZAaO4T77ECz9Gfhz70if0oQ0Gs3DafLX+ga6fxfTVt93l1tiNyvH1t+8XxhbaHrzrwlnNYQRemvyhrOwjug5PvI2E54pqs8CWxNmqZXJjttQZesuyFXqcPjlFpF6uTq1feFP3Jp5UnveI8q8KfaFHpZlN8z7lbNZ7999ij9kot+4RC+XQnct1tu1Hwpn0BTjVl6i+oDX1Y3c1vwz4jg94ajZbjjvFhUTUZ6ZJfS7qX8nGXUMS9R9oNO+T+pb6zIx7O8EKfpEEvOrgJz9P6KIhgyHwLfAYxgb8DPjamvWHZFbfC06p3vkABPnGfIXcRgq9Q+wCBc34wZE0M23DpL7QWvrcK95P7HXHne6w002w0U3ote62MNLdXOjDzf8t2nf5l+ZKgv/U7Q873881sn91/K51nbEnjQd6770+e9JkLX/kM/BHjqKEx6YCe8JXYF9bC9Sxu0AeGQzcP3iMor62Gal67TRKdWQ2SnXot9l84NEP",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "426135"
+    },
+    "B": {
+      "column": 3,
+      "digits": "354261"
+    }
+  },
+  "source": {
+    "booklet": "SM_202504_IB",
+    "date": "2025-04-04"
+  }
+}

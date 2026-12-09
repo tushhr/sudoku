@@ -1,0 +1,28 @@
+{
+  "slug": "position-sudoku-9x9",
+  "name": "Position Sudoku 9x9",
+  "variant": "Position Sudoku",
+  "size": "9x9",
+  "variant_key": "position",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Numbers outside the grid indicate the position of the largest digit in the first three cells.",
+  "tags": [
+    "outside",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/ojk-gi8-u7y",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZNb9tGEL3zVxR73gP3g583J417SdMmdhEEhGBQNhMLoUyXkpqAhvPb82aWlJZLBUULFCgkLZ8eZ2bfznCWu/vzUPeNVIa+JpexVPgkRvNPWcu/ePxcb/ZtU/4kLw77+64HkPK3y0v5sW53TVRpyZ9VVAklpND4KbH6Nlx9q4SQahU9De/Kp+GmrFbPcvjjBPMTvCqfML4pn4Q1oqzECyGtFKlYSZEkRCCymog0JDIiMO+RyIkwHlEERBoHLqkKgqY6dGFhnkUWumSWCMsEMgCCdSQnIg9dcrbwdBQ8rRej4KCFR4QuKuYMeVJVzClyNuykFIdxNiPDXn4czXN76pTmOL6X5tk9fcosvEyYbWUXjCuiz7iSeAtVrgSpz4SlVxnbXJweF5Vxnfx1ubo4LxcnZ6/cZ8LqqiJ8RJQrhR+nCPOjY/by1qVjfjq9yFp5kZ2Xq463dq3Yy4+jwz7QrjqeQq3DTtCuXjOvsBbaLDSb8DnVrsozG87YkUH7Km7iD1MTZ1LUfd99ubnCprGnnWCqV7K4A79L9tY8XmNXkIPh8WceYx4THl+zzSvMY2wqDTWmlsAFMFJCOKVdDctiDBsqL+HCSlMgkYwT4NE+j4GRPOZhf8QZMFLIOAdG8tjeSEulZr44YlyBkTzGChjLZayBJw2ZtFTwyZ5KTVhZaSnxjGFjRhubSGudTlyBR3uD+NZpA+fhHNjpxFXaZNRmED8Z4yeY94gRJxl1JtCZOJ24Ak8aEDN1eWP7dJwrhTZqJsawyUebHHHGXIGTCecBRXvPpXvJo+Ux5ZJm9BqIoirDyyf4FP8vBq85vNHErmtvdof+Y33biJJfhJK5h8N23fQzqu26x3bzMLfbfHro+ubsLSKbu0/n7NddfxdE/1K37Yxwr/YZdbvpb9s5te83s//cjzNmW+/vZ8S63uMYsLvfPM4jNQ/7uYB9PZdYf66D2banNT9H4quIxG23fRRRZXDaKOjEUJTDWzn84nah6Uwhh7c4MvxaDld0YnCnC9oO2EgDvjrB93yf0MtxK4uB34wY8AOgS8zNa8f8XlbDtRQ0zwv2Jii23V/Q6nTQfyhdYzWV8PLh7uwOd93nw7Rz0p528WO55iSXoJNL6IxcWsV/LLdYPbtKxP/ouObv+v9uD//bTeHr2G1df7bhQJ/pObBne2vkF+0FftFINOGyl8CeaSewYUeBWjYVyEVfgftBa1HUsLtIVdhgNNWix2gqv82wbTH6Dg==",
+  "answer_key": {
+    "A": {
+      "row": 7,
+      "digits": "143697258"
+    },
+    "B": {
+      "column": 6,
+      "digits": "198426735"
+    }
+  },
+  "source": {
+    "booklet": "ISC2023_IB_v2",
+    "date": "2023-05-28"
+  }
+}

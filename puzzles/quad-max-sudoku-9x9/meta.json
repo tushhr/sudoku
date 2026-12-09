@@ -1,0 +1,27 @@
+{
+  "slug": "quad-max-sudoku-9x9",
+  "name": "Quad Max Sudoku 9x9",
+  "variant": "Quad Max Sudoku",
+  "size": "9x9",
+  "variant_key": "quadmax",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. The digit pointed by each arrow must be larger than the other three digits that the arrow touches.",
+  "tags": [
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/kyv-e23-q1b",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZbb9s4E333ryAI9KlEq5styUAf7FyKLZpssk02X2oYAW0zsRpZdCW5dRW0v71nKDmRLKW732IfFrbI0RnNlRwOs81C32+EbdHf6wvM+Hlh3zxOMDCPZXBLXER5rIbsfCMX7ERu2QcjzcJtyI62crWOlRht8qVOh+z9yW9CnMVyrphki+guytltqlfMZrlmIYsSTErOl0yt1vk3NldxDJDlS8Xu0mjBMg1a5uU3pbxcr5VMM6a2cp7H35hOoBwy5pNUf33hHLC5jjerhMlkwdyty/Qmj6NELdhMb1+xF84h/hcwUSpca7hBzG+lDplCC1ttspzNFItleqdS8qJ0S2Og11RV8lnpIfFKyVxv5kuVvWIjBLPWWRbN4oqXYVIs0TlL1FxlmUwjRLCS6b1avBK/Hx+LWxlnSry7/jQ+vB99PRr973X/o+tent6+/HR4fvlpcfWnfW5Fr1PrNA6Sk7PDcfzybfHxZDn6oo7U4CzT82Ws5EIWH6/ebePkOLhb3toH75YHwa1MrOxzcBF+GZ+/edOb0ErimfYm3OaCO3hsPv3By73Afxg4nPYeij+GD8XNcDL9LorLJzJ4Ij8MHzCeDh+46/PhhI+58AQf8KngXkjAgMMUqQdqEQBrj4BLQP8J8A3g1YDBnkhgEwD3doBtGa2jJ7u21d/TYjvGFb+GuN6eYrv0P6ghXgvpG1t16wPjz6Nm5MI2GbneZcQX3Kz/zQdURc6F8+hzv4PjeKQv2HHGN293OGUGEbZwSlAXHgAftHGfLHd87zvP4M/Y9SnHHXhA3zttPCS7XTjlqK3HtWh92nlwbfKzrce16fsOPTb52fU92W3nx3Vpp3ToMevS8b33jJ+d64J9cWx2h2PGC5SQKFwzHprRMmPfjO/NN0fYR44TCrMBEAdm4fThPNF9Xzg+HCPat3FQI1iiAxzcIQIhOgyFa5eymIXrlLKYhQmKaM8Wbr+SdR3YgvPGFg5/KlqiBxZsIVhjy4MtbDBjKxCuhUUhPZYDW6UsZuG6pSxm2CplMcNWJTsIoL/yc4AYaXMa/WSrFhdtTkPDN9qQhkYe6v7QhjQ0YqdTw9Dw36/iRXdz7SpeG/HSRjI0+VzLD20kQ8NP2jyG7jfjos1jaOTQLmPBDJpiwaJdmaU7MKNnxoFZUp/OzF5vgjZLTbb+G/y3EGoNVW8/1elKxmgR1fuBThOV1t5VkqeKo1vwTMc32Sa9Rc+/MT2aD8umVuc0sGSzmkFZHYq1XlPL7tCwYzXA6C7RqepkEagWd8+pIlaHqplOF3s+fZVx3Izl8wbtvAHNo3QeN6E8jRrv5jBoICuZLxvATOa4YWXLaN3UhCQ3Hchl00V5jxtFU/dTOr73+Jb3+Fyv1rw3QeXQCj8U4bAYieJt2dJ21wBRnKO9nwyLa+ruE47WhgNttYnzCHcrDasVhhPKCOK8wzH1SF4ZPlEHVa+0QJ+WVwEP5DXI5nFZnA0nxYXgZHxsxInkK/0FAZTO0TvcnyHECa8lSbhgVPeWyhwdsyMTwo7xNwOBql0gRJaBELUfSBUpBVKu+s37UtG/GUc4/V4um/1/3cPqN5B/1m/+8gDbVqWu019U+xNzH+6oeaC/KPsatwt/psJr3H28Vc7kbLuigXYUNdD9ugbULm2AreoG9kyBk9b9Giev9sucTLUqnUzVi30y7RnqJw==",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "175846923"
+    },
+    "B": {
+      "column": 7,
+      "digits": "836491572"
+    }
+  },
+  "source": {
+    "booklet": "SM_202601_IB",
+    "date": "2026-01-31"
+  }
+}

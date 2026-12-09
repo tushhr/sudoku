@@ -1,0 +1,28 @@
+{
+  "slug": "liar-sudoku-9x9",
+  "name": "Liar Sudoku 9x9",
+  "variant": "Liar Sudoku",
+  "size": "9x9",
+  "variant_key": "liar",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Digits placed in the cells with given small numbers must be one higher or one lower than the small number in that cell.",
+  "tags": [
+    "consecutive",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/o5e-k93-zhz",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVbbbts4E773UxAEelWiFUVZBwO9cE7FFo032aabbQ0jUGzFUitLriQnroL22fsNKTmSk3b/XfwXC9viHDiHj9TMuNws8s8bIS36OkOBFR8nGOqf7bv6Z2m5JS6SKo1G7G0SFuydtmTBNmDH23C1TiMx3lRxXkB/+psQZ2k4j1jIFskyqdhNka+YZFXOApZkWKJwHrNota6+snmUphCyKo7YskgWrMxBh5XZY+zD9ToKi5JF23BepV9ZnsE5bPSWIr97Zh+yeZ5uVhkLswVTW8XyTZUmWbRg1/n2BXtmH+F7RM5KtqbcFm1Mil+yu6SK2TK5jTJWrkJklG1W1xFCrjZlxa4jhIxYnCzjqGA5vuDS/A4MUjV+umbGNzCQ8xdM/H5yIm7CtIzEmw+fDo4+j++Ox3+9HH5U6v3k5vmno/P3nxaXf8pzK3lZWJPUz07Pjg7S56/rj6fx+DY6jtyzMp/HaRQuwvrj5Zttmp34y/hGHr6JD/2bMLPKL/5FcHtw/urVYEp3hd9sMOWSC27jJ/nsOze3zb9rcTAb3Nd/jO7rq9F09k3U7x9I/4F8N7rHczK652rIR1N+wIUjuMtngvsBCRyOUORe8ECRYPggkMomiduVOCRRHcnQJcm49YtoEtECV29EnpI8B15rRiaWrZXkV7NKu6BMNOv4xAK1YX29OdixfW2gbSlpYqVldbXS0bY7dqjx7DYHO3jE2pbe3KZhy15WtrHdbTawd6yB2wayXZ2k37DK6uWs+vCVq3PebfZ6gZSB36bhSK31WtbRt6oR4eQ/tPfsCR4WqKurd6joqtmsUx4+0sDuRL8ltn5e4MURtdLPI/209HOon2/1nmPEse1A2A5eGRtvqKOEPcQdEz30hO1JQ3sSDQgJEe2jIQV454gOAqGkscUqlG1ssQrlGFusQg0bW2UjFtLXsdDU6MiIdi3EwgHpWA5i4aB1LF8oCydFfiwbsYwtVqGUscWKWMYWK2I1tq4P/02eLjB6TSyPYnVw0T1pGrl5zTl4OIduPl6TvwfsXpO/h/y9Bi+6tpINXgm8dLuappw75yObPCXylMYn1j4u2frEGUqDBStowoJLu9RXd6ifjn66+ko96hSDwRTjg4ZH9+P+tyTUEJu5NckLtGs0xoY/zIssKjp8lFVFxNEjeZmnV+WmuMHMuNLzh49MK+9qejIzA3qiNM/XNI6e8NCqesJkmeVF9KSKhNFi+TNXpHrC1XVeLPZyusO86mP5sgkBuiuaJ8U87YuqIunxuh30JKuwinuC67DCP4cyTtZ9TzjkfgJV2E8x/BzuRVs9HMe3Ad/yAZ/nqzUfTFE5dMP3dTCqx6J+baZHO/xEfY6hdjqqJzTTpty0tNUmrRL8b8gRtZGhQ2lDG+TxA3mp9UQdNmPJAj0xjdYB+QHkfsusz0bT+kJwCn+gHRDJV/ktIJj0iAeAa4Cc8s4xCQVFM6/bOYiKG2sQreJ/hAJXLRQiDRSi9qE0WAmKufert/9/HMHsm7k4+Y/+f5j/BWZG/buJ87ctbNsUe178ot4flPviJ6oe0l8Ufkf7lPwnNd7R7ssfFTQl+7imIX2irCHdr2yIHhc3hI/qG7KflDh53a9yymq/0CnUo1qnUN1yn84GmvoB",
+  "answer_key": {
+    "A": {
+      "row": 9,
+      "digits": "837915246"
+    },
+    "B": {
+      "column": 5,
+      "digits": "639854271"
+    }
+  },
+  "source": {
+    "booklet": "SM_202601_IB",
+    "date": "2026-01-31"
+  }
+}

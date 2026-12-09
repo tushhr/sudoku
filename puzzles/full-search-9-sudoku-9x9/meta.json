@@ -1,0 +1,27 @@
+{
+  "slug": "full-search-9-sudoku-9x9",
+  "name": "Full Search 9 Sudoku 9x9",
+  "variant": "Full Search 9 Sudoku",
+  "size": "9x9",
+  "variant_key": "fullsearch9",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each digit in a cell with an arrow is the distance from that cell to the nearest cell containing a 9. All possible arrows are marked. Diagonal arrows do not factor into this puzzle.",
+  "tags": [
+    "direction"
+  ],
+  "short_link": "https://logicmastersindia.com/s/q9x-h5v-dma",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZdb9s2FH3Xrxj4zAeRlERJb0m35KVL1zlDUAiGITtuY1S2MlleChnJb8+5JFt9MRg2YMBgi7w+4uU5l+S99PF0X389cRHSV6UcPT6RSM0j08Q8ocFDfrtrq23+E784tQ91A4PzD1dX/HNZHbdBQSPwLIOCCcaZxCPY8qVbvBSMcbEMzt3v+blb5cXymXd/9Gbam4v8jPYmPzMlWF6wS8YjzhK25CyKCLjogVgSkGJqQwRUE6B7QERqisTpyAlkwlB++k6pOSubpn5aLRBiS7oddex7EQ89LlfXjEuCEz9M3D+m6eHMOzoZqelhihripzBFOh+d0tzz0RnpVjNYhP5ZROgPSAiaZx6REP5IhSA5Hl5Jsc5lCkU76hkfvYUTrwePQz+e0Mb6cIprqgen5MqcFWnaW5xY3inT/mza0LSxad+bMb/gVEmZcUkHUSInIsVlDPFkx5pLjcDJ1gKJBlKy05jLDAtFdpZxJawveq6k9UXPVWR90XMVO18lwYXNMlxI3gSBk52E4EKwhisCFxbKcKVchThRNE8owWV90XOlrC96cFlf9OByvgkKROJ0JohROy5NXIO4tJ0fPWy3DhrrMNSjnX6N2LXTr6Ffu3ipOgkXr0C8wmkWpHmwPsLpFNBJh9PY8Tgu8X1OrCEdVGNjHehwSmzandm6d6aNTJuYLdVUooKgiGJTJIef5P+FoASj2rJjXa2Op+Zzudmy3BRpbrDDab/eNiOoquvHancYj9t9OdTN1vuKwO39F9/4dd3cT2Z/KqtqBBz/PJXN2HmzazbVGGqb3ei3ycYRsi/bhxGwLltcUceH3eN4pu2hHQtoy7HE8ms5Ydv3MT8H7BsL2KbeP7IA9SLkGd1mWd595N017pPBfce7j7jOfs27Bd1m9uajcmAGobigJvww78x7st5ZUISwb5wN8xNMuzCr9xb5LS+6W86I59J4k8n29V/QanXQbyhdI5qCDdbDvrEXvhsrqKZdvC1X9XLJtHLJ8silKP5judny2e5E+I/+Sgzv+H9Xw/+2KHxz2VY33oQD7Mk5oN7ccvgsvYDPEokI57kE1JNOQKcZBWieVABneQXsjdSiWafZRaqmCUZUsxwjqmGaoWwZ6xU=",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "134527689"
+    },
+    "B": {
+      "column": 1,
+      "digits": "198625473"
+    }
+  },
+  "source": {
+    "booklet": "ISC2026IBv2",
+    "date": "2026-08-15"
+  }
+}

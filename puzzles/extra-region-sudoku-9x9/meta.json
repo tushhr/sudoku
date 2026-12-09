@@ -1,0 +1,17 @@
+{
+  "slug": "extra-region-sudoku-9x9",
+  "name": "Extra Region Sudoku 9x9",
+  "variant": "Extra Region Sudoku",
+  "size": "9x9",
+  "variant_key": "extraregion",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each marked region contains each digit from 1 to 9.",
+  "tags": [
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/1eo-kcq-y1k",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZNb+M2EL37VxQ88yCSEvVxS9Okl3TbbVMEgWAEsqNNjJWtrSx3FzKS3543IzombRUt0B4K25zxk/zeG5FDert7bD/vZI6XyWQkFV4mi/iTxfSO3Ot21Td18Z282PXPbYdEyp+vr2Xf7epZ6W6az0qhhBQaHyXmr2KkF68MK1zfD78W++GhKOcvcvj9mGbH9LdiL4wSRSaF0RxiM4aYQ5KMwXKw6RgyDlk0BnwzsBDhK0fQUVTg4whCihqMHEFJ0YCTI0gNrHyAFQ2u0T7XhOJyAlDiAYjBXgrjAaApReIB4CtFfgQSJo09gEntEbCwXorUA05VUhQRAqgmkM1QbgiwMU825594sjmeRCCrIvbu1a8iNu9VoyJ27wkpxfa9h6Q0+w8Qtue5UZq1fHXDzJmHxMz8ro5ZUsUe4z2P1zxqHm+xnuRgePyBx4jHhMcbvucKM6wyK1UOIQ3GPJealglyRKlpaVCuE6kNCqccnaITlEN5oqS2eIqU21jqFCVQnqZS57BKeY5+ijBbxJ+BP3L8EfiV41fgp6XGWuCnRUV5DP7E8Sfgp/XOWuCn1U45elXnIz8itDDNzEP+Ha4NcsejwePXpQ/3W+SOX4Pf90OrnnP4N07XQJc6lf3Qc3B1Wehap2uh6z8f63QtdK3TtdD166Jm5hy61ula6Kaki0m746m75DHm0fKUprSBzGYl/NI+5r+S/xeCjRJ7odi2zcN2132qlrUoPlXNtpaMbXbrRd0FUNO2X5rVJrxv9bRpu3ryEoH149PU/Yu2ezxh/1o1TQBs/9hVXfjj5apbNiHUd6vge9V17dcAWVf9cwAsqh7nyPZ59SVkqjd9aKCvQovV5+pEbX2s+WUmvgn+lIZOMT5p8mL4KIcfx93rcCbJ4SOOmp+Kw9FE500phDS8JfCtGunVMb3j65Rduo0wQv7B5UjvkY4P5+FmRH4pyiGVgtS+519TKtbtn/A7uqHvy3a9QEWl8J7JeMV5O0hggV9Mms6Opsm/M03paJqyCdNUy7Tp2//MdDR/GScl+odn/njc/vvt/G/3h2+u8dpusvcAH9qP/tu8g5Nd5vCzRgN+1lKkd95VQCcaC+hpbwE6by+AZx0G7C+ajFhP+4xcnbYaSZ11G0n5DVfOZ28=&a=NY/JFQMxDEJ7yVkHW9tSS97030ZsmJx4ltAHf7+fvZbMR45uUWhKXd1bGqqSUBOHuhh0ONdFnxo5+u41JKAp+6op3/Zy7PVZkGN/XzHfGn1swW4b0wO5R4dxsw7iRr+EA7gBrnC6YegOqgecTqYPmOGgBItGwhIFSyrusuDMhjMHw+KPi5VKcVAs0Quv3ujZ7NnOXeC8+cFuUMYoiYMpdJlG7Ny85/kB",
+  "source": {
+    "booklet": "Happy_New_Year_2024_Sudoku_Contest_IB_v1.5",
+    "date": "2024-01-01"
+  }
+}

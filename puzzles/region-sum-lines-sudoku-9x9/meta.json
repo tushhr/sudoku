@@ -1,0 +1,29 @@
+{
+  "slug": "region-sum-lines-sudoku-9x9",
+  "name": "Region Sum Lines Sudoku 9x9",
+  "variant": "Region Sum Lines Sudoku",
+  "size": "9x9",
+  "variant_key": "regionsumlines",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Lines are split into segments by region borders. For each line, the digits on each segment must have the same sum.",
+  "tags": [
+    "line",
+    "math",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/qmg-i6q-rgg",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=zVbbbts4EH33VxAE+lSiK+p2MbAPTpp0201St02QbQwjUGzFVitZXl1Sx0H77T1DymtKSbsosA8L2+TokDNzZqjhuGrmxedGSIu+ricw4+NGnvrZoa9+lsItcZ7WWTJk75NFWqzYhyZnJ+kqqSCRFRZtIna0ifN1lohRUy+LcshOTl8LMc7iWcJiNk8Xac1uyyJnktUFi1i6wpTEsyVL8nV9z2ZJlgFk9TJhizKds6qAHNd6j9aP1+skLiuWbOJZnd2zYgXj0FFbyuLLM/uQzYqsyVcsXs2Zs3FY0dQZmM7ZTbF5wZ7ZL/HV1OMyYdU6g1lFpUoWebKqK3Zzz0od5k1RzpOyesGOi1L7IFPkhEgqShU46KVWn+VNVbNlfJeoTVWcY2jyF0y8PT4Wt3FWJeLNx+XJYTH68nL0111YX13JV1bz2rr8dPzp+fv8z9epU8rjs3B8Oj5N7cXoj8ODd/7Rc3/cVBd1cvculwefLq7Ob8eXi8i+Pzq7crdXby3vzdXtb3eji98HEzov/KaDCZdccBs/yaffuD5x/k3B0XTwsH0/fNheDyfTr2J7sRfDvfhh+IDxbPjAHZcPJ/yAC1dwn08Fdz0CHA5XZB5ARIC3BzyLgNAAbAJ8A1AqYLMD/L5RPyAAIeyAQPEwvITKS2AAPgGjPdNQeYn2OyLlxeAhrT4zaSk/hpK0lBnDkZQKMchJnSUjIOk6fS1X7THSIl0VpOld59L07qk9HSTs+/KVZddEVKT/ZAtnKdWJftydaCB4XKJyrj+gZmvs2yXQe7QAtWOlbKvxHG+I2DpqfKlGS42eGk/gwA2Fj7zCUhCIAGwh+bYIYJ4wXwSICVJk4wrSIGYhbZwoZDcQrlZyfUEponUbr7YtWxkXlq0dYIaMVCsbwCUCJ1l6wJFMkh3oOq2ugz1Oq+tA19G6QSiincUIKDFBrEeIxgZg02naKCnXETadCMleIOwAZkkOJG5NuCY5xC0awTXJUSQcqXUxC8fWupiF42pdzMLxWl1Qsl2kRPnCTeyDCMm+BV84N+XLhS8kSPkKhUPvMNmxbPjSupiFQ0GQjPAdeveULxe+Wl0/hP2Wp48Yg9ZXQL6MuAJtHzPkNg8B8mDyCVr+AWKnc1Yy+NNJKz7gINt4JeKVLWdJnI38yJanBE86SiV73bjkziZyKHUsmCFTLDi0S/WaHqrRVaOvXs2ArrbBYIKeRx3P/ODl+z8hdIO3DfasKPM4w03ePh8W5SopjWe0njLhuNR5VWTXVVPeovFeq0bJh7rtmCsdbNXkNzBmQllRoDWunrKwW+qA6WJVlMmTSwQm88WPTNHSE6Z07+0sfImzrBvL3w2aeAeapeUs60J1mXae1bXWQfK4XnaAm7jG351qma67lpDkLoE67lKMP8c9b/k+HV8HfMMHfFbkaz6YoHLohB+20XA7EttX+i7fdWuxfYcufDrcNW1qxROu7+e8yeoUf3MK+G4x3LeqEXkQj7QlG+KlWifpsG0VFuQz3WxciB8h9u//7Xg42Z4LTiQOlAESeV7cIRBNkp4Rxg1CnXAjWcLBQsu4dUhtY/TLoUATpnahkKhDIakfShsrhaJP//rkv48jmn7Vx2f90t8ms+H+av/UfedfL7JNW/JF+ZOq3y/24SdqH+hPyt9YfQr/QaUbq338UVkT2ceVDfSJ4gbar29Aj0sc4KMqB/aDQier/VonVv1yJ1ePKp5cmUU/mQ6U9B0=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "439517286"
+    },
+    "B": {
+      "column": 4,
+      "digits": "261598437"
+    }
+  },
+  "source": {
+    "booklet": "SM_202602_IB",
+    "date": "2026-02-27"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "x-sum-and-product-sudoku-9x9",
+  "name": "X-Sum and Product Sudoku 9x9",
+  "variant": "X-Sum and Product Sudoku",
+  "size": "9x9",
+  "variant_key": "xsumandproduct",
+  "rules": "Classic sudoku rules apply. Each number outside the grid is the sum OR product (or both) of the first X numbers placed in the corresponding direction, where X is equal to the first number placed in that direction.",
+  "tags": [
+    "math",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/y01-siu-o58",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=3VdNjxNHEL3vr4jm3Iee6fn0jRDIhZCQECFkrVbexYCFd028dkBewW/nvarqnmnbURQlp8j2uOpNT3d9verp+z/2i+3SlSW/oXfeQXJ108qvLCv5efu8XO3Wy9l37tF+936zheDcz0+fut12v7yY26DLi3kRCldU8rv8Wtzv32w+7Iuv86IsXIn7D4dfZw+Hq9n88os7/D6K/Sj+NnvA9fnsoQihmM2LHk+6ovTFpStCTaTMoJZQ7adQfzKqLgmF6ai6O569ESQbVPrqDCbjsiXLUrCqnmKVPEvPE9QIVGVYK4+WCNqIdYK1U6iXaOTDenE+t64X7+tmig1elkVuJpiEZFwCQS8l9K/l+lSulVxfIjPuEOT6g1y9XBu5PpMxT5Cwqulc1WD9CvlvesiDyYOrWthAufWQsbbIJWSEROQKMnwUOUBGrkWuITcmN5Dhs8itq3qbp8c8g+FD60KpOP5dqBTHvwssA8o18MZw1HroDO9IBMN78MArXnuf5DAMkNWXMPQOuskdZPU90IYBKRS5gWxzDjVk9SUMAbL6GIYKsvoeOs6jMQmICXSzGbjFSuTa1goYw1oWf4EHG+OBsyolPsBZyZQ7xLk3nPnqJuO92eBhmzfbPGz2ZrOHL9588fCRTBCZ85s9HjHxFhM/wAaLVenHvDSYJ8Uf8zc2f4N1G1u3gT2N2dMwX2Zng3mamEfM39j8Ndatrd5YY53VTIeaYf1LbeDZqS+VPVsBD4YH2mY417Lawz9qw/AeeMxjzzya7y1sIE+jL23MEfDoSwWcHSrGCqxU2xhz404H7lg9CBe6iCN3HXCsD4U3ECxVwBJ6rApc7hBeVcAT1pAqTDgmUwWrdIiYKqAo3RMFF+GWKChgIZcqWIeeqwILWMKqwDbarAoJiYSpgtnYbXRqrMN0qAIL+mgBihSAKlLJ6OCmIEylDYOgeROFiUM3NYVst0UhaGhVQWzRm01BwVXmAgTtEKLUmI0tQpSAddDjTYEFIVoQyLJoWwANgoVXaocbkipYh0WlCrMeLSBlubmJQo6z76nCoonD0Pmk+lTB1Gx9qmBRbhuqsDFEc1iBbTS0hQtddKGDc+xzovQs5jhbj3X6uA7LuY8W9LCN9awKm2MMLxkQKySgdoQaqsCCWFXSzGK9yZ1YIeJpukPuphgwVGxuKfUpVGxLsShYO9KvEhdi7cjOk1jCrSdjyVhvsJpNTqdGDLISG5OFO+wraijuZPkZPcWdyAUJVaSMJCuFip0spZG1w1aWqjfVDptrrGuSSbpuonMiE/fPRHRuoBnRRwKytcdyYa/OWDJWL+6wy6qhLMtpiY2p52YV77B2uAOmeku1w76eKpFkYmNPBExk4hYRqcnuIntH6kipu/AtIPUqvgZkvWrsSKhrbjiaRjaHKdETnUl07jlqKO5kLBm50OhW33u84LyS15zHcq3l2srrT8fX1ouLOUjN9+fjT/P/RfG6jzf64n6zvrrfb98ubpbF7O1ifb90gt3tb6+X2wxabzYf16u7fNzq3d1muzx7i+Dyzbtz46832zdHs39arNcZoCecDLpZbW/WObTbrjJ9sd1uPmXI7WL3PgOuFzuchu7frz7mMy3vdrkBu0Vu4uLD4mi129HnLxfF50J+88DTmJyXhtnhhTv8yNf88WTlDi9wYPppFg9YPDXNi8IFeR2XoWUF+YmeP3oP+ZWMIPrYTiVEn1Pm+QHya8gan6tnivwymx9euoILfi+PUyxuN3/CZJlD9JvN7TWcmheTsOgdMy+tB9I8Omt4b4ZjGH0wuymq2ZROzFZvzlvd/ZdWa2L8Pzq9/vvj1N/2nM9Gvs32LP8ARwrylJ7As0wz/IRswE9oxfVOmQX0DLmAHvML0CnFAJ6wDNhfEI2zHnONVh3TjUudMI5LTUk3v7z4Bg==&a=LZDJFQMxDEJ7yVkHW9tSS176byM2+MQzgz4afb+fvZbUR45uSWi/90hc3Yv+3jJQlYaaKNTFoCEbmuJX1fhWZ16DOU3ytF7u9emQZ4u99vqsmbNhzhd93+S5cs6NPe6c92CPJ/cIox9OP4JzkeRGvdzri2FPLnLz9WU/Hebrfa9Nfin5ZZwvJ7+C3Er0elMGbizAYoMVipGz8W16C599L++se2vSYKbDzMBAEp3FSIN59rwNZ80LO1vehmrKwGyevDeSrWA2G9pBaV6reazhv43DHP7Z8NBTYE6DOXOKfr8/",
+  "source": {
+    "booklet": "Happy_New_Year_2024_Sudoku_Contest_IB_v1.5",
+    "date": "2024-01-01"
+  }
+}

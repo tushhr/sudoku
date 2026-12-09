@@ -1,0 +1,17 @@
+{
+  "slug": "antiking-or-antiknight-sudoku-9x9",
+  "name": "Antiking or Antiknight Sudoku 9x9",
+  "variant": "Antiking or Antiknight Sudoku",
+  "size": "9x9",
+  "variant_key": "antikingorantiknight",
+  "rules": "Classic sudoku rules apply. Each number (1-9) abides by either Antiking or Antiknight rules (e.g. all 1s are Antiking, all 2s are Antiknight, all 3s are Antiking, etc.).",
+  "tags": [
+    "classiclookalike"
+  ],
+  "short_link": "https://logicmastersindia.com/s/935-a3o-zvf",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVdT+M4FH3vrxj52Q+xkzgfbywD88IwwywrhKIKpSVARdqwabqgVPDbOffGVZy0IzRajTRK696eOOece+3rrDe31eNGJrj8WHpS4fJjj79xQB/PXpeLpizST/Jo0zxUNQIpv52eyru8XBeTzM6aTjKhhBQaXyWmb6LjF28MK9zftj/SbXuTZtNX2f7Th3Ef/p1uMZ6nW6FjkXZPMh14EwLAvgN8jwDfARQBxgEMAWEPBDwjcAA9nuGPOIKIgKQHwoCAyAFCAuIeMGzMcWqYwwEilnWsx0zq+EjYuqOiPPbuFER5XCInG6XYvUOjFBM7Skozj2NGaU7AyVlpVndSUppTcLX8cQ7K5znuUz47dLPweRWdcqpgWC0sv+JNcM3jKY+ax0vsEdn6PH7m0eMx5PGM55xg66jYSJVASIMxSaRWsIoYv1JTshTrUGqyRzG2vw5RFopDJbVB0Sg2gdQRkqI4iqROYJXiBE3iodTEH4Pfs/we+JXlV+CnPcxa4KetR3EAftpCrAV+2husBf7Y8qMBddLx4xdaWA7mIf8W1z5iy6PB4+ZFy8exQWz5NfhdP9ROHMM/dRLXAbrUROyH6mDzMtA1VtdA162PsboGusbqGui6eRmra6BrrK6BbkS6WLQrXrpjHgMeDS9pRIfCZJLBLx1O7hX+WQgOP5xvYl2VN+tNfZfPC5Hy8SgZW22Ws6IWaVNvLFJW1VO5WA2nLe5XVV0cvEVgcXt/aP6sqm+J3LnxnJflAFj/u8nr4cPzRT0vh1BTLwb/87qungfIMm8eBsAsb/BuWD8snoZMxaoZGmjyocX8MR+pLfucXyfiRfA381HegN4dSdpeyPZLdwbu3jKyvcDL42u6e9nQGyQTOEv4QOCpGuFJH17xfYqO7XHqIT63McJrhF1tbs465HuatZdSkNpf/DSFYln9B7udG/o/r5YzJJQJpyTdHettJ4HtffSRab83TWFnmqIDpimX323am752a+L90lv8/x/mH54OL7btqvpg5wHeNd8QPdhlFt9rNOB7LUWC+10F9EBjAR33FqD99gK412HAftJkxDruM3I1bjWS2us2knIbLptO3gE=&a=RZHbDYUwDEN34TsfbV6PWRD7r0HjcHUlJCu1jxvgvh/6P9dei/iio04JDQpoUbXuz9+bHMq0oZ/Pa2ZmEqgMz0rWKjKc/GabvDjpUWHUnFRTJ9RLnEx7qrhaDYfqADVxjxYAc+AWKLfxrID7BuCMBTzncLhY6IyJhAAPRTIMnbkw5Z5pXjsFLWnYLB335XyyTHTWlJXCq1m+AmWVKKtesH/A8wI=",
+  "source": {
+    "booklet": "M202501S_IB",
+    "date": "2025-01-01"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "trio-sudoku-9x9",
+  "name": "Trio Sudoku 9x9",
+  "variant": "Trio Sudoku",
+  "size": "9x9",
+  "variant_key": "trio",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Cells with circles contain the digits 1, 2 and 3. Cells with squares contain the digits 4, 5 and 6.",
+  "tags": [
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/34w-bjb-nb4",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVbrb9pIEP/OX7FaqZ+66nn9eiDdB0KSXntJSptEuYBQ5IADbm2Ws01CiNK/vTPjJdjG6T10H07A7vDbee7s7Gy+mqpvKyEN/NqOgBk+duDQz/Rd+hmEG+IiLpKoyy6yWLFzkmTBOmBH6zBdJpHorYq5yrrs5PSDEIMknEQsZNN4FhfsLlMpk6xQLGDxAqYonMxZlC6LRzaJkgRAVswjNsviKcsV0GFR8pTy4XIZhVnOonU4KZJHphagHGSIJVMPb8w+m6hklS5YuJgya20xtSqSeBFN2a1av2NvzEP49sFUzh7iYs4mcTZJohykFkWorZOtnEnUZpaKSLIilv+5CrN2MRvFHBJz39WlpnGYqsW0VcxDMZ/EAhQTn46PxV2Y5JH4eD0/6avew2Hvj3u/GA7le2P1wbj6evz17Zf09w+xlcnjM39wOjiNzVnvt/7BZ/forTtY5ZdFdP85lQdfL4cXd4OrWWA+Hp0N7c3wk+F8HN79ct+7/LUzwpTCb9wZcckFN+En+fg7Lw8F/05wMO48bb50nzY33dH4WWwud6S/I8+7TzCedZ+45fHuiB9wYQvu8rHgjoWAx8EUqgfUaAImAlYFIBG3AtgI+BXARcDZAR7p6O3M+n5DJCAOCPIFIKX2DpAGsdQQ0lLxREqyXHFWSuIJKojZNCVtslVDmhFIm3au4rG09zQ7tHeQlh1CUi8+QxYk5eJ6mwtP8DCDErk5h+IsgA+k7AAWfMHLIrg5KVEH3QZUn9YXuJXZlSVaFsQL6rTyoh/7iilnTot7ntZS1+21+hHgjuzxBq1+SKNVsZTt3FIbbHBbOvIGt4Up3ue28Szvxy7tdpvbzDS0OHgSWrRss9DQQgW0r6UtO3BUjunAmDReQD2LjUXjIY0GjQ6NJ8RzBEfLNANhYmwmXBy2JUw8h0g7njA98AppT0L7AJtI+9BOAggO6SAQlixlYRaWWcrCLCy7lIVZWI6WtUywBfVCtqAl4Q2CtGuALdh2smWDLdglsuULC2sZ9Rgm2CplYRaWVcrCDLZKWZjBlpZ1fdCv/XQhRk/b8tBWJS48vESDb57eBw/2oeoPnmOiIXZP+++B/56OF3quJXW8EuKV2meJPlf2R2o/JfiJZ5Vopx6X3OqEPcQbiWjYBzzEJiTtilLXp9Gm0aWUeniBdzojaP7Y+qsf9/+FYJ/Sr44zlaVhAv1K/++rbBFllf/RosgiDq2L5yq5yVfZHbxGbuj1wLtlc62u1LDFKr0FZVUoUWqJj4kWDdulGhjPFiqLWpcQjKaz11ThUouqW5VNGz49hElSj4WKvQaVhV6Diiyu/afLt4akYTGvAbdhAe++fB4v65pgk+sOFGHdxfBb2LCW7rbjucPXvMMnKl3yzggqBzP8tAm6m57YvC+73PZNIjaf4a1x2uWpuo84PjdGvLzT0lVSxPDyU2BZY3BLkbAJ5NGOvKJ1pPq6hRpAn+lmDuQ1kPX7dTPojjYXgqMDBySOZOmEdhD/Qwi3EOaIVzZKWLCgH1LaHF61vTIMvfA3AwFV20CQLANBqhmIjhQDqTWE/zSOYPxcpk7+o4dh9WHy73rOX15ia13uKvtJxe8Wm3BL3QP6k9KvrLbhr1R5ZbWJ75U0Ortf1YC2FDagzdoGaL+8AdyrcMBeKXLU2qxz9KpZ6mhqr9rRVLXgR+MOUT8A",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "865791234"
+    },
+    "B": {
+      "column": 7,
+      "digits": "612978345"
+    }
+  },
+  "source": {
+    "booklet": "SM_202601_IB",
+    "date": "2026-01-31"
+  }
+}

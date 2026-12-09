@@ -1,0 +1,28 @@
+{
+  "slug": "renban-sudoku-9x9",
+  "name": "Renban Sudoku 9x9",
+  "variant": "Renban Sudoku",
+  "size": "9x9",
+  "variant_key": "renban",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each marked region (or line) contains a set of consecutive digits. Digits do not repeat within a region (or line).",
+  "tags": [
+    "consecutive",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/myo-4uu-wcu",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZLb9tGEL7rVxR7ngNnH3zdnDTuJU2b2kUQEIJB20osRDZdSmoCGs5vzzezVPmQgiKHAoXE3U8fd567M6vt/rb5tCdO5OtywoyP51wfm6f6JMondLnebVblT3S23901LQDRb+fn9KHebFeLSlbgWS4qw4aMxcNm+bW7+FoZQ7xcPHV/lE/dVVktn6n7c4D5AC/KJ4xvyifjUlNW5oUhTyY1SwyJENDMqhcECwEz/xBBCD8iVEcYiMwLkY4IFRmvUJGRjqwQwg1Ern6MzOa5ENmIUJF8IAoVKQaC7TwYtvNo2NqZZXZz0+xUarJGQxwFwG4eI8fcjtLAXm2dDdlmr3rGUn6eXvbzyNnPQ+cwjR27y7rH7w97nJGp27b5fHWBM7WTg3LwJxy9gdy5SlsdL3FoqHM6/qxjomPQ8TUs+JxSZ0poSh1lcBfIF5RCPVCwFOLb4CjN4rqMciQViBNPzFEGMzCCUz6MMOqFkRhdA972vC2IfdSNmTj0egL0BFkD91/BQYuFVhZaVAwW2gA3BIeMbAZHBGeMMoQRwXkgW0CB4KIgx1EWMzkbZTGT81EWM7nQyzoLW8i52kJpS0kJThPYwn6rLQ9bcFZt5eQSpEr0JBa2oixmcnIWBTv0DTkrasvDVi+bon2kvZ8pYsx6W5nYGsWVRf2Ygfs8ZMjD2B+pUsWIXQpUMfzP+nild3EfLyNe7n1m8XmUH+79ZPgpm6Y4TOPig07kUDZfMfIgG26xae/05L3U0euY6mnLpIEtFpXHIZh90v8XgwaNXmy2zeZqu28/1DcrU2oLJ+Ue9vfXq3ZCbZrmcbN+mK5bf3xo2tXJV0Kubj+eWn/dtLcz7Z/rzWZCbP/a1+1U+Gbd3mym1K5dT35rq5gw9/XubkJc1ztcYNu79eNU0+phN3VgV09drD/VM2v3Q8zPC/PFLMxNc/9oFpXDLVjIXVeU3Vvqfolt/nAbUvcWl92vZXchd128F6VT6SIL+GqA7/S9oJf9XZEAv+kx4HvAmJir15H5vay6SzJi54VKCzT3zd/wNfohv+HpNaKpzCgf8U38O3C4mqTdnn3fXTe4KzC6K+iEuxLFf+xusXyOO5H80B+N8YX0o9dL7OH/2hS+9NXWtCcLDvSJmgN7srZ6/qi8wB8Vkhg8riWwJ8oJ7LyiQB0XFcijugL3ndISrfPqEq/mBSamjmpMTI3LDG1L0Tc=",
+  "answer_key": {
+    "A": {
+      "row": 8,
+      "digits": "654137892"
+    },
+    "B": {
+      "column": 6,
+      "digits": "598321476"
+    }
+  },
+  "source": {
+    "booklet": "ISC2025IBv2",
+    "date": "2025-06-01"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "sum-next-to-n-sudoku-6x6",
+  "name": "Sum Next to N Sudoku 6x6",
+  "variant": "Sum Next to N Sudoku",
+  "size": "6x6",
+  "variant_key": "sumnextton",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each number outside the grid is the sum of the digit(s) directly before and after the 6 in the corresponding row or column.",
+  "tags": [
+    "math",
+    "neighbour",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/t6o-tlj-lkg",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=rVV/b9pIE/6fT7FaqdJ76qr1DzDYUv8ghFQXJVxySS6XIIQWvIAT20vXdkIdpZ+9M2tTbEN6P96TYXn8zPiZGe/OkGS+fMxYF66OwQxmwtU2DP119KdgDXYdpKHwyFUWkZHYpCSVZEScjUOGGx6tQ8H6WbqSyiNn578ydhHyuSCc+MEySMlCyYiY+IhDghh+BJ+viIjW6VcyF2EIJElXgixV4JNEAuZp4VM8z9drwVVCxIbP0/ArkTGIwzPaRcnnd9aAzGWYRTHhsU+sjU1kloZBLHwyk5sP5J11DJ8husdZNBMK7Ungi13YINE4gfrkQkMd+3/JLwCU0HFnYiEVlAUx+CIFFXTDkjSYS6VEspaxH8RLTItIVab1gbDfTk7YgoeJYKd3D0fHj/3nYf/Pj517274ZLd4/HF/ePPi3f5iXRvBRGaOwF59fHB+F7z/n9+er/pMYCucikfNVKLjP8/vb000Yn/SWq4U5OF0NegseG8mX3rX7dHT56VNrjDsG30lrTE3KqAVfk06+0WK/6TdNu5PWS/6795JPvfHkleU3O9jbwSvvBdaR90KtDvXG1KagjGog6yAB4j8IF4kjytqMOkjYBhLOzsPWGu0d0dYakM0PQmtURDuaqHg4ZiMPp4dEfxe2qz0qUVydh7sloCBTl3WHZaF+l1GuYM+mV3CIU/Dbynb2DPDYiX7Y0us1vCaW23o91quh145ez7TPEMKY7R4zsRYLUui4zOxCToi7sFU9SBhxDxrQtQrsWswybI3hl1lmu+CdLjMxNY1B0yk1nYYmvgSNQbNbanYtwIWm2QN/fC86Fvi7pb9bz8F0S3/XBlzm4LYBw1ZaUNytLnGg17ZeHV16F89PqzW2HT1Wiuv/wHiYr/T5JSOpIh7CoS7vB1LFQlXuRZwqQeF800SG0yRTC5hHUz0/qFe0YdVS44oJUaNCKdc4Tg4obE01MljGMCgOmpAU/vItKTQdkJpJ5TdyeuZhWK/lS8ah6Co1D9Q8rFOpCmr3+nDXmIinqxox4ynM/mQVrOtK8JLrCaS8niJ/5I1o0e51vLbohrboXEZrCoeEwUnDeeR6eZ/ln4uO3w4ull/CQDr38hHOozEt+jPKwjSAASshaslBv+kHLYDDHbzVdkSDcpQYgEfFaGoDvAPY7P/8whvn14xi+CMtgJBG8glKKNLDeyhgBkWOaeU1MRsM5awtA+LY6Ositoa/WQpIbUtBWJSCqFlKWSuWUuz79Oy/r8OdvBYbZ/yj/47qwP138/MvB82mbHapftLvO2OTPtD1wP6k8SvWQ/wbPV6xNvm9hsZk93sa2ANtDWyzs4Hab24g9/obuDdaHFWbXY5ZNRsdQ+31Ooaqtvt40tLoOw==",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "534261"
+    },
+    "B": {
+      "column": 5,
+      "digits": "315642"
+    }
+  },
+  "source": {
+    "booklet": "SM_202602_IB",
+    "date": "2026-02-27"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "windoku-6x6",
+  "name": "Windoku 6x6",
+  "variant": "Windoku",
+  "size": "6x6",
+  "variant_key": "windoku",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each marked 2x3 region contains each digit from 1 to 6.",
+  "tags": [
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/jc1-ab8-lqb",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVVtb9s2EP7uX0EQ6DeiMPX68i1Nk2FAmnZLhqAQjIC2lUSIJHqyvLoO0t/e50gqlmwPGDYMssV7jsfjwzvdcb1Z6ueNiPH4iZgKicefBuYfTenXP7dlVxUZuysbWsGibcQutqpeVYU423RPus3Y1adfhfhSqUXBFFuWj2XHHlpdM8k6zSJWNhgKtXhiRb3qvrNFUVVQsu6pYI9tuWRrDVl11sauV6tVodo1K7Zq0VXfmW7gHGuMSau/vfPO2UJXm7phqlkyb+szvemqsimWbK6379k77yN+F2Req/YZarJpi8dSN1jZdKps4H6/44Dxe/H58lI8qGpdTHJpojOdTXIuueAe/pLPfnAbQf7DqNPZ5GX3e/ayu8/y2avY/bEXk714k73wIOGZL3iQmiGc2sGiyKJImiF2g2cH3wyJRYlDAQY4voZjL+ZZzj9wEcADnwnuGwX4SsMYe8J9zv2BwliAfq8I4T3nwUBhLM72ToniyILo5TzcKxJjEQ0U4YFFapYMeKTG4m0JDiSzF7y/9seKBVctsn5/g++tg11PLTyawLJLs9gz71tEXux88/5o3lPzDs37ythcYBsZJEJSGjxQCFMhYxyD5BjZT5AJkhNUCZEnOfWEN0UWIGMUnkQqSB/FQkbIsZHhM3I+owOflF0jwyfF0MgeZOtTJrBPnX0K+9TZp2MOMnX2qQ/ZcUgDyIiph8PdmSOe44hRHIkoBjUZIY8GIIQWxCKivFmQiNjrQYJeQMe3QAJgDwvQKCi1FoQAvbcEXcXDsQnAEwD4WuADRD3wAMDeAqzx3aYwwYzzBk+YcQxgMgAIb0whfQMUawuwhoJqAKKdyDeATSnEFoBO3NNBQOI+IBAAem9xKhLPbQpP8OZikMgQwEUUWgAXkETSGrcpTDDjvMETZhwDmPQASQpMqqIsz/ExBqkIpwJfInVjfO85PhQi72OBSPAOZviAY2osk0nuR6aD2+c/yNTlbkxjY9e6rVWFbufwuW6boh3gounagqPx8bWu7teb9gEXAM9M2xRG12zqOZYMVZXWK+rSI2X52Oi2ODlFymL5eMp+rtvlgfdvqqpGivWfGwWSQ9WibBfVWNW15QibljLS1Kp7GinmqsO1uH4qV2NPCMqYQKfGFNWzOtit3p/5dcK3fMIXul5xJJXuZLpY0mx3Jna/2F7d30Bi9xtulk9ZfxHR9ZJzjhXU14ypB/FiL96ZeZLOXduPIF/b1htA/ArxsM/uvmT57lZw2vCDcUAir/VfIG0JEQblOY6V80Fg7Iyj53ak/nx2kjft5XjTERxvEi1vknreU8fbHYx427TeX/0PpNPZq03M9B9e8vZGHl5j/+5WGrbvYX94K/ytKz7dnqw/qE+UILQnS83pj6oN+qO6og2PSwvaE9UF7WGBQXVcY1AelRl0f1Np5PWw2IjVYb3RVkclR1sNqy6fTYz0Ew==",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "354126"
+    },
+    "B": {
+      "column": 3,
+      "digits": "534621"
+    }
+  },
+  "source": {
+    "booklet": "SM_202501_IB",
+    "date": "2025-02-14"
+  }
+}

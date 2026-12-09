@@ -1,0 +1,27 @@
+{
+  "slug": "quadruple-sudoku-9x9",
+  "name": "Quadruple Sudoku 9x9",
+  "variant": "Quadruple Sudoku",
+  "size": "9x9",
+  "variant_key": "quadruple",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. The four digits at the intersection of four cells must be present in those four cells.",
+  "tags": [
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/050-cu0-ogi",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVta9tIEP7uX7Es9NtStFq9WPqWps1xkObaS45SjAlre52ISlqfXq6OQvrb++xIwZLt4+Dg4JC1O3o0L8/MekZ1u7HfWiE99wtCgR1XkIR0+/OIbm+47rImNyn73OpN1e5yw27JnCX7hJm9LgCJi7Z5tFXKrj/+KsSnXK8N02yTPWQN21a2YJI1liUsK7EZvX5kptg1T2xt8hwgax4Ne6iyDastZN30Or293u2MrmoXat3kT8yWcA4bUqns9zf+JVvbvC1KpssNU3vFbNvkWWk2bGX3b9kb/z1+dwhBDmsG/y4gyJiqNusmsyWzW7a1bUWMala0dcNWhu0qU5uy6Sna2ox14CU3Gnoa+rp8Yk1WGMA1G5EechuHqt+Cjfjt6kpsdV6b2UJS/b3lbMElF9zHLfnyB+9Pif8gOFnOnrvf0+fuPl0sX0T3x0G8TZ+x3qTPXIU8XfB3XASCR3wpeOw74OIA+AEhKoxiLkLBwx6cO1CG82QEhgT6AfYDGMsejMaacUBgGI0158qBQRRPwJiiHxDleQ4Z6Siv9zYJoSR5U2o+1pQRacbxWNNPCIwmoCJQTcGAqiXVgTbKKKmYX1+LGQuuK/zJ7m/x9264kK9FhcHRC5hdkbFP6x0OR3SK1ve0erSGtF6TzgeE8f1E+AHS891BKOGHqJGTw1hQuZ0cS3Qk+Dh5jg5NkI+Tk0RQaSBjF8rvbbELFfS22IUKB1vlIxaqRrHQ5RGq7+TIQyzUnWIFiIWzp1hzoTyk6/x4PmL1ttiFUr0tdsTqbbEj1mAbzeF/4Bkhx3iIFbtYo7xcOUkGt3ioQ4w6jPnEA/8YuccD/xj84yFfjDElh3wl8pUDZ+k4j+ojB54SPGXvE/s0L/nqEzWUfS7YIbtccGhf6OguaQ2wvsxmC8xQN0HHV/T/Qtx0Geb2ja0KnWPKDM+XtipNNXrGxKsMx8Dhtc3v67baYp7zlMaVIKxsixVMxlBu7c4N3QmYPZS2MmdfOdBsHs7pr2y1OfL+Xef5BKj/bDVIjqF1Vq3zKdRU2eSZWnaCFLp5nAAr3eBzVz9mu6knFGVKoNFTivqbPopWHHJ+mfE9n/G1LXZ8tqDvqhvoSdpdiO4XN4YOk190nzHcP6bdjZvtC05TBxMDUw2DCuKHXt+H+IXeO+myB6UH+QZy2Ot+hXg8wbpP6aK7E9yFekcOnMgL+xfo9lTcM8iukNCCj0rSvxm+TENEN/kuiPHri2Pe0FIH3k7seTvpmPeQmOPdH+j99X9AOlmib92ReP/8WR1/Ff7dkD8zNUQXkU7sgs32Q6/Z6my7AT7TcUDPdtaAnzQX8JM2cgFPOwnomWYCetxPgE5bCuBJVwH7m8ZyXo97y7E6bi8X6qTDXKhxky2WPwE=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "819456273"
+    },
+    "B": {
+      "column": 5,
+      "digits": "785931624"
+    }
+  },
+  "source": {
+    "booklet": "SM_202301_IB",
+    "date": "2023-01-20"
+  }
+}

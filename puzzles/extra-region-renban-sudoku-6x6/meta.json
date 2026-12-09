@@ -1,0 +1,28 @@
+{
+  "slug": "extra-region-renban-sudoku-6x6",
+  "name": "Extra Region & Renban Sudoku 6x6",
+  "variant": "Extra Region & Renban Sudoku",
+  "size": "6x6",
+  "variant_key": "extraregionrenban",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each dotted cage contains each digit from 1 to 6. Each marked line contains a set of consecutive digits, not necessarily in order. Digits do not repeat within a line.",
+  "tags": [
+    "consecutive",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/154-ma3-hla",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVVhb9s2EP3uX0EQ6D4RgSVLoqRvaZoOA9qsazoUhWEEjM0kQmXRk+jWddD+9r4jqViysw/FMNiW7z0e7x5JHa/brsznrZD4zHIxFRE+s2niftmUvvSJ8PtQ2VqX7HJnW8Xe6/vKNOw3GM2tati1C8OyXQYHtd7UWpxv7YNpS/bm7R9CvKvVUjPFVtV9Zdlda9YsYtawjFUN/rRaPjC93thvbKnrGiSzD5rdt9WKdQa2st7Hz1ebjVZtx/ROLW39jZkGwTHHubTm64v4gi1NvV03TDUrFu9mzGxtXTV6xW7N7oy9iF9dunDGWnBLda8xobGqahD1kGgg9Kyfs1btZ8yhaIc5inXaMnNHTKeXW1t90T5GR2IaY1mjl7rrVFtBMLSadqXbM/bK+UCI82k1FmbZ18o+wEW5JGfiz9evxZ2qOz2Z00Hgt5jMecQFj/GL+OIH98fIfzi6WEwe9+/Lx/1NOV98F/u/D2Z+MK/LRzyvykeexryc8xlHZIomeJoTkQ2IggiE7gnpiHMuEgE/EPmMiPTgUUyJeHnwKDIioNh7IHfkFHyCAhcuFVy1OL2ba7w3Fn59lNMBTHvtJsfu+QErEvuZe75yz6l7pu75BgmSXNCiEKlIBSmBlSe9lc2EhH6yYpGRhaCXmBZhXkSLj6E5LUQkoYdsiWPII2/nqJkCW0h2EYt4igCw8S/iKPF8JkWUQYCzETMLMbOjmDLElIgpQ0wZw/Yxoxz+tCcuF/yL4F+MNURF8C9msIOGIoGdwsbiPrp9u8ASsxktGS7RlDaCAOZ6MAPADnmQAmAFHuBykMMRKXuQwe0JSACs1IN8ALCmTPZJHeiTSiR9Ci0TIaMngGj0onhQCBlj8QTgAregTUY0gq3wIMdImAN/jIQ8cBkAHImkY3gCdD4eIBodhAM4Fdmrhj9ArwBLkP0SYABgoz1IRN4vASxA2B2wAEE1WJHHQQFYkWc9iKcYCXlgAIQ8MOAW8sAfIAjN8ULnWUgKFqCfk0FB1ivIoMADvAyJeyWyco6amePkcF6JFK5wRFqAo9UjFEKjcPBNFyguSZfJZDLHuVPr8J//YNPNFprJlWnXqsYNF/CFaRvdDrBubKs5Ljvemfqm27Z3aDK8dFelcFyzXd9iypCqjdnQtToiq/vGtPrZISL16v45/1t3h48Gvqq6HhHdP1sFkUNqWbXLekzZthphd92NmLWyDyPiVln04+6h2owjYVPGAqwaS1Sf0YPGsQ9r/j7hOz7hS7PecBwqTiShZlKU+3Ox/933gL7riP1f6CZvy/0VNZM5dzc2blt3yacwL71/DPOjGyfrIjSSKewr32USmJ9gHt/++3flfP9BcEr10gUgk6/NF8j1UghD7C0WNOeDLfEjoSuGjNQ1zp3ifuBYN7xmB91ket1kHesOCyPd/kBv3vwPoovFd38k0S+19GFz/dVe6VvfsEeML4enot+FwjPts7UH+pnyA/tsmQX+pNLAn9QUJTwtK7DPVBbY4+ICdVpfIE9KDNy/VBlFPS40UnVca5TqpNwo1bDi5ouJs34C",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "261534"
+    },
+    "B": {
+      "row": 6,
+      "digits": "345612"
+    }
+  },
+  "source": {
+    "booklet": "SM_202504_IB",
+    "date": "2025-04-04"
+  }
+}

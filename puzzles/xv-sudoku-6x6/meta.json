@@ -1,0 +1,29 @@
+{
+  "slug": "xv-sudoku-6x6",
+  "name": "XV Sudoku 6x6",
+  "variant": "XV Sudoku",
+  "size": "6x6",
+  "variant_key": "xv",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Adjacent cells with digits summing to 5 are marked by V. Adjacent cells with digits summing to 10 are marked by X. All possible V and X are marked.",
+  "tags": [
+    "converse",
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/zf0-fkq-o5p",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVRbb6M4GH3nV1iW5s2quAQIvGU67WqlTnd22+10hKLKIW7CFnDWwDal6vz2OTZkEkhWe9OK4BwO3+UY+7hqlvKpYSGuic9s5uDyAtvc3U9fDu7brM5FTO7vyI3JIcE2IBdbXmxywWZNvZYqJlcff2TsU85TQThZZqusJo9KFsQhtSQByUr8CZ6uiSg29QtJRZ6DJPVakJXKlqSSwLzuYrp8vtkIrioitjyt8xciSxRHjglR8vmde05SmTdFSXi5JO7WI7Kp86wUS7KQ2zPyzv2A32z5G1SVtelZkees7htUpGqKIitXWqJPuBKk4OpJZ7+QuzPy9xIde5R5j0xMbiOrKlvkgtwZdfcHUWdQxX66vGSPPK+EleiPjHtuJdShjLq4HTr/Srslol8NHc2t1/aX+LV9iJP5G2t/3cPpHt7Erxiv41fqTmmc0PeUTRgN6JxRL9KET9FKl2fUdzThHRChJmb7lKmJQPNdRORpYrInPHuimS1l/vc2ps93BnIcI+rLTlTIKFdYv4cb7JwatXatkTB6gbRLk+ya8RaTZK1nxg9mtM3om/HKxFygjTOZMseHDhcy/Yg5od3hEB9aT0rjKXZ85HY4cplrY27A+Geug1lpPgiZE0CzwagZ9DWDUc2wrxmiZtjXDF3grqYzRXzUx0eIj/r4aKjB0d/XYA+41xBNgH1gTO6zmeK5GSdmDMzUQ736lpV4gfFxd/0HrLdib/ZrqQqeY0v2z+dSlUIdPMMhSlDsTlrJ/KFq1CNcQ2Ozt5nhyqZYIOWQyqXcaKcOyGxVSiVOvtKkWK5OxS+kWo6qP/M8HxDV7w3sN6DSTKX5kKpVNng2m3HAFLxeD4gFr3E4VutsM6yEjzIUUPOhRP7ER91woOzkvFnwj0VTWWyolWBvYmmm2v9R3M5Y+0Nnyt1BwdqfcQB8jNtr7f+EGkfBDSbIBbzYw8/mvUbnvbNt4GvgALYH/AI4dmf7KU7aW0Z1q/emgIa0kH9AcCdFP0PuAlNK6MFH6d70B1nfUbt6ZhTvXpzQ7e11a9jp1misu5+Y1t0t6cPV/yA6mr91i2L/o1P48PD7d2fZX5p+2xtPqpPeA33CfmBP2qznj5wG/shTuuGxrcCecBbYsblAHfsL5JHFwP2Jy3TVsdG0qrHXdKsju+lWh45L5pZB3wA=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "542163"
+    },
+    "B": {
+      "column": 4,
+      "digits": "561243"
+    }
+  },
+  "source": {
+    "booklet": "SM_202304_IB",
+    "date": "2023-03-24"
+  }
+}

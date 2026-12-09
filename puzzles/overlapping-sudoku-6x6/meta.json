@@ -1,0 +1,28 @@
+{
+  "slug": "overlapping-sudoku-6x6",
+  "name": "Overlapping Sudoku 6x6",
+  "variant": "Overlapping Sudoku",
+  "size": "6x6",
+  "variant_key": "overlapping",
+  "rules": "Two 6x6 Sudokus are overlapping. Separately, they each follow Classic Sudoku rules: Place a digit from 1 to 6 in each empty cell so that each digit appears exactly once in each row, column and 2X3 box.",
+  "tags": [
+    "irregular",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/j0s-66j-wh8",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVXvb9s2EP3uv4IgsG9EIUq0ZOtbmjXDgPTHlgxdYRgB7TCJUNr0JHlxHKR/ex9PtC3JDooVg2Dh9HS8ezz6PVX/rHVphIzESCQjEQmJS0k8qFjEStEvCtd1UVuTs4//mtLq1apY3rOr9a37umbpJmXvNnqxskacresHV+bs8v3vQlw/OnrZ5FUMzZg7rH/DrsxKl7o29umX+JzVD+aJGT1/YHfOWvfIzq2uqmK+61Ouraly9snquWGa3Rb3Rc3uSrdgktXoxIpls9wsVvUTmxtrWeVQVtcN3qxAc6PLipmNntf2ibklyu2Wlu7RU5k7u14smV7esvjvhM3c5g0THy8uxJ22lRlM/ECkiKaDCZdc8Bg/yaffeEVM+TeCx9PB8/bP/Hl7k0+mL2L71yEcHcKr/Bn3D/kzTxKeT3jKUdlXEzxJPTA8AIoAdNsBw5EHzrhQAgsBpMoDySEjo6JgswcyD6gDMJK9LiPKaNUYU0arxnjYqyEj6ttiJiUhbw/UZBz3GsmEkHadhCrvW2EykubzBfOhzQ4F1yVO6eYK/7Oai3jf6/gN1l3Q6pju1xi42CZ0/5XuEd2HdL+knHfoI0eZiCPsOcbJRlLEEqR8LIcijsdNHI+hDszWxyoR8RBD8/EQa7OwNsPaDFukGIryZ0Ex8jNQphgqy0L9DPUzHDHFKeJQE4qM/ah8nHhlhhyFnDRq4jTa10yiWCRR6DWCmqMdB/QaYYi0Fvkq8FTgqUIOKb+1LxV4khsEngo82xxU4Kmwd7WrD84qzEoClwGXyJe7faGODHUk6u/njL7+SCkGH+n54HA+0xGd013RPaWjy7ySBoNJ4v1rd41fiZsr/SnklZreBoJHfXDlQlvYQXg+d+XSlK1ns6xLw+EMvHL2plqXd3AznpOvCMKW68UMS9qQdW5li2U3r7hfutKcfOVBc3t/Kn/mytte9UdtbQdovgsdaF6Uc9uF6rLoPJP4OshC1w8dYKZrfESqh2LVrYShdAnUuktRf9W9bovDnl8GfMMHfO4WK44/gf+Geecd59szsf2tsZOdRYvtH7De9/nOqb3/TjjshhyAUuEosIF9+Jne++g8OFOE+EPj1ArhF4R9S9p+yifba8F9w7dUwId8ga9f8Dd6BuUZtjXhrcE0bwK90NE72dmPeCcH3j5sePuozztszPNujvXmsin0v5IeT1+ag5H/6SvYdvyf8+8fGsUmiM+VJ/UH+IQEgZ6UWsCP1Ab8SFe+4bG0gJ5QF9C+wAAdawzgkcyAvaI0X7UvNs+qrzff6khyvlVbdZPpgKLv",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "264153642"
+    },
+    "B": {
+      "row": 7,
+      "digits": "321456"
+    }
+  },
+  "source": {
+    "booklet": "SM_202604_IB",
+    "date": "2026-05-01"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "diagonal-counting-sudoku-9x9",
+  "name": "Diagonal Counting Sudoku 9x9",
+  "variant": "Diagonal Counting Sudoku",
+  "size": "9x9",
+  "variant_key": "diagonalcounting",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each outside clue indicates the number of distinct digits in the direction of the arrow.",
+  "tags": [
+    "diagonal",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/xc1-3r8-mej",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZdb9s2FH33rxj4zAdR1Pdb2jV76bp1yRAUghEojpoYlaNMttdCQfrbe+4lFZOyAmsDBgyy5eujw/vJS93t/rb9spdK0UdnMpCQZBQn/FUq5C+hAa7L9a6pi5/k2X5333YQpPzt/Fx+rpptvShpJa7lohRKSBHiq8Tye3/xvRSC8Kf+j+Kpvy7K5bPs/zyI2UG8KJ5w/1A8CR2KohQZFkqRiKUUOiUgcoBsDOQExAcgCsaAIiBxAFbqMGJmwHcA8B6AJgABDUASjQE26yxJWaljJWM/HEYWE6APQM7ROrHkY7N5MlqiAnbVrLEIGz4TMrJaVMC+5Q5HOZYsws443qmQjZsALMK5NnkyiGbrrj+mYk4ulSlI6nAiTp6r2VTAiVzF7I+pvOEknD9XT8rW3bhS9tnjHGnOmGN8tgj743HYuhtFxpn3OMeaOT9vnMybir7sX+xqxXv707C3S+ooc3F3YVHVde3X63p9d7+jhrF73iEyeZJI9mcRqSRziNw7s4hUilnEUTCvRs2Fm0PkHM8hms6IhycXOL2GJ0MtzAlnr0kdg/+nmUMAp5m8I20EL+xpJu3UeUzawfOYtLPnMZ2SnGDSTtRTmR6qdSIr6JFz7pSQ75d4Mche8/1nvgd8j/n+njnv0FNhEsgwReghXj1pLMMcG5jkPJA6MDh+pQ4Njl+ptcU18NjiMfDE4glwOrxJzoDnVn+iYQuBsq0MtlBGtqVhy+D4hS2D4xe2LI63rKaXCtsCnlg8AU7bgW0Bzwc9IXRaPCD92AgsR35cAYrJcgIZ5WI59f2h1wHLudTKxqUQl0IPkxyBH1l+BH5k+RH4bn7oLckyhoYYZWUZfrpxxdbPGH7Skc4y5Zn8RNGuuHRv+R7xPeGSpjQJLBYl7NuJ4uVK/18IJh0MNWLbNtfbffe5WtWi4FlIMvaw39zUnQc1bfvYrB983vruoe3qyUcE1rd3U/ybtrsdaf9aNY0HbP/aV52/eLXuVo0P7bq195/70UM21e7eA26qHSbB7f360ddUP+x8B3aV72L1pRpZ2xxifl6Ib2IhVu3mUSxwhgQyp6ExL/qPsv/FjEPDWCn7j5gafy36CxoazYBJxwGTQojvDuIVPyfprZ2pcOxgyDQyxE8QTWKu3xvk96LsL6UgO294NYli0/4NX40f9B+e3iCaUjj5ME/MXD2McHSmnb3urj64S6Jxl6QJdymK/9jdfPlsKhH8o4ndnXD+3Rl+8lD4Zrut7SYbDvBEzwGd7C2LH7UX8KNGIoPHvQR0op2AjjsK0HFTATzqK2CvtBZpHXcXeTVuMDJ11GNkym0zHFss/QA=",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "893146527"
+    },
+    "B": {
+      "column": 6,
+      "digits": "189265347"
+    }
+  },
+  "source": {
+    "booklet": "ISC2026IBv2",
+    "date": "2026-08-15"
+  }
+}

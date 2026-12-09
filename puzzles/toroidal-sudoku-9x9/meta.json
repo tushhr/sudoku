@@ -1,0 +1,27 @@
+{
+  "slug": "toroidal-sudoku-9x9",
+  "name": "Toroidal Sudoku 9x9",
+  "variant": "Toroidal Sudoku",
+  "size": "9x9",
+  "variant_key": "toroidal",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and outlined region. Some outlined regions wrap around the grid.",
+  "tags": [
+    "irregular"
+  ],
+  "short_link": "https://logicmastersindia.com/s/a8k-xje-jvy",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVbvi9tIEv3uv6JpyLcmqLv1098mk+RYSHK5nVmWYMygsZUZE9nyyvJl4iH52/OqWi23ZR/LLhwstuWqp66q19VVUu3+2JdtpXREX5sr/OMT65x/Jk/5F/Wf21VXV1Nx27TNalnW4ma/bL7sRfFUiDdP5XpbV+pq3z027VS8e/+LUh/rclGJUixXD6tOfG6btdCia0QhVhv8VeXiUVTrbfdNLKq6Bii6x0o8tKul2DWQy86tcfbldluV7U5UT+Wiq7+JZgPnsOElbfP1hbkWi6berzei3CxFs+/q1aZairZ6WDWbl+KFeY3vTbOuxvd24mtbbkXZNnsYeg4vsVr9++1b9bmsd9Vkpjk70Xwyk1oqafg3/yF3nAX5g+FiPnk+/Dp9PtxNZ/Pv6vDbUcyP4s30GdcP02dpMzmdyVdSxUqmcq5knBIA51rBHwG8IguAnADEGoCCgOIIJBEBeQBoAtIAMAQkAcA+Aqcp+whWpEwscJoysSBsxk6vjnvJ7GgvOfMI9pKzj4BYwWHjABibFBwlcFokI2I6GtvoKB5x1RFvJ4isI05B4Fhr9mxDhHMfetZsFRDWhrcQxjKchyCX2rBVyNkVQugnPrOKeRdhdHfSIcOzo9YJcw5jucMO15ydtk7ZT+g55cSH0VNmGHJOmeGQQxS55lL/5Es9U7Js0ax3N3hMdFjn6yY5uwGzt2xs+HqL1lEHy9fXfI34mvD1Ha95gzDGZMoY7NmAAwQo2K5TCmUoq6zEFgroOiVWhvLESgIbShErmVaGCDrFQPEOEngblCyCgpS5O3hsZsioUxJ4Q7G5OPCWoKqcApvY2xjYxN6GFIN0DdziwQbe6BHBigWdowLX1hONydvgAAmh42QlxTI6SafQfryDjFh7mww21HqsFCA6KDm2TV3qFHpJDKkC0dwnMUN6M59eikPF4ojSFryNhY31m4NrG/XLIEDpHUBQlnqPFbyZLLWdU2BjvY3OwmUplH4/rNieNQQo/X4gKOvTCwFKnxAIylJjsJLCxifR4kgCGxD1hcRK4oMmoOOrysYGyzxRlCUAr2CZL1iLowfgFdAxng4p1m/bYtu+XCAgjmeQgJsvMZsQneEOGCQDAywzfhm9/I1fpmEzMNCw0f7kCkq8r52CKsSfdo7TLnzt5Djt3NukVCHeBtyO5U+dlQ9Hj6LIfSVi5LCRL7GCimJQ4K3wOYjAmh71TsEx0vPasUaqNHvDQ+F3fjRc8zXma8qPjIzexZPJDGdOQ0/4Sf9ZCI0c/az1oWnXZY3Ro9evm3ZTtYFebbq2kphC5K6p73b79jNmMDnlGUYxttmv72ESQnXTbGkgOgFXD5umrS7eIrBaPlxaf9+0y5H3r2VdnwBu6jyBFqt2UZ9CXbs60fn1cIKsy+7xBLgvO0you8fV9tQTknJKoCtPKZZfylG09XHP3yfySU7kollv5WRmMQYmNOUV08OVOvzLjU1+HFSH/2DMez/1UyHNejMpleV3FC81EN/0Il5/qE9aQOh1P4JFkD+4N3QM8RPE8Uvz8HE6O9wqSRFfsQMS5br5L1g7RqSD8z32NZNBZtydnl8fkV62VxeJU6yeOO2hJ06i403SmHe/SeLtzvXu3f+BdDH/7k4m+ksjdziT/L0R40+fKU999zXtxQYEfKEHgV7stR4/azfgZ41FAc97C+iF9gI67jBA500G8KzPgP2PViOv424jVuOGo1BnPUehwrabzScs/QQ=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "249813567"
+    },
+    "B": {
+      "column": 7,
+      "digits": "675138294"
+    }
+  },
+  "source": {
+    "booklet": "SM_202401_IB",
+    "date": "2024-02-09"
+  }
+}

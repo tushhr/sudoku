@@ -1,0 +1,28 @@
+{
+  "slug": "disparity-sudoku-9x9",
+  "name": "Disparity Sudoku 9x9",
+  "variant": "Disparity Sudoku",
+  "size": "9x9",
+  "variant_key": "disparity",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and outlined region. Neighbouring cells in different regions must be of opposite parity, i.e. any two digits separated by a region border must have an odd sum.",
+  "tags": [
+    "irregular",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/c21-8sy-yq1",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVbBjts2EL3rKwqeeRBFSZR026TZXtK0qbcIAsEwZK+TNSJbW1luAhm7375vhpRF2Q6KFChQ2KKen4Yzj9TM0PvDffPlIFVIX51J3PGJVcZXlKV8hcyH8m7T1eviJ3lz6B6aFkDK325v5aeq3q+DkixwzYNSKCFFhEuJ+XM/ey6FkGoeHPs/imO/KMr5k+z/HGE2wllxxPiuOAqdiKIUr4SMpUjFHENIRAZP7BeEIgKhTgRPST0iJSIZCROfWRhDBKQORMZRPKc5R9EjoUJNjPEZduvFUeG5FBWylokfjh17jMqJyT1Gsxw/lubonkCl2bO3MSqOiLkZ907FrNCPFbNCX3PM0b29UAlHP2nGm1H8fj4O78dIUbVt83UxQz509JKH6MnFE8y75dkRj3d44bLXPP7MY8hjwuNbtnmDOFGEPCSXEVIqjoCxAYw1MJZFWBOPbSCcxDJKII5tCGcOI5cphwinsE+dnyQBxtKZz2VknI0JgfHy2QYajNNg1IhTsnEaDPScMOIap4FiGactg03mbDLYZM7GwCYbbKBnwOQzQ5owT7XosCEbp9mAz53mDPpPGHPzYS5i5W4fcqwld3MzI3Vo14g7sFtXjmZASc0YNsrtQ54D233DHdjaYB6w1Yx5wDYW5kkd2TXCFnjgU6kptQlH8Dlgjbja6UH/0drqATfiKAG2+jU61ojhJ3Z+YviJnR/kj3b5A27EFNflErgRkwaXV7gDO/0x4rocw11qziUk6QdO1dc8xjymnMKGOloQlJhHPdX/pP8vBh0bzVnsm3qxP7SfqtVaFNzTJXO7w3a5bidU3TSP9WY3tdt83jXt+uojItf3n6/ZL5v2/sz716quJ8T+r0PVTievNu2qnlJdu5n85v4zYbZV9zAhllWHE23/sHmcelrvuqmArppKrL5UZ9G245qfAvFNBGLVbB9FUGocizkdfnnRv5f9L7Z7D8ej7N/j9Pu16Gd0+NmDktofG0WAb0b4gZ8Teu2OgBD4ncOAHwHtxizeWub3ouzvpKA4r3g2QbFt/oZWq4N+Q+kSqymFtx/2if1/MJw41MNvvi9Xj3IJWrmErsilVfzHcvP5k30T4Q/98/BPuX93Zv1jU/jmqq1prxYc6Cs1B/ZqbTn+orzAXxQSBbysJbBXygnseUWBuiwqkBd1Be47pUVez6uLVJ0XGIW6qDEK5ZcZ2hajFw==",
+  "answer_key": {
+    "A": {
+      "row": 8,
+      "digits": "745981236"
+    },
+    "B": {
+      "column": 5,
+      "digits": "472369185"
+    }
+  },
+  "source": {
+    "booklet": "ISC2025IBv2",
+    "date": "2025-06-01"
+  }
+}

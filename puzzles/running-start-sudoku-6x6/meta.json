@@ -1,0 +1,28 @@
+{
+  "slug": "running-start-sudoku-6x6",
+  "name": "Running Start Sudoku 6x6",
+  "variant": "Running Start Sudoku",
+  "size": "6x6",
+  "variant_key": "runningstart",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and outlined region. Each number outside the grid indicates the length of the contiguous run of increasing digits that starts in the first cell from the clue.",
+  "tags": [
+    "neighbour",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/yeb-yls-v8i",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=rVVtb+I4EP7Or7AsrXSrtfZi54UQ6T5QSve613bpm3oFoSqAgXSTmHOclqbq/vYdO6QQoLt3q1OIGT9jP+MZ20+yfCK+5sSHx3GJRSg8juWal1kt82rUgucqUjEP0EWeplE6Q5cqlApdGgLkLT3UXYbJIuaknau5kAE6OT0mpBeHY45CNIlmkUJTKRJEkRLIQ1EKfzwczxFPFuoJjXkcA4jUnKOZjCYoE2CHqhxTzg8XCx7KDPFlOFbxExIpkMMcM0SKx3esg8YizpMUhekEsaWNRK7iKOUTNBLLj+gdO4RfVw9P82TEpfZn0YSvw0bpJBqHimcGink6U3MkpqY3FqmKZrnIMyTzVKNROpY8zHRBzBL1LFhzpouTVelMI5mpMkFTAUMV5/wj+XJ0RKZhnHHy+XZ+0hHtx8P23w++6vfpJys/tm7uj+4/XCR/HUe2pEdnfu+0dxqxWfvPzsG51/3g9fLsWvGH84Qe3F/3r6a9m1mLPXXP+k7R/2K5n/vT3x/a1380Bnpj4Rk2Bphighm8FA+/4fIA4G8Gbg0bz8VF8FzcBYPhCymu16a/Ni+DZ2jPgmfMmjgY4DYmDsEeHgJtSwPARA09wbalAYj2CjANHKynOK4G3PUI10xx1oBnpthroOlskfreVlhqGdYNEkoNSw0xY155ISdqMrutMmsSHEo4VXeXcJ4VjKvWv+uAaUdmMjPtFVSKFLZpD01rmdY17YkZ04UwtGkT6sM6GCzBdwltQVxtt5r66hnbXENGS5tRwmy7tG2bMF09M96BuZWteaAixvZqnLTlr2wf7JIf/iEWFF1zUp8wuopLddwVzqz6GhiUwdgM7NV6GKyHwdZo24ExLuC+BR0XHC44TMcDJg+YTMeBEGUHCnJjytIxrWNaz5SrqY9dozGwW+UZNg/k8qu2vgMr2ToTMgljuAurfkfIlMuNPk+V5BiuBc5EfJflcgpydmfkBwflxd301LBSYGpQLMRCq9EehspVA6NZKiTf69Ign8zeotKuPVQjISdba3oM47ieyz95CElvQuNIjuM6pGRU65sLUUOSUM1rwChU8AXJ5tGizgRFri8AxLPO/TXcipasy/HSwEvcwGORLDAcEsL0Dj8XraBok+JTqQuV3pHiHHTsNCi6WsYGuLzTSR6rCD4bAqKuMLijZqI+pXI2+o1ZDkFV814TdX824MZwMbA6K3GywD4D2wP1A/MWzG19KXrBoLgiWBMcGAJt4kQ8QLplKroPyY6gIAO8UVJig2Ml56uAWpbaJuHK8S/TBqoqQW2WqWhrOxWwdYY6lfKM3J38/3m0hi/lJtP/9HnaFPRf1OdXHdN7HJpNrl76Xh+rStre8ldq95a/EsC9/p9q4nKlS0L+QJrWzm14j0AB+gON2vDuw9+Qow3vNr6jPXqxu/ID6B4FAnRbhADa1SEAd6QIsDfUSLNuC5Je1bYm6VA7sqRDbSrTYNgw1nc=",
+  "answer_key": {
+    "A": {
+      "column": 1,
+      "digits": "513246"
+    },
+    "B": {
+      "column": 6,
+      "digits": "154362"
+    }
+  },
+  "source": {
+    "booklet": "SM_202602_IB",
+    "date": "2026-02-27"
+  }
+}

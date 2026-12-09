@@ -1,0 +1,28 @@
+{
+  "slug": "first-seen-odd-even-sudoku-9x9",
+  "name": "First Seen Odd/Even Sudoku 9x9",
+  "variant": "First Seen Odd/Even Sudoku",
+  "size": "9x9",
+  "variant_key": "firstseenoddeven",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Clues adjacent to a row or column give the first odd (if the clue is odd) or first even (if the clue is even) digit in that row or column from the direction of the clue.",
+  "tags": [
+    "outside",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/bza-qwr-lzl",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZdb9s2FH3Xrxj4zAfxQ59vadfspevWJkNRCEagOGpjVI4y2V4LBelv77mXlE1JLoYNGDDIpo6P7hcPdUnv/jzUfSOVoY/JZSwVrsRo/ipr+Rv763qzb5vyJ3lx2N93PYCUv11eyo91u2uiSku+VlEllJBC46vE6ttw9a0SQqpV9DS8K5+Gm7JaPcvhjxPMT/CqfML4pnwSVomyEi+EtFKkYiVFkhBhEWkkUiKSgMiIMAGRE4FCjkQxs0hjItKA4LRFQOhZ2tTM0mbsEsTImYAGR4LrCNIWTAQuKrbEXJymq+L5fFXMXi4ulMWguDgXxzPsFaRSmm0CEZRm4UIvzZHzgDHzaSsz1w5vxkkJ52XZJlBPLRZJOcldHOflJHZenmEvV4/zylj1QFOVBTbOK+fIrmbPsFc4iyKwYUbH81dAx/wehYxiJgsYzToHqmqnahhZs1cwdx3q7BlWLPQyXE8Y2fD7NLFhxcLIZqoPmkhxK30YWymTou777svNFVp3T/04vnXJ4gn8Ltlb83iN3pSD4fFnHmMeEx5fs80r5DE2lYbaQ0vgAhiSEE5pb8G0GMOGloVwYaUpICTjBNjb5zEwxGMe9kecAUNCxjkwxGN7Iy0tI/PFEeMOjMkzVsCQjbEGHmvIpFWQYbSnpSasrLQkPGPYGG9jE2mtqxN3YG9vEN+62sAFOAd2deIubeJrM4if+PgJ8h4x4iS+zgR1Jq5O3IHHGhAzdbqxfepzpagt974pbHJvkyOO1wqcTFgHLNp7XrqXPFoeU17SjDbjKKoyHAGzq/h/MThscK6IXdfe7A79x3rdiJKPI8ncw2F72/QTqu26x3bzMLXbfHro+ubsIyKbu0/n7G+7/m4W/UvdthPCHbATar3p1+2U2vebyW/uxwmzrff3E+K23uMw3t1vHqeRmof9tIB9PS2x/lzPsm1Pc36OxFcRiXW3fRRRZXDmF3RuF+XwVg6/uB1mPNnl8BYH96/lcEXntjvjaTtgIw346gTf83NCL/02FQO/8RjwA6AT5ua1Y34vq+FaCsrzgr0Jim33F2p1ddBvVHqL2VQi0MM92R3uus+HcVekPe3ix+WaU7kEXbmEzpRLs/iPyy1Wz24l4n/0pync9f/dHv63m8JX321df7bhQJ/pObBne8vzi/YCv2gkSrjsJbBn2gnsvKNALZsK5KKvwP2gtSjqvLuoqnmDUapFj1GqsM2wbTH6Dg==",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "951487632"
+    },
+    "B": {
+      "column": 4,
+      "digits": "924613785"
+    }
+  },
+  "source": {
+    "booklet": "ISC2023_IB_v2",
+    "date": "2023-05-28"
+  }
+}

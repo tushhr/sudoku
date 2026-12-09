@@ -1,0 +1,28 @@
+{
+  "slug": "product-sudoku-9x9",
+  "name": "Product Sudoku 9x9",
+  "variant": "Product Sudoku",
+  "size": "9x9",
+  "variant_key": "productareas",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. For each shaded 2x2 area, the two-digit number formed in the bottom row is the product of the two digits in the top row.",
+  "tags": [
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/hjy-gf8-08i",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVbfb9s2EH73XzHwmQ8iKVE/3tKu2UvXtUuGohAMQ0ncxqgdZbK9FgrSv73f3dEwabnYMGDAYIt3/sS77+6kO3q7v+s/77XJ6OsqDYlPbiq+bOX5yhjP9PVqt142P+mL/e6+H6Bo/dvlpf7YrbfLWUs7cM1nrTJKK4vLqPm38epbq5Q289nT+HvzNC6adv6sxz+OanVUr5onlReqcVrlnkVhRTgRNQufiZAtvmRRil0pYFmJEINKRC12tfisxacxYm+MmBgru4w1It1BiplxeZBCaIqwvwj7fLjv6T6SeoOkyKZVL5TOEa+aIxNsblWBwnCZgDJQRQDoWlVGAPuITEoEzsU+ABX78EegngDsoz4CJkP0rbo4RmYy1CUxMhlbRUQmQ5VP/HAwLkIMit6qPEIsI7Fnx1yxn5yRmCvHc0kKYfKJn4LZYz8FW8Xs9PIkEXph/6q0xwOREnM1YsRP9tBrlyBlhid9gjB7jLgUwXthmiesHw5vR6lVNwz9l8UVmmtHHXN4OsXkDuwu2dryeo3u0aPj9WdeM14LXl/znlfgsbbWlgps0Z+505bKRnpRalviXSG9NGh6JER6VWhbo2yk17V2RmwhtbNiC6ldLraQ2hXB1llwoVTMhUFCTUu6z8CFhJkrBxcKw1yVdhneefKTWXCJLaR2TmwhwSW2kOAKth7Dyoc4PXIsA1dJXFFepfiHhB7qUKIOcTw0R1hH7jRMWEf81G0cD2IwIV+DfE2I2VDMUX1MiNMgTiM+IdO8aPSwjhrS+GEddaDWsXho7/nRveQ159XzIy1pXM5mbV7wwI4//v+F4DjA5Ffbfr3Y7oeP3e1SNXxgaMYe9pub5ZBA675/XK8e0n2rTw/9sDx7i8Dl3adz+2/64e7E+5duvU6A7Z/7bkiNb1fD7TqFdsMq+c39mCCbbnefADfdDsfl9n71mHpaPuzSAHZdGmL3uTth2xxzfp5hhszUbb95VLPW4cyt6WStm/GdHn+RyXk4e/X4Dkfrr814RSernMI0DniThfrqqL7n+6S9DOM3g/4m6FA/QJXCLF4L8rZpx2utiOcFW5OqNv1fiFXioN+I9AbZtCqqh9yRPx+HaU8z7eLH4bpjuKRKuKSdCZey+I/DrefP8iSyf/i3Rv4HxFP/383wvx0KX0O39cPZhgN8pueAnu2tgE/aC/ikkYhw2ktAz7QT0NOOAjRtKoCTvgL2g9Yir6fdRVGdNhhRTXqMqOI2w9hi7Ts=",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "826179345"
+    },
+    "B": {
+      "column": 4,
+      "digits": "379518246"
+    }
+  },
+  "source": {
+    "booklet": "ISC2026IBv2",
+    "date": "2026-08-15"
+  }
+}

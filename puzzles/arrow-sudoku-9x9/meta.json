@@ -1,0 +1,28 @@
+{
+  "slug": "arrow-sudoku-9x9",
+  "name": "Arrow Sudoku 9x9",
+  "variant": "Arrow Sudoku",
+  "size": "9x9",
+  "variant_key": "arrow",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. The digit in each circled cell is the sum of digits along the path of its arrow. Digits can repeat within an arrow shape.",
+  "tags": [
+    "line",
+    "math"
+  ],
+  "short_link": "https://logicmastersindia.com/s/5ig-8nj-uqs",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVbb9tGE33Xr1gskLeFzV2ueAOKwnGSokCSurWL4AMhGLRES0RIrkpSsSLD+e05O1yb1CUtCvThgyRyeLhz5uyOZqbdLMznjZCeiIX2hCckPhqW9jwR+AH9etwTN0VX5gm7aBrzwK7Jk8XbmL3dZtW6zMXFpluZJmHvP/wqVl23bpPz89Isi3mVtV3etEW9KLKzuanOy+JLfv7z3NRd3nY/XX9QnlKeFldlNs9ZxhbFsujYfWMqJllnWMyKGrc8m69YXq27r2yelyVA1q1ytmyKBWsN7Kzr1/T+2XqdZ03L8m0278qvzNQghw8twRZeqUs2N+WmqllWL5i/9ZnZdGVR5wt2Z7Zn7JV6g+8NQvSEz77zopmXWNSLaElEu6mYue8XtiwrTb0kfJ11K/uCUHtwZ+xNv2ae1azJIbFjD0W3AjkAWsLaVbbOz8Rv796J+6xs80nqUjCbpFxywRV+ks++8T5//BvB8WzyuPsjedzdJunsSez+HMxoMK+TR1w/Jo/c93mS8oCD2bIJ7ocW8AdABxbQAzBVFpiOgMgCF1xoASYLxBaIhhUBRRm5BBRlRBoeRgmJdCQsItKRsJhIwwGQnmeR14MQ6WmL4KiGNRRopE3K6QGxlBQKp/mCqKNYPsUar/GJOR4hmpjHXpqYX/QgCZJS8T+kgo5xKjjl//YaZdRh3cu+jt/A7x15K7reILdi5ydp6k+FjkQA3zSWIvZEOO3NMBSBdqhCxYe9Lb2pkDLCg9ShkL4WUskZyN4QpUfXKV3fU6i3kKs8KZQ9O4X/opwKpbA3a6tYKI3zsrb2hZoi19aehkKFsrdD+EbON4Jv7HzjWPiy98Vd+Mr5ojEoifOhWJFQPv6D1vYVYuHcKVYgVICTsnbgIRZyT7HgGznfKBK+1/vijli9L+7CtxklHvhqp1NDp3axtI012pd2/Br8NtNkYy9jPdrpx7Eq7TQgNcr+D0gPOCPHGYEzcpyR1Tw6n8hxRuCMHGcEztG+lC0QsnH+sdsLcq9iuxck7ROl7pKumq4BpTS0PWEySX3b9/c/wf8XYlufmzkfTVNlJVqge740TZ03o+e87pqcoxvy1pS37aa5x1zhCfVSQVi9qe7gMoZKY9a2+e+BxbI2TX7ylQXzxfLU+jvTLA7YH7Ky3APavzYZRI6hfq7sQV1T7D1TF9hDKgyYPeAu6zCm21Wx3mfCoewL6LJ9idnn7CBaNez5acK3fMIxvNd8kuKfiwTRvImT3YXY/dL3w+fBJHa/Y+B8SHZXdt6knHoZ+gctUjDfDuYnem+tS9dUPdgf+wGAhoX+mB71xd1Vku58wW2o10RgTV6ZLxDcS7HPkHuHLaV8dCj9Gzc4XUTbTi9I8fOLE7r9Qbc1e93WOtTtNmZ19ym9fT+IvvmvRMezpz4p3r+a+uOx86Mh8vfd/x/bydYVnmlO1h7gE+UH9GSZOfyo0oAf1ZQNeFxWQE9UFtDD4gJ0XF8Aj0oM2A+qzLIeFppVdVhrNtRRudlQ44pLZxOyvgM=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "831952674"
+    },
+    "B": {
+      "row": 6,
+      "digits": "975238461"
+    }
+  },
+  "source": {
+    "booklet": "SM_202403_IB",
+    "date": "2024-04-05"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "max-ascending-sudoku-9x9",
+  "name": "Max Ascending Sudoku 9x9",
+  "variant": "Max Ascending Sudoku",
+  "size": "9x9",
+  "variant_key": "maxascending",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each clue adjacent to a row or column gives the exact length of the longest contiguous run of increasing digits within that row or that column, counting from the direction of the clue.",
+  "tags": [
+    "consecutive",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/kkp-hty-vbc",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zZVdT+s4EIbv+yuOfO2LOI7zdQcs7A3LHrasEIqqKi0FKtKGTdMFpYLfzjtj9zQfRas90kqrtM7bJ2PPeJyZbrb35fNWKkUfHUtPQsnAhPxVyucvUQ/XzbIuFuk3ebKtn8oKQsrfLy7kQ15sFqOMZuKajDKhhBQ+vkpMPprxRyYE8V3zR7prpmk2eZfNnwcZH+Q43WG8SndCa5FmwmCiFKGYSKEDAqdCBnsQEYgOFoHqTQnYogViBohsD5TnE9FtwjZJiygmJwfPSg9mWVdtEvadq9gMSNIh2LriBNxRAmi/kRR5VZWv0zESXlMW9/FgRu8J5l3wbJ/HG2RUNprHX3j0eDQ8XrLNOfz4oSf9CKH5OLPISD/xrE48qT3LcZfatxx3qbXjGtw4bsBDx0Pw2PEYPHHrhxq+Yucrhi+cMvvS8GU57vBlOe7w5TheT20cN+Ch4yF47HgMnuzX8bGm4x6tj4SyDrr78kKnQ2iklnXUjcfDQbFOpFZuXwr7UnjlSAewD5x9APvA2Qewb+fHOHuDajN4iVgjzva+jIvTIE7j4jSUZ4oTh3bLR3fGY8BjyEcaUQmNRhn8u1L8cUX/L4IWgW4gNmUx3Wyrh3y+ECk3EclsvV3NFlUHFWX5UizXXbvl47qsFkcfEVzcPx6zn5XVfW/117woOmDz1zavupPny2pedFFdLTu/uR47ZJXXTx0wy2u00M3T8qW70mJddwOo826I+XPe87Y67Pl9JN7ESMzL1YsYZRqdOqFum6TNtWx+RYdp9WPZXKPd/pY2Y+q2tjNTO2AjH/L8IG/5OakzC5UHfeU05B2kTcz00pLvadbcSEF+Tnk2SbEq/0asNg76jUhn2E0mWvmwT+wfkrPlnnbydbj6EC5JGy6pI+HSLv7jcJPJuz0J71/91bW7/s/18H9sCm+u2srqaMEBH6k50KO15figvMAHhUQOh7UEeqScQPsVBTQsKsBBXYF9UVq0ar+6KKp+gZGrQY2Rq3aZoW2x+gQ=",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "123456789"
+    },
+    "B": {
+      "column": 2,
+      "digits": "841926573"
+    }
+  },
+  "source": {
+    "booklet": "ISC2023_IB_v2",
+    "date": "2023-05-28"
+  }
+}

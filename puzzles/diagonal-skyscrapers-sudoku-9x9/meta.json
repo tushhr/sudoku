@@ -1,0 +1,29 @@
+{
+  "slug": "diagonal-skyscrapers-sudoku-9x9",
+  "name": "Diagonal Skyscrapers Sudoku 9x9",
+  "variant": "Diagonal Skyscrapers Sudoku",
+  "size": "9x9",
+  "variant_key": "diagonalskyscrapers",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each digit inside the grid represents the height of a skyscraper in that cell. Each number outside the grid indicates the number of skyscrapers that can be seen in the direction pointed by its arrow. Skyscrapers hide shorter ones and those of the same height.",
+  "tags": [
+    "diagonal",
+    "hybrid",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/wuw-a01-0bu",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVfvb9s2EP3uv4Ig0G9EYOqXLX1L03QY0HbdkqEoDCNgbCYWKkueJK+Og/Zv792Rrk9y2mgDBgy25fPT6d27I3kmm+2y+rRVWuM7nKqxAktFcUIfrQP6IDqG13XeFjYTr3JzX5WmEFefHppFbTa2bsQVMYl0l4rLnVlvCivU+bZdVXUm3rz9Van3hVlYYcQyv89bcVdXa6FFW4lU5CV8WbNYCbvetA9iYYsCQNGurLiv86VoKrBN63zc82azsQbC2p1ZtMWDqEogh2fIpa4+vwguxKIqtutSmHIpwl0oqm1b5KVdittqd/YieHV5ZMvLJl/aY8Dabmrb2LJtCFvZ/H7ViuoO5Dffc3YSQRbqPRNEV27Xt3AHQnUJ83KZL0xrHd/B646x4R3kMqW4taKxtjyUYJnXdtHmVSk2FZQKE3gQOUgzNSR61hmFFUZtoOgt8pcQD7OHUWgshkO6xqwPGZ2p316/VnemaOxohgMPr/loJrVUMoCPlvOv0k0R+ZXgdD563P+RPe5vstn8i9r/eTSnR/Mqe4Tru+xRhqHMZvKlVJGSiZwrGcYIAJM+AAkCEO07MEEgZMC075H2PKJxjzTSvUciIj0/6oj7UZIIgYQAyBsAUjphAD3iSB1AOqZHYEI6IgYEPR0TxuEA4kiPj0yJI2YACXNKHdAXNu2Tpv2wKRWZkab0CJOeUpGZDj0mElZUPe7H0WNSz3i1psozcdA/evq1pknByqQ1pcRKqzXF4tED4nFPeYRNHfdUwJ7yCOXFhlWH/eJoN+N4LDfDOI+bYrw+EY0LzzSiLHgsN+14rPgki5h4eDXiEx43W3n0mBTy3BNSyIZU8wnrYk2p8mzWaz67PMLGwiNU547PKXN/keopqyEg0BA0tYWPh7YwUZI62M0V9ivww6WNcmb4X8NegDtHalreEVX2HBE/dUTxgxwxp0GOmOogR6zAEEeaXIMccXUNcsRpNqSONEPjJ0aCptyQUNTjBjkyRref+IEmmpNDxNM0HBKaGuKQ0K7rDaF03XAQJ/WyQZzU4wZxUhcbxMnn9c85aS4M4qQuNoiTetAgT+pNwzzZ/HjGk3WJZzxZm3jGc3hGrFE848k6xU88oXu+ph4a0PUadltqH9L1FV3HdI3p+oZ8LqHbBslYBRMoRQDbukmsghT6DdrpWIVjh8O3CgOHw7cKscGiHQIeezwGHLdFaCeA414F7SngqedPQogFiVOsKcSCYaVYIcRyOHxDLIfDN8TyOBxAwtjjMeCJxxPAcXpQLMBxs0I8AXB6fIz8MDHIjrp5jWFwyU7AhuEje9LVg1sZslMVap+XhrxwQ4N2BP6R94/AP/L+Efjz+sTeP4bzFC4TskEnzwv/8skGnfhnTzbWGXXCoH2gobuga0TXhIZ0gtvr0WgG8f1u/ftr8v9C8BThT4TvqnptCjhN+N8XVV3amv2GY1ZtJRwsZFMVN822voODoszoWKIIc+clmbX11iNFVW3wMNdxy+/LqrZP3kLQLu+f8r+t6iWSsxufTVF0gOavrQGNHFrk9aLoQm2dd37T6u0ga9OuOsCtaeFI3azyTZcJatIV0JquRPPJ9KKtjzl/GcmdHMlFtd7I0SzEEz2e29Jsf672v7hd2eGAp/a/w8HtbbZ/h+e2maSOBM2DnAIwL4/mB7qP1oXf2kGTgnMebVYjMD+C2d9J7N9ns/21khjqJRGgKdfV3yDXScHfIPYWEppJVhJ3xx9AfURsguek+HDjoDs96g6PutF0utHq6/aJoW43oDdv/gPR6fyLGxL9j07PfMv871r/s71k51ddVT+58AA+rL0u+uQi8/jJOgP8ZEVhwNNFBegT6wrQ/tIC6HR1AXiywAD7wRpD1v4yQ1X9lYahThYbhuLrbTYfkfUN",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "281473956"
+    },
+    "B": {
+      "column": 1,
+      "digits": "234619578"
+    }
+  },
+  "source": {
+    "booklet": "SM_202602_IB",
+    "date": "2026-02-27"
+  }
+}

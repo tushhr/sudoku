@@ -1,0 +1,28 @@
+{
+  "slug": "nine-pins-sudoku-9x9",
+  "name": "Nine Pins Sudoku 9x9",
+  "variant": "Nine Pins Sudoku",
+  "size": "9x9",
+  "variant_key": "ninepins",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each digit from 1 to 9 must form a diagonal triplet (three of same digit along a diagonal line) at least once.",
+  "tags": [
+    "diagonal",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/8vi-2ly-pad",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZRj5tGEH7nV1T7vA/sLrDA2yXN9SVNm/qqKEKWhX1Ozjpsrhg3Edblt983s7gs4KhqpUqVze74g53vm2Fn1sfTff14kiqkr0klZnwilfKl04SvkPFQ3u3aapv/IG9O7UPdwJDyl9tb+amsjtugoCdwLYNCKCGFxqXE8lu3+FYIIdUyOHe/5edulRfLZ9n9PpjpYC7yM8Z3+VmYROSFeCVkJEUillJEMQHwrNgvAH4iHYBYExB5gCEg9oCMADMAiSUgGwDLPm4GWsu0nlPLtJ5Tm06EWWZB/BcgZcBjydRkScZKvVhUGE3WqHAar1Ks3nOjFDN5apVmKt+PYSTxEQ7a92yY3fdjOA9e6lTEmq2HxNOwVMwKfT8xZ8tLn0pmkSbM9Zce7AjF++LjZV9YKcqmqb+sFtiHLW2u/s3FsxtYdsuLNY932GeyMzz+yGPIY8zjW37mDWi0zqSmCDV2cmSkpkjIjq3UFnGSbRXKA1rJTmOpM2Sf7CyTRrm1mKXRbi1maSK3FrM0cb/WaHAhLuZCySWhs5MQXMgOc0XgQu6YK5UmRLjkJ9TgcmsxS2PcWszgcmsxg6tfm6Csk15nghhtz2WJy4uL0sk2tNk+DxZ58PVQbbCN2Kks2IZ+28dLPUX18SrEq3rNijR7+VG9TgWdyvnEPI6L9jrbyKFysWCGTbHgpX3gV/eax4jHhF+ppcYSBEUUc2vzP8n/C0HjRI8Ux7paHU/Np3KzFTm3VsnY4bRfb5sRVNX1U7U7jJ/bfT7UzfbqLQK395+vPb+um/uJ9y9lVY2A4x+nshkv3uyaTTWG2mY3+s31OEL2ZfswAtZli4Pl+LB7GnvaHtqxgLYcSywfywnbfoj5ORBfRSA29f5JBIXB6ZTRGZTl3XvZ/eQa1eWUkt17HEI/592CziB3XlE74Ic0zDeD+YHvk/W673Yh7He9DfMjTJeY1VuH/JoX3Z0UxPOKV5Mp9vWf0Op00G8oXSOaQnj5cHfcMX1prtTTbr4v1wxyyXRyyboil6L4j+Vmy2f3JsJ/9AfAb/r/rof/bVP42ldb3VwtOMBXag7o1drq8Vl5AZ8VEhHOawnolXICOq0oQPOiAjirK2DfKS3yOq0uUjUtMKKa1RhR+WWGtsXWCw==",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "694571283"
+    },
+    "B": {
+      "column": 6,
+      "digits": "921685437"
+    }
+  },
+  "source": {
+    "booklet": "ISC2023_IB_v2",
+    "date": "2023-05-28"
+  }
+}

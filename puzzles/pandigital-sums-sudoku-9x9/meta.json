@@ -1,0 +1,27 @@
+{
+  "slug": "pandigital-sums-sudoku-9x9",
+  "name": "Pandigital Sums Sudoku 9x9",
+  "variant": "Pandigital Sums Sudoku",
+  "size": "9x9",
+  "variant_key": "pandigitalsums",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Some rows and columns represent arithmetic equations with 3-digit numbers. Numbers are read left to right or top to bottom.",
+  "tags": [
+    "math"
+  ],
+  "short_link": "https://logicmastersindia.com/s/z7y-4yh-uwf",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVbBjts2EL3rKwpey4NISqIkoIdNms0lTZt6iyAQDEPedbJG5NVWlptAxubb82ZIR5TsoGiBAoUtcvzE4XtDcobeH+7ajwepYvqaXKLHJ1E5PzrP+IkZj+XNtm825Q/y6tDftx0MKX+9vpbv62a/iSoagWcZVUIJKTQeJZZfhsWXSgipltFx+L08DquyWj7J4Y/RzEdzUR7Rvi6PwlhRVuKZkIkUmVhKkSQEXI1AWhCQYGomAqoIyAPAEJAFQEaAGQHLk6YBwCOg/xuQE2ADYE6bz4GCdRQBwDoCWhUzL5ZoRObEKp4zK8VM4Tx6TqU0jwliVobHhPMYZg/nMcwe6nHLHY5JeOZwHrcDoVc2X8/Ecuw/Cpl5JFUpIT+NSGYYCcZkhmP/NgZnQvHJeHc6GVaKuuvaT6sFTmJPx8ufkPTsBdyu2Vlze4OTJgfD7c/cxtym3L7iMS9Ao3UhdQL1Gmc5MVKn4CU7tVJbrCnZViFBoJ7sPJW6wIqQXRTSKOeLXhrtfNFLkzhf9NKk3tdocGEPmAtJl8XOzmJwISzmSsCFdWGuXJpYu3liDS7ni14a43zRg8v5ogeX982Q2JnXmSFG67kscQVxWTc/eth+HSzWIdRjvX6L2Cl12IZ+6+OlqqJ8vArxKq9ZkeZgfZTXqaCTzgfb6TQudZoTa6hcLOhhUyzYtLe8dc+5TbjNeEstlZYoqpKUi1v4yf5fCEonqqTYt81qf+je17cbUXJxlYw9HHbrTTeBmrZ9bLYP03HbDw9tt7n4isDN3YdL49dtdzeb/VPdNBNg/+eh7qbOt9vutplCfbed/OZ8nCC7ur+fAOu6x9Wyv98+TmfaPPRTAX09lVh/rGdsuzHmp0h8FpG4bXePIqoM7qeCbqGiHN7I4aUrt6d7Sg5vcA39Ug4LuoXcjUXlgAdpmC9G8y2/J+u5r9kx7NfehvkOpluY1SuH/FZWw40UxPOMvckUu/YvaHU66DeUrhFNJYL1cG/cRX26IqimXX1frhnlkunkknVBLkXxH8stlk9uJ+J/9BcgLPr/rob/bVH47LOt7S4mHOALOQf0Ym55/Cy9gJ8lEhGe5xLQC+kEdJ5RgM6TCuBZXgH7TmrRrPPsIlXzBCOqsxwjqjDNULbY+go=",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "219348567"
+    },
+    "B": {
+      "column": 7,
+      "digits": "524369178"
+    }
+  },
+  "source": {
+    "booklet": "ISC2025IBv2",
+    "date": "2025-06-01"
+  }
+}

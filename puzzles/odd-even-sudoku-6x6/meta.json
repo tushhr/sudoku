@@ -1,0 +1,27 @@
+{
+  "slug": "odd-even-sudoku-6x6",
+  "name": "Odd Even Sudoku 6x6",
+  "variant": "Odd Even Sudoku",
+  "size": "6x6",
+  "variant_key": "oddeven",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Cells with shaded squares contain even digits. Cells with shaded circles contain odd digits.",
+  "tags": [
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/hzz-fds-r6q",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVXbbts4FHz3VxAE+kYU1sWypbfUTRYLpGm3yaIoBCNgLCYWKoleSW5cBem3dw7J1JasRbEXyKJHo8NzITlHzS7TX3ZijiucianwcAXR1Nz2R5eH+yZvC5Ww91nGzr+qil2bmSzaR0ztZbktlDjbtRtdJ+zy3e9CfCjkWjHJsvwhb9l9rUvmsVaziOUV/pRcb5gqt+03tlZFAZK1G8Ue6jxjjQaWrbWx8+V2q2TdUKh1W3xjuoJzzDEmtX585S/ZWhe7smKyypi/D5jetUVeqYzd6f1r9sp/i98SoRr2mLcb1mxkhpfNXztZqwaTq1aSQ6rNxGxes1PzdV6viyNzjeVw1nAv3l9ciHtZNGqS0prhXk1S7nHBfdweX33ndsX5d0PHq8lT9zF56m6TdPUsuj8PcHGA18kTxqvkifsxT1L+hotQ8IivBA8iIkKOUORe8NAjAq5/Esbi7DAlmhIRHSwiM+XIx9wQsyPCJyI4EPHQIjZRUKQlkK5nkv78kvRccFljo26vcURa2FHyc7wIBLd7cHtp2ZDyA2uX+idLAWYjTkLnZGBOMU9cz6iOEzYaZecujT67GGeDsRwWszE2dtEGrLM99ovluzCL6JvxBodBdIEZ35pxasaZGS+NzTmW2wsXwpuhfh9bMYuFR5UQnuNALrBxhBcQOmVCOPaFP0UFwPgXvhdaPpoLL1o4DJ+R8xkNfNJxMRg+6aQY7ANbn94C9rGzj2FPh8fgfg5e7OzjANjlEIfAWBsfxX0yJS7NGJoxMqXPSSWTSRpEpn3Z6z9gkuz1rr5H/4JoXZ+70nUpi8PzUteVqo+eVdXWikPPvNHFbePmJ6YbYF/BVbvyDlOOqULrLTWpHpk/VLpWo6+IVNnDmP2drrOB90dZFD3Cnq4eZY9hj2rrvPdsJNdjStluesSdbPF1aDb5tu8Ji9JPoJX9FOUXOYhWHmp+nvA9n/C1Lrd8kuKUYpMW1DHjpDsT3W+20b20VtH9gZb5LnnpsNQ3U27kBXUYUx/w/AA/mfeElq5nToGvbHcMAT8DDhtO9yFJuxvBKeAb44AgL/VXpG0TomckfYfCUn60NPaNS89FJJWf/Srv4JA3QZs3oWHerjDKu9df/t+k49Wz3ZrpP/p6HX8U/l1v+2UT2Dv56XpUgaBHRAh2VGyOP9Eb+BNlUcBTcYEd0RfYocRAnaoM5InQwP2N1sjrUG6U1VBxFOpEdBTqWHfpamLQDw==",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "digits": "152634"
+    },
+    "B": {
+      "column": 5,
+      "digits": "532146"
+    }
+  },
+  "source": {
+    "booklet": "SM_202603_IB",
+    "date": "2026-03-27"
+  }
+}

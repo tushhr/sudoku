@@ -1,0 +1,19 @@
+{
+  "slug": "outside-or-skyscrapers-sudoku-9x9",
+  "name": "Outside or Skyscrapers Sudoku 9x9",
+  "variant": "Outside or Skyscrapers Sudoku",
+  "size": "9x9",
+  "variant_key": "outsideorskyscrapers",
+  "rules": "Classic sudoku rules apply. Each digit outside the grid is either a Skyscraper clue or Outside clue (or both!).",
+  "tags": [
+    "hybrid",
+    "outside",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/3sn-7dm-y21",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=3VXLTutIEN3nK6563Qt3+/XYMVyYDZd5MULIipATDEQ4MeM4A3IE386p6nbSdoKYWcxmlLh16ri662Gf8vqvTdGUUin6+4n0JJAMwogvpTRfnv1dLdqqzL7Jk037WDcAUv5yfi7vi2pdTnLrNZ3kwhdSaL6m72K9uaufNuI9F0pIhfvb7vds291m+fRNdn/uYbKHf2RbrJfZVvi+yPhAJbF/KoUfjIjAIyJ2CDUmYiKQUE+ETDgekR55ROwR7ImYPZwtCUcJ90SaEkE1WkJ5zDguSoXERA6jD5iAK3ZyUSHHTl2G00scxlTgRjcluLtiZlyfhGO5GSbcXpdJub9uPimXvmPwpBQ/rxtez3nVeHY6wnvkwVnjsaV6h3UYS9iG97T0lfUJwIeR8Yk8+KA5jH3gxOBYS029TzwYSSx1ig1k+Aq7dW/4OJZeBDYiGHFvxHBLrJsOE5yMJhgjhYH62YggiP5oTQek6J4xAhh4tMYIURY6lHgo+gpvr+x8Xr/z6vEa8nrBjTmjxqABCG2bkQDjOMapROG7BiAJixWwaRjlgobsGoN0LA6A+4aFwNRIBLzmsKe8BrxGnE5MUptMcnSKRD/+hf9fFiMKU0is6+p2vWnui3kpMh5ikrnVZjkrG5G1zcYyVV0/V4vV0G3xsKqb8ugtIsu7h2P+s7q5o8OdGy9FVQ0IM5UH1HzRzKsh1TaLgV00Tf0yYJZF+zggZkWLCb5+XDwPTypX7TCBthimWDwVo2jLfc1vE/Eq+Mp9+nrQhE+z7kR2P5tJ3X8LZPcbRvyPrP8k0JzPBcYIi4MnkwY8M7sSD/iaHYg9taOL2EuLAW8ATXNuLwzza5Z3V1JQuJ94N0GxrP9GvryN7Xm9nKGiXDg9MXdscn0I6OXkq6x9m7WFJmlCR5KmWv7rpL3pm3ko3r/62H42yP/5ZPty3Lxa3dXNUemB7tU3ZI/KzPIHSgN/oCkKeCgrsEeUBXYsLlCH+gJ5IDFwn6iMTh0LjbIaa41CHciNQrmKy6eTDw==&a=RZJbqkMxCEXn0m8/4vMxltL5T+NGd+BCYWPVlZVwvt8f/f8+fA7Zh24y+WZRT/Ih3mSqTSHdVMyzkWwG5aToS0NfAn1JcKTAlwZfD3j6+FovGxx7XsbYN8GeGfbMwbOgmHRF7fZqx7wH5r3A9QY33v2C4Rn16kadzy8Z8yngp4KfBl46vDP2PKsdN9zSzzadd9ZlV6/pkK/oAK/nnHc15/jQrcJQ4Y4B9DUc2BUcyvUb5tUbWBb+7K0KvZKFlS6sbNcL71Kxng2XRq/h0njSzqX0fBDztfz+AA==",
+  "source": {
+    "booklet": "M202501S_IB",
+    "date": "2025-01-01"
+  }
+}

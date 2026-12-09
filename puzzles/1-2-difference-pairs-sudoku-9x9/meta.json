@@ -1,0 +1,28 @@
+{
+  "slug": "1-2-difference-pairs-sudoku-9x9",
+  "name": "1-2 Difference Pairs Sudoku 9x9",
+  "variant": "1-2 Difference Pairs Sudoku",
+  "size": "9x9",
+  "variant_key": "12differencepairs",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and outlined region. Adjacent cells marked by a circle contain digits that differ by 1 or by 2. All possible circles are not necessarily marked.",
+  "tags": [
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/nai-i2v-rz3",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZbc9o4FH7nV2g006dqW8u3CzN9ICTpbKdhk0262ZZhMgqI4MRY1DYpdab97T1HNsEGuXuZfdgBpMMn6TsX6UgnX8/Uw5pxC7+ux6CHjxt5+meHvv5ZGrfYVVwksk/4LzYZqjSX03URP0pyLuIsJ5eaikSbiJxsxHKVSDZYFwuV9cn7s18ZO0/EVBJBZvFdXJB5ppaEk0KRiMQpdFJMF0QuV8VXMpVJAiApFpLcZfGM5ApkUVRzqvVitZICtMqNmBbJV6JSIIc1ekqmvrywh2SqkvUyJSKdEbUukjiVM5LJu1ilr8gL+xi+g9k9GJUWWmVOliJ7gDm3X8HMaZxNEwkcaSGAV2vNKzNm8XwuM5zGidK9/YoMwOaVyvP4FlfpxTkRmSSpKkgqpzLPRRaDpZWSV+y301M2F0ku2buP90fHD4MvJ4M/X3ufHOfDaP7y/vjiw/3s+g9+YcWvM2uUhOnZ+fFR8vJt+elsMXiUJ9I/z9V0kUgxE+Wn63ebJD0N7xZzPny3GIZzkVr55/Aqejy6ePOmN8btg9+kN6acMmrDj9PJd1odAPpdw9Gk91T+3n8qb/rjyTdWftiJ4U687D9BO+o/USeg/TE9osxl1KcTaCwEgIlregAcBIIG4CMQ7YDAQwDseQYiBMIdEGlSpwHYe6Tc0khjCrc0rdtEwj1FnLuIDHbmc67n+I05tlbuNRCHHyBaV3OVq5mb2l0dquYcTzM/ewEh5TqwH7eBDRgVGRzlm0tIooIy+9lmzzDiusgXMlqdvZvLyy2O9ppwtNqAe6jBhHfNx/0y4GGHPWEHT4gnw4RjLA5xz8a9MuFmezy9SybcrNdz8UyZcDzSh7jvdOHmePqO2U6/Yx993+yvrxPIgIfmfffDDr2ReX7QYX/QEc+g41wFnimecN5P9am3dXsFNwwrHd0e69bSrafb93rOCeSHbUfMxo2w4SpzHWZ7cEhQ9gJmB+AIygGHxwuMQTmExywCx1GOIubwai30zLGrtdAzB5MFZZczBw88znds0AWHROuCBxEvOZR9C3RBcLQuF3TBBmldIXPwQkIeywZd1VromeNUa6EHXdVa6EFXvdYPgb+20wcfg1pXgLoafgUVP/Qg13EIIA5Ne/BgaBl8D2r7A7A/qP2FF9/htb8c/OW1zRxtbsQHrxwtg5284oS+7RffckIM8RLVMsSBoy+wadd664a6dXXr6y0N8Enp9cZQemDh0fz4/y8EX866xBmpbCkSeEHr/0OVpTJr/IeKIpMUHlOaq+QmX2dzqDJudKlC+9Wb3xxpYel6eQtkTShRaoXVi4FhO9QC47tUZdI4hKCc3XVR4ZCB6lZlsz2bvogkafvyeQ3VTguqMr0FFVnc+q+fsRayFMWiBdyKAqrOfBGv2kwQ5LYBhWibKB6g4Gpz78LxrUc3tEenarmivTFkDu7wUxn1ywEr31ZFzLZKYuUFVD9n/XKExc+YwpMNF9pynRQxlJgKtNYY3FB6Idx3cE09i9d6HKVhXR1ZII+qesAF8SOI+w96ed4fl1eMovojTYAiXapHcKEyD/+DA7fg5Jg2wsQcGKgLu1ohXrQD7cR24G+6AlRbV1CsXEFp35XaV3SlvuHfV0T/pR/R5Fu1cfwfFarN2urfvTh/eYVt6mRX2U/yfTe4DxuyHtCfJH5j1IR35HhjdB8/SGg09jCnATWkNaD7mQ3QYXIDeJDfgHWkOLLuZzlatZ/oqOog11FVM93Hk56WfgA=",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "digits": "784625139"
+    },
+    "B": {
+      "column": 7,
+      "digits": "248571639"
+    }
+  },
+  "source": {
+    "booklet": "SM_202601_IB",
+    "date": "2026-01-31"
+  }
+}

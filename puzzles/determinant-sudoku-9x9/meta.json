@@ -1,0 +1,18 @@
+{
+  "slug": "determinant-sudoku-9x9",
+  "name": "Determinant Sudoku 9x9",
+  "variant": "Determinant Sudoku",
+  "size": "9x9",
+  "variant_key": "determinant",
+  "rules": "Classic sudoku rules apply. The determinants of 2x2 matrices are given in the center of four cells, where the determinant of a 2x2 matrix ix a*d – b*c, where a is top left, b is top right, c is bottom left, d is bottom right.",
+  "tags": [
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/a18-iz8-sfi",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=vVZdb6NGFH33r1jN80SCAYaPtzTd7EuSbrqpoghZFnZIYgWbLMZNhJX89px7ZxzAsK22qlaY8fVhOOfMx73jzfa2fNzKGJcXSUe6uLzI4Tvy6ePY62pZF3nySR5v64eyQiDlH6ensq62+SS1naaTVLhCCoXbFdM3YejFG8Munu+aP5NdM0vS6ats/mrDqA2/JTu0F8lOBL5IzJtMJ4VWBMQdICIAcnsg5FeiFoj4Fa8DaALCFogZ8DsAk+oWcF2HkKCDmD6+UdYEKccbQIqpXWPHQuEAMqMyehaJD5GYHZiRW4TljszIAGHOXJ65G8yc8YcHm+/brMpn50KqD49DmH2OwOR1CLPfEZhMD2F2PgKPOIH5Ux6C4vYK+0E2Hre/c+twG3B7xn0+02AjLd0Y6ooWJpbKhUHE+JZKBSZWgVQeJoVi7HQVuCYOXKk0Ng3F2pcqxJgpDkPJ1imOkQ80c8Qfgd+x/A74Xcvvgl9ZfgV+3/L74Kd9zFrg15Zfgz+y/Mg1ng/W8qCF5WAe8m9x5SG2PAo83XHR8nGsEVt+Bf6uH2XmB9+YB6vrQdezPjXNgx2Xhq62uhq63fnRVldDV1tdDd3uuCgrOYYu7QqOoRuSLhbtmpfuhFufW81LGlIBmExSeKQ61F5h71dw8PTXIkdxJI/w5XqodihoYlMWs822ussWuUjusmKTY1cDW29X87zqQUVZPhXLdb/f8n5dVvnoIwLz2/ux/vOyuj1gf86KogeY3OpBi2W1KPpQXS17v7OqKp97yCqrH3rAPKtxGGwelk99pnxd9w3UWd9i9pgdqK3aMb9OxIvgO/XoKOLjIk6aS9l8MefA/mCRzSXOi/Nkf77QoZEKVEKuC6bco8qgOrTxNfeg6MQeGQ7iC1tnEd4g7BWp5muSNoEUpPcbv02hWJV/w7HxQ78X5WqOMaWiMyvmiXVnzzCH6tvxP/pGN8/atqFxTRG5NjTGNWLySK7Nos7ODBG5vvo/XZt1cX7q7O6eRv+trP9rnXixuVdWo+kHeJ+B9B/lAxxNNIsPcg34IKtIb5hYQEdyC+hhegEaZhjAQZIB+0GeEethqpGrw2wjqUHCkVQ359Lp5B0=&a=LZHJEUMhDEN7ydkH8LbUkkn/bQQkTm/mW34C/vf72WvJfORwi4H5WJJgv/lIXe4tDaps0MRBFwWH1MW8bs5V6VWjT537GuzRlACLftNHY86cc3t5S3qt2GfvnDbscfZrE4OpLSzbhutUXPVpuBun4BYe//U9vfP0rlhwQ8QdMmfSEw1esHijwQfqCHyMRDJ4tWAkBupcUOeGJQvq5GPXgqX4a4qHKD548R2aN2qesw1Fzat0QNYFSzfWxwhGJjCbQt/cf/f7/QE=",
+  "source": {
+    "booklet": "Happy_New_Year_2024_Sudoku_Contest_IB_v1.5",
+    "date": "2024-01-01"
+  }
+}

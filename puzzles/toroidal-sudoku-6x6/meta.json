@@ -1,0 +1,27 @@
+{
+  "slug": "toroidal-sudoku-6x6",
+  "name": "Toroidal Sudoku 6x6",
+  "variant": "Toroidal Sudoku",
+  "size": "6x6",
+  "variant_key": "toroidal",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and outlined region. Some outlined regions wrap around the grid.",
+  "tags": [
+    "irregular"
+  ],
+  "short_link": "https://logicmastersindia.com/s/zsr-lv8-q8v",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVVbb+M2E333ryAI7BuxEHW9vGWzSVEgm26bFB8WhhEwtmILK4kuLTdZBdnfvocUKUu2i6L9UNimZw7ncjjUjHZ/7IUqWIJPkDKPcXwCLzS/2NNf97kv26rIyb1UslyJitztV/LrnsQvMbl6EfW2KtjFvt1IlZObTz8z9rkSy4IIsirXZUuelKwJJ60kMSkb/BViuSFFvW2/kWVRVQBJuynIWpUrspOQRdvb9P5iuy2E2pHiRSzb6huRDYLDx5go+fzOvyRLWe3rhohmReS+rcqmWBFVrEvZvCfv/I/43sm6ON7bkWcltkQouYej4/Ae1uyX62v2JKpdMZtzUxtvMZtTThn1zW/xne5MFeh3A2eL2Wv3W/7aPeTzxRvrfj+I6UG8y1+x3uav1I9oPqcfKAsZjemC0SDTACJxhhVA6GkA2QaAayA4ANEJ4GsgPABxoIHoAGQm6IVLCzLcUPriKCWMCoWiPtzhOls4OqfoZANu18bZN+s9jsi6wKwfzeqZNTLrjbG5QhoeRoxHMc19TSqKGY8Tq8QJ40lqlSRlPEVRjJJmzPdAQysQmM9x9kHxBoVjB0UYFM8qPDtSeOaUdKLgqlMbjScZFJuUx6CTODqaaOyIhjhC5I4QYSdyOxF84sEH0RIXLRnn0WaRMwvHijZLnBkacqrEQ4CxEuM8sTtPNFZiHwHwRPShAzAI3bFD1ADX31cnQqns/UBARd3hsrFZigDZEAChUxdaVzQdao2dzO1kAUJbHwhQbDQIyDMkhRkfzAYfPED/M4/RpVlDs8bm8Up0f81m8wB3MXz+D1k3u51yt1LVokLTW/1SqqZQI71oWlVQ9D/dyepht1dPmH40N9ODGazZ149wGUOVlFs9iiZguW6kKs5uabBYrc/ZP0q1Oor+LKpqAvSzfgItS7WsplCryoluGn6C1KLdTIBH0eLdsNuU22kkFGVKoBVTiuKrOMpWH878NqMvdEaXst5SXCoGcKTna5Z3F6z7qZ+TbhCz7lcM2E95d6vn65xSFph5Y4x8iFdWxCjD86MNNHppp60H+RZyjJkI8QvE4wHYfc7n3T2jOtcHE0CLtJZ/gm/PRetg+4gTzemoJv2OfVPYjHpwXhjKbsMR17kscX0GS1yLPW8tHfO2h9S8+xt9uPkPSGeLt/5OvH/0mhu/X/7d6+Jve/7F9p1UZ1sP8JnuA3q2yyx+0mjAT1pKJzztKqBnGgvocW8BOm0vgCcdBuwvmkxHPe4zzeq41XSqk27TqcYNN1/MjPQD",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "digits": "521346"
+    },
+    "B": {
+      "column": 1,
+      "digits": "621345"
+    }
+  },
+  "source": {
+    "booklet": "SM_202401_IB",
+    "date": "2024-02-09"
+  }
+}

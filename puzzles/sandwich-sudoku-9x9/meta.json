@@ -1,0 +1,28 @@
+{
+  "slug": "sandwich-sudoku-9x9",
+  "name": "Sandwich Sudoku 9x9",
+  "variant": "Sandwich Sudoku",
+  "size": "9x9",
+  "variant_key": "sandwich",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each number outside the grid is the sum of digits between 1 and 9 in the corresponding row or column.",
+  "tags": [
+    "math",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/99h-pmu-qbv",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zZVvT/s2EMef91VMfuwHcRzn3zNgsCeMjZUJoaiq0lKgIm34pelAqeC1872zS522aNqkSVMa5/rJ+e7s811W6/v6eS2Vop9OZSAhycjEfCsV8k00wHUzb6tZ/pM8WbdPdQNByt8uLuRDWa1mg4Jm4hoNCqGEFCFuJUYf3fCjEIL4pvsj33TjvBi9y+7PnZjuxGG+wXiVb4TWIi9EhIlSxGIkhY4IaJj9IoZI6oGYgPInJUTC2CMpEeOBjO16JAr27EaK7WYeYbu+pzgkkuxAwioeyFhDebFkNl4G2CoMwf4kFfIsb5IKeQU2GDsLmwJyImS01bHrVta0RYaVvFWp2G6OR1Le9NOtIaRCcULukBDrBapl09Sv4yFOQEtp3U7TB28w8YKnhzzeIMWy0zz+zGPAo+HxknXO4SiMAxkmyG2IQ5QYGWbIB8lZIHVgOZ5Sh5bjKTWdBZI1uHHcgMeOx+Cp4yl45uzHGr6woewrhS8shX1p+LIcT/iyHE/4chz1oo3jBjx2PAanLWFf4NnWTgibjgdkHyea5ai/rgDHguUYMnLEctKPJ8CpZTmTWrl1KawLKWc5gn7k9CPoR04/gr6/P8bpG5Q/nRCWEae/LuPiNIjTuDgN7TPFiaTdcurOeIx4jDmlCdX0YFDAv+sNX1fy/yLoWWhPYlVX49W6eSinM5FzV5PMluvFZNb0UFXXL9V82debPy7rZnb0FcHZ/eMx/Und3O9Zfy2rqgdWP9Zl0588nTfTqo/aZt77z/XYI4uyfeqBSdmip6+e5i99S7Nl2w+gLfshls/lnrfFbs3vA/EmBmJaL17EAJ0hkBm1/yzvrmX3i+152w+E7K7R/3/NuyG1f/upoHbASiHE8514y+9JOnONM4B85WSIdxDtxowvLfk9L7obKcjPKc8mUSzqvxCrjYP+I9IJVlMIbz/sG/uF3PZp6mkn34erd+GSaMMl6Ui4tIr/ONxs9G4zEfyjb6/f9v9dD//bpvDmqq1ujhYc8JGaAz1aW44flBf4QSGRw8NaAj1STqD7FQV0WFSAB3UF9k1pkdX96qKo9guMXB3UGLnyywxti6VP",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "digits": "423859617"
+    },
+    "B": {
+      "column": 1,
+      "digits": "783514926"
+    }
+  },
+  "source": {
+    "booklet": "ISC2026IBv2",
+    "date": "2026-08-15"
+  }
+}

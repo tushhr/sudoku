@@ -1,0 +1,28 @@
+{
+  "slug": "ratio-sudoku-9x9",
+  "name": "Ratio Sudoku 9x9",
+  "variant": "Ratio Sudoku",
+  "size": "9x9",
+  "variant_key": "ratio",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each clue between two cells gives the ratio of the digits in those cells.",
+  "tags": [
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/6rj-52w-yxn",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVVhb9s2EP2uXzHwMwGLpCRK+pZ2zb503bpkKArBCGTHbYzKVibLbaEg/e19d5Qh0nIxbMCAwRb59MTjvTvyyMPxvv10lCqmv8klevwSlfOj84yfmPlY3m77ZlP+JK+O/UPbAUj52/W1/FA3h01U0Qg8y6gSSkih8Six/DbcfKuEkGoZPQ1/lE/DXVktn+Xw5wTzCd6UT2jflE/CaFFW4oWQiRSZWGKuOCbmamISY4nRCyNkeuKSlLh0UXhclhOnQq5wttbjLHuwi3ziUsWcCTnluNTnWG+6yDzOsBbl60sTM+MyM3KJz7Gt9n1khuMwvuYsYX25H1tmOS9JwOU8TvlxZDnnwAR+i8zlwLO18TwOG7OWIPfW5T4cl7CWIC82nWuxKefPWw/sA8W74f1pN1gp6q5rv9zdYPf1tKVOuwIWZ19gd83WmttbbC85GG5/5jbmNuX2NY95BT9aF1LTEmls4MRInUI+4dRKbbHshK1CVSBUwnkqdYE0Ei4KaZSzRS+NdrbopUmcLXpp0tHWaPhCutkXKi1DKISzGL6S0VcCX0g1+8qliZEImifW8OVs0UtjnC16+HK26OFrtM1QzbTlGSNG2uo8P/ny4rJufvTAYx4s8uDrsaN+i9jtqN9CP2071gMNVCKMES+VBmPS7OVHjToVdCo3J/owLnWaEzlULhb0wBQLFu0dL91LbhNuM15SS+dJFFVJyiea/8v+XwzOSxyN4tA2d4dj96Feb0TJJ6pkbn/crTZdQDVt+9hs9+G47cd9220ufiJyc//x0vhV292fzf6lbpqAOPx1rLvQeL3t1k1I9d02eOd6DJhd3T8ExKrucZ8cHraP4UybfR8K6OtQYv2pPvO2m2J+jsRXEYl1u3sUUWVwKRV09RTl8FYOv9C5M11OcniLu+fXcrihq8ddU3Qc8CAN+GqC7/g7oZeOVDHwmxEDvgd0ibl77Zjfy2q4lYL8vGBrgmLXfoZWp4PeoXSFaCrh5cN9cbfzOJbPtKsfyzWTXIJOLqELcimK/1husXx2KxH/o3vfP/X/3Rn+t4fC17Ha2u5iwYG+UHNgL9bWyM/KC/yskMjhvJbAXignsOcVBWpeVCBndQXuB6VFs55XF6k6LzByNasxcuWXGY4tRt8B",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "863214597"
+    },
+    "B": {
+      "column": 2,
+      "digits": "138567249"
+    }
+  },
+  "source": {
+    "booklet": "ISC2026IBv2",
+    "date": "2026-08-15"
+  }
+}

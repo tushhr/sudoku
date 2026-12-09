@@ -1,0 +1,29 @@
+{
+  "slug": "rossini-sudoku-6x6",
+  "name": "Rossini Sudoku 6x6",
+  "variant": "Rossini Sudoku",
+  "size": "6x6",
+  "variant_key": "rossini",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each arrow outside the grid indicates that the digits in the first three cells in the corresponding direction are in ascending order in the direction of the arrow. All such arrows are marked.",
+  "tags": [
+    "converse",
+    "neighbour",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/wvj-lca-iq8",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=rVVtb+I4EP7Or7As7ae19mIHQhLpPlBK97rXsvRNvYJQlQYDaZOYc5KWpur+9p1x4CCU9l50MpjJM56XZ/BMsmKiHgrmwrJdZjEOy24K8xWWZ76IWrAuozyWPjlXWRalEbkwpsRZOqS3DJJFLFmnyOdK++Tk9JixQRyEkgRkEs2inEy1SggnuSIOiVL4kUE4JzJZ5M8klHEMIMnnksx0NCGZAjnIqzOVfbBYyEBnRC6DMI+fiUrBOdiYI1o9fRJdEqq4SFISpBMiljZRRR5HqZyQO7X88kkcwqeHpwMN51GbRRO5CRqlkygMcplVsRE3obN1atNIZ4hrKU3KfylCpbXMFgocpDMw0jLMIwWJaJNikIWyUik9kXpttTmnpgYweX0hHShGVqzzzIyXJNAPcoIk2PejIzYN4kyybzfzk67qPB12/nh08+GQf7WKY+v6/uj+83ny+3Fka37Udweng9NIzDq/dQ/OnN5nZ1BkV7l8PEv4wf3V8HI6uJ554rnXHzbL4Xer9W04/eWxc/VrY4RXAda4MaKcMirgy+n4B62uDP1hYG/ceCnP/Zfy1h+NX1l5tRHdjXjhv8De91+o06b+iDYpeEZvjLabCHQoazLqIOC5CBysAbDjxvoGrAVatxk1lbm9AC9gILw9oM33gC0LQAhcB9Fnawd0xJ6TJtXNSbjpeaVwnT0uDI99pzlHP7u5cd4C1K6hwPoSCshK2+yHZrfM3jL7ialMDyrD2zbjLrgQ4MptMe4BLZS9NvawkU0/CygMyoIzYduVbNtMNFe2XhNs1zL6AW5Gdmo+OdIzsgty5R9+IRbUGH1ylwm+issx7goXVj0HAZU2MswbscpHQD4CiiSA3LWh2DV70+yOod7Gm9VojGyvuqZmQV7/VcZrvppofaWTIIbrvnruKp1KvfUs01xLCjefZiq+zQo9hUl3ayYT9ave3NbUsLRI7sDZNhQrtcBBtcfDWlUDo1mqtNyrQlBOZu+5QtUeV3dmLtUUT0Ec17n8WcAgqkFhpMO4DuU6qj2by1xDkiCf14C7IIfXSjaPFnVPUOR6AnlQTzF4CHaiJZtyvDbokjZoqJIFhUvC4I2Gk8rzyw4rv8KA2RpprDyDUXXql32cVCNaNWRSxHkEbxQFUVcY9JsxFCD2NuK10aPUrUBugdwH2TFT7BxD3MDj7igoB/6ovGQU9QfGCYo0UY9Ao0oRn4HEHRAd0a1SAR3gXE3iVVAcFx1DZK1Y04HUPqIDrtZ0UKzooLRLB/lu0an+/9uT/5+LN36t/kDrX71dtt8V/3x2/u2QWa4aXekPen2j3IX3dDygHzT9lnYf/k5/b2l38TfNjMm+7WdA97Q0oLtdDdDbxgbwTW8D9k57o9fdDsesdpscQ73pcwy13eqjccNIPwE=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "214365"
+    },
+    "B": {
+      "row": 6,
+      "digits": "425613"
+    }
+  },
+  "source": {
+    "booklet": "SM_202604_IB",
+    "date": "2026-05-01"
+  }
+}

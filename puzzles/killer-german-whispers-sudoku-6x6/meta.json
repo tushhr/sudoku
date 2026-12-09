@@ -1,0 +1,29 @@
+{
+  "slug": "killer-german-whispers-sudoku-6x6",
+  "name": "Killer & German Whispers Sudoku 6x6",
+  "variant": "Killer & German Whispers Sudoku",
+  "size": "6x6",
+  "variant_key": "killergermanwhispers",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. The number at the top-left corner of each cage is the sum of digits inside the cage. Digits do not repeat within a cage. Adjacent digits along a line have a difference of at least 3.",
+  "tags": [
+    "line",
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/2cc-l97-07s",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=rVZrb9u4Ev3uX0EQ6H4pb1dP6gHsB+fVbZukaZsgtxGMQLFlW6lk+kpy4jpof3sPX/EjabFdXNiW5wyHZ2ZIDkftYiS+LFjEOAsd5jAXn8BxmA/k8UT9tN5h52VXFSl5V1ZV0ZA/yOuiqfMZuZyW7bxoWvJJcRG+5ORwmdfzqmD9RTcVTUqOT94wdlblw4LkZFROyo6MG1ETl3SCcFLO8Ffkwykp6nn3lQyLqoKSdNOCTJpyRFoBOe+0jZ6fz+dFDq/FMh921VciZiDHHGXSiPsX3j4ZimpRz0g+GxFv6ROx6KpyVozIjVi+euEd4HsOD7NFfYOEQC/9dWL+n6oYd5jczKAWY005zCfgb5VNu6ilXgXSwmlbjjARA9LoFTnQ+pEgM9GRpkCgHbkvuynCy7WN9t4f3WJJZp1lyisxm8BERkmm+Z1erfG4aAqZHVyCqCrytiO+pGDvj47YOK/agr39PD3eF/37g/5/7+Lu6sp97SzeOJe3R7cvP9bv3pR+4x6dxmcnZyelN+n/vb/3gR++5GeL9qIr7j7U7t7txdX5+OxyknhfD0+vgtXVeyd8ezX+865/8VcvM2dg0MuoSxn18HPp4DvV54d+V+pk0HtYfUwfVtdpNvjGVhdrMV6Ln9IHPE/TB+oFNM1on7KAUU4HjEaJVOxZBcxcmIWxsiMuXISwChOuMdeYRwY7BsexxIlEoPhsPYWM5g1OxvUnnMmOMtd6fDqAaUcqTE89zxE5W/nqeaCejnqG6nkMB4HDQo+mYAo9xrXkRyyIlBRELIQjSJHLYj0aeSz2IYH+EASux5nrw9zDymKmGyAJKQcxc+VkKYcJcyNHyxE2JHa1HKNsE9Aq+xBzsSBKBqcMQck7nIHhDMAZGk4UvRsaTg57buw57Lmxx4WwFUNk7JGZG5kYkJsbITkPyV2qFdxHitgnxiNQuo7aNADEpgEuILkVGsQs8uBBgwQALiSAFgA+NHAB4EQDbw2w/4wnlkCC2FLHCUYMG0xY5Bs2aAEsmw82H0dGAx8gtCBYA5xLFsZY6jV4HAkBTKZhLHffhAN7jJi0YQJgYoMAMxNOiHDCxESAyQAmapgAmEAhAFinScC4b8NJQgC7vD7W2rcLj8PFfbsgPlbHAtQV2GzUCthAE8xxbAoJFtF5DBQEweZIYJcXXYQ7j8AFMPlwxwcwgYIJwO6cgxQckw8EAJuCgxQeAaqNB3bnAlAHliAAmwY4dIE6ejzNUKXyi/KJHPxzub34x7JgMbAEQSJRgs7HwBY6A1R1JG+rXi/zUE+PH9TTv5Xl1Wk65KlA46xwhRq8rzrNBkZLaAqK25S2orpuF80YbeJadTqa6vt+c2RLp7vZlqoSYi5byjMMdmhLWU5moimeHZLKYjT5GZUceobqRjSjnZju86razuV/ixxJb6qGZTOstlVdU25hdW9vaeq8m24pbvIO7y3ttJxvM2GRtwPo8u0Q8y/5jrd6vRzfenRJe3Qo6jntZT7DjSe7X5Ku+mz1Gu1no02y1Qe0v5N0dSq7X0Z166kXVVfiDUXAq9GhlWRyEroYmoLi8CBeqnEp7Wuli1OMDpqhSbIA4meIu61tdZZmq3NGpfs9RSBFWos7pKDDkxgJ3CDJjG4sE0Nx2M5uHMqO2FdJ2IF/kgpmgsqmIkWdipR2UzG5ylT0vl8f///zSAbf9MY5v/Wmol9E9LvE774a6P6+2Qg3b6bHi2Zpil00v6j39eCu+pmqh/YXhb8x+pz+JzW+Mbqrf1LQMtinNQ3tM2UN7W5lQ/W0uKF8Ut/Q/aTEJetulcuodgtdunpS69LVZrlng56SfgA=",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "614325"
+    },
+    "B": {
+      "row": 6,
+      "digits": "126453"
+    }
+  },
+  "source": {
+    "booklet": "SM_202603_IB",
+    "date": "2026-03-27"
+  }
+}

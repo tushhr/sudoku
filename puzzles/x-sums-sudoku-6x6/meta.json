@@ -1,0 +1,28 @@
+{
+  "slug": "x-sums-sudoku-6x6",
+  "name": "X-Sums Sudoku 6x6",
+  "variant": "X-Sums Sudoku",
+  "size": "6x6",
+  "variant_key": "xsums",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each number outside the grid is the sum of the first X numbers placed in the corresponding direction, where X is the first digit placed in that direction.",
+  "tags": [
+    "math",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/55p-1b1-tnm",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVTtbts2FP3vpyAI9B9XmJQ/JP1L03QYkGbdkqEpDCOgZdoWKokeJS2ughR9jO31+iS991KeJdvDsAIDYfrokLz3XJKHZb20H2sRQgtCMRQSWjBS9FPDiH7IDqHdpVVmYnb/w22dl+yWVrLJbsKudjrfZkZc1NXGuphdv/1JiHeZTgzTbJmu04qtnM2ZZJVlE5YW8Gd0smEm31afWGKyDEhWbQxbu3TJSgtYV36OX6+3W6NdycxOJ1X2idkCgsMamuLs4wt1yRKb1XnBdLFkahcwW1dZWpglW9jdS/ZCvb7CuUWdL4zDwTJdmkPOtCRc1jmzK4Kr1JUV+/rlz/uvX/5q15Vsi2XBdC83sc6ZcmuLZVqsQaozSZXaAtU8bowz7H4f2EfzxXRjQJl/L3spfn7zRqx0VprBDE8C2nww45ILruAn+fwz9yfGPxMdzQdPza/xU/MQz+bPovntAMMDvI2foL+Jn7iKeAwLJxxCcznkc8GDEKkLLkaCT5AYT5GYdqZMFDJhhwklxekyE2ReHcJEFFcGnTlSUiAZ9bgxcgdFoFSS3g+gl8SNBdcOzvjhFm5XBRP36U4HYNkbWqyov4P6RRNQ/5r6IfVj6q9pzhWkkdNAyBCEKNAQjoWMYA8QR1N0AGFyg4K6ESspVBB4HARCjdq10QjW7jHGAZmEJ72YEjeHcAjYx4d/yDX0MWUoFGyTx5i35dWwr0HBhhIGt6pWjwI9agQYintPJV5SP6J+QqVP8WIMBrMg8reMGuj6Xoy3tH0QbqzLdQa3tf2+tK4wrvNtisoZDheXlzZ7KGu3AjfwmK69IM57rUdl1m7RzT0yXRfWmbNDSJrl+tz8hXXLo+iPOst6RPl7rUFkl0pSl2R9qnJp75suY4/JdbXpEQtdwSNabtJtPxJsSl9ApfsS9Ud9lC0/1Pw84Ds+4InNtxwOFU5khA9DFDcXovnRO3X/gojmF3gZ3sbNDT4MM05+Ai/QJAXw6gDf0ziiy9buQ8A33q8jgB8AHnuzeRfPmjvBMdUrCoCQ5/YPkOul4DeIXUBBM97ZEj/SvnBtRvT0BSneD5zRHRx0I/S6ER3rbgtD3f5AH67/B9HR/NkfifxPz3P36fu+l+xfLb9rbWfdWecBfcZ8wJ41Wcuf+Az4E0dhwlNTAXvGV8AeWwuoU3cBeWIw4P7BYxj12Gao6thpmOrEbJiq67fZfEDoGw==",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "524613"
+    },
+    "B": {
+      "row": 5,
+      "digits": "612345"
+    }
+  },
+  "source": {
+    "booklet": "SM_202502_IB",
+    "date": "2025-02-28"
+  }
+}

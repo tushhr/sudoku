@@ -1,0 +1,29 @@
+{
+  "slug": "diagonal-outside-sudoku-6x6",
+  "name": "Diagonal Outside Sudoku 6x6",
+  "variant": "Diagonal Outside Sudoku",
+  "size": "6x6",
+  "variant_key": "diagonaloutside",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Digits outside the grid must appear in the first three cells in the direction of the arrow.",
+  "tags": [
+    "diagonal",
+    "outside",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/3yk-wz4-wvo",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVXvb9s2EP3uv4Ig0G9EYVKyY+tbmh/DgDTtlgzFIBgBLdO2UEn0KGp1FaR/e+9OUm3ZGpYVGGTTp8fj3buT3rmsVvZzJWZwBTMxFhKuIFT0VeM5fcft9Zj6zETsOtUbW+iMfah8ma4Me6AYjE33U3az1/kuM+Ky8lvrInb3/lchPmY6MUyzVbpJPVs7mzPJvGVTlhbwY3SyZSbf+a8sMVkGIPNbwzYuXbHSgq1949Oc17ud0a5kZq8Tn31ltoDgcIZcnP3yRl2xxGZVXjBdrJjaB8xWPksLs2JLu3/L3qhr+FxjsBK3qIgfGfOq7HJ0TNapA8xvnTHEsOw2VqkziU9tweyaAO2AwFvx4fZWrHVWmlGMDYVrMYq55IIr+Eq++MabxvNvBM8Xo+f69+i5forixYuo/ziYs4P5ED3Deh8982DMo5iHkymH2HzKF4IHEqEgnBxBCiEVhEdQgJBUwQGaTRG65CJsgfkMgXcHQEpKJ4F7d0jKixMGwEwSvz87fnH33jSXhGPUnieTbrYeznWsX+WItbzKESt8jSPVPek2HuBtbTeo/qGNpg9tbNlFH4rdtAc8f3gNe0K7bqlpitZHeM6iDmi9pnVM64TWO/K5gfbKi0DI2YRHClLNJkLOIR3a8wsULNkkXgXtRVtJobAxaAeBUPCWNP4hnO1sjAM9IXvaiymxJWTPwG7iwy/kgoZgTDkTSrZ5JeZtcTXuc1DwFMmG4QLvYGMDHxWCDcV9ohKvaA1pnVLpFyiA0SgO5o2a6AJeP2ujGtupdW9drjNQZXt/ZV1h3NG9KbwzHATKS5s9lZVbwzDjEclbEFZU+RKOHEOZtTucOD0w3RTWmcEtBM1qM+S/tG51Ev2LzrIeUP5VaSB5DCWpS7I+5F3au6eXsYfk2m97wFJ7mPnlNt31I0FT+gS87lPUn/VJtvxQ88uI7/mIJzbfcXiooI0QB+A8qi9F/QuOmsOkFPVvMAHfR/U9DsCYk8BAC+SkwLw5mJ9oH62rBpSgORiYMQwoSIGzKT6Tdf0xiutHwTHVOwqAJs/t30C3oYL3QHYJBcX8qCXNTjvJ24yo6Uti3G0M8A4OvNFseKN1yrstDHk3D/Tp7n8gPV+8NI9k/J/+ho5H/s9Nsn+V/L6VnXWDygN4QHyADoqsxc90BviZojDhuagAHdAVoKfSAuhcXQCeCQywf9AYRj2VGbI6VRqmOhMbpjrWW7wYkfUd",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "426153"
+    },
+    "B": {
+      "row": 6,
+      "digits": "315264"
+    }
+  },
+  "source": {
+    "booklet": "SM_202302_IB",
+    "date": "2023-02-10"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "diagonal-sudoku-6x6",
+  "name": "Diagonal Sudoku 6x6",
+  "variant": "Diagonal Sudoku",
+  "size": "6x6",
+  "variant_key": "diagonal",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each main diagonal contains each digit from 1 to 6.",
+  "tags": [
+    "classiclookalike",
+    "diagonal"
+  ],
+  "short_link": "https://logicmastersindia.com/s/j5p-vr2-uav",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVXvj5tGEP3OX7FaKd9WkRfbYPh2uR9Vpcs1zV11ipB1WtucjQKsi3HjYF3+9rwZQAbsqlKrCrN++5idfTv4jXf7lf26Vz6uyVSNlMY19kZ81x8NlsanpEzjUNwkZm1zk4pHXim8gyfig8m2aayu9uXGFqG4//irUp9Ss4yFEatknZTitbCZ0KK0whNJjq/YLDcizrbld7GM0xSkKDexWBfJSuwssCnrmHq92W5jU+xoq2WZfhc2R3Ks4ZDCfnvnXoulTfdZLky+Eu5hLOy+TJM8XomFPbwX79wbfG4pPDNYuGrPsbR5CQKpT7t11L5Xv93dqVeT7mInolrgnjuR1FJJF7eW8x+yrqL8wXQwd47V5/BYvYTR/E1Vf5zgY3jE+BAepTuTYSQ/SDVR0pNzJScjIpBRc04lpy4R4w7hE3F1WuIFRGDHNsIf5pidEZy0syRgYtIhxkRMWwJyNYv+0or2lTQFKv7yiHddIq6VNj17gGV3vNjl8QlFUNWYxxseRzxOebznmFtsoyczpac4nAsJ00BpOhdhH9Wf6RrP8Esl8YQDV7kj6AbGt3L1pOY9X2kPmhkjJxWM8SCn3+T0kdNvcvoucJ1TzxAfNPEB4oMmPuhr0FQ7xmPgRkMwAZ7WGA7TVCrNByNxEMQTUkQn4wkfDal4glzuCOtpAoDDtQk8hE3bNSTd6yagM9UJMGlTuyNK3U60RmqeoPDPXP5rHicY3xwnGnvcD+rrP2DyS9MuHmyRmRS+aebXtsjjojOP87KIJSwkdzZ92e2LV7QRGbIBFXP5PltgSZdKrd2S13tkss5tEV98RGS8Wl+KX9hiNcj+zaRpj9j9uTcQ2aWWSbFM+1RZJL05m6PHZKbc9IiFKdFkd5tk28+EovQFlKYv0Xw1g92y05nfHHmQjlzabCudiLo5OtixCsLqSlW/1P2g7WWq+h3t6mNYPVC3iiT7G97kIBfw9gSf+Tmh66apjIAfgD00KcAvgMNeUX0Ko+pJSdrqAycgKDP7F+TWUmgOsQscKJKdktRPml7b7Eg95ooVtw8u6B6fdBOsdRMa6m4ORrrrF/py/z+IDuZwF72S0T//UXT7779rpxe8rSqPY3zazDk0XrPFRbuBvuA4sBed1fBn5gJ/ZiPa8NxJYC+YCezQT6DOLQXyzFXg/sZYlHXoLVI1tBdtdeYw2qprsmj+Ew==",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "356214"
+    },
+    "B": {
+      "column": 4,
+      "digits": "462351"
+    }
+  },
+  "source": {
+    "booklet": "SM_202501_IB",
+    "date": "2025-02-14"
+  }
+}

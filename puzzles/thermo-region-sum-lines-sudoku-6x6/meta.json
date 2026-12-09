@@ -1,0 +1,30 @@
+{
+  "slug": "thermo-region-sum-lines-sudoku-6x6",
+  "name": "Thermo & Region Sum Lines Sudoku 6x6",
+  "variant": "Thermo & Region Sum Lines Sudoku",
+  "size": "6x6",
+  "variant_key": "thermoregionsumlines",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Digits along each thermometer are strictly increasing from its bulb to each of its ends. Digits on each line add up to the same number in each box it visits.",
+  "tags": [
+    "line",
+    "math",
+    "neighbour",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/7pl-dzg-rhr",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVRrb9s2FP3uX0EQ6D4RgfWwXt/SPIYBadY1GYpCMALaZmyhkuhRUusqSH97z6Xk2ZK9DcMwyKKPDi/vPRR1btWs9OdGhLi8SEyFg8ub+vYOpvSjy8H9mNW5StjjRplCs5/YB7XOdMkemoLdZaWqgCgVC3YBu9nJYpsrcdnUG20SdvfuFyHe53KpmGSrbJ3V7Nnogjms1ixgWYk/JZcbpopt/Y0tVZ6DZPVGsbXJVqzSwLLuYrr1crtV0lRM7eSyzr8xXSI51tgQo7++ca/YUudNUTJZrpi785hu6hxKV2yhdxfsjXt9TZkqJnNdrruFqIjdFapWhkmjWFWbzKbPyqVRssoQaJXTukWTL2gDdqV+tpwqV9XFITVekJ2lukyuVqzZ0graWCULxcqmWKDUXjeEIQv7klVYfCF+vb0VzzKv1CSlE8A9n6Tc4YK7uB0+/8678+PfLR3PJy/th+SlfUrS+atofz/A6AAfkheM98kLd2c8SfklF77gAZ8L7k2JeHsg/IiIGUdtqif4zEZ4ByIYE6FLBNTsieiE8Inw9wTEOFbSp72kUHBpcIZPD/h6asTtpZ1OYNmtXeza8TFJUz8Ws1iEjoic+Vy0HnYt2ms7Tu04s+MdquGT92OezLBRLEIFQtM9Cn1BUoECT4QdinwRdyj29ihyRez9ibBbmnU6BE03KOT4kXBmKOViy1DnhChBOMSxRk6HI5iPFhGOXeFOkRQY/8J1UIr4IBROgEOxGDmDPmcwyhn2OfEaHDoRi13gLqcTIT7u42PEx308dB9rcGhjFnvAvYbYB8Y5udjcR/var+zo2zGwbzekb20ySb3AtpTu+g+YPvy+wdxrU8gcBuifr7QplTl6VmVtFIcXeKXzp6oxz2g8PLFOEpbrbDegcq235NIBma1LbdTZKSLVan0ufqHNapT9q8zzAVH90aC/DKhlZpb5kEL3GTzbj3/AFLLeDIiFrNGnq022HWbCSxkKqOVQovwsR9WKw55fJ3zHJ3ypiy3HoeJEfOo1cdJeivbnzt77piTa39Bs3iXtPfWalFv/wm4pBcwAb7p4F/CjnSd01feIKfA9cIAmBPgJcNwL2vdJ2j4KTqXe2gQEeaG/QG4nhZ4hdoENpfzolXQzfdPsK1IPubSK9xNj3YjyDroJdroJjXX3GyPd3YE+3f0PouP5a3ckzr/q+Met9rRz/n2z7DrZP1p+19tOm7POA33GfGDPmqznT3wG/sRRVPDUVGDP+Ars2FqgTt0F8sRg4P7CY5R1bDNSNXYalToxG5U69ls6n1j0Aw==",
+  "answer_key": {
+    "A": {
+      "column": 1,
+      "digits": "341652"
+    },
+    "B": {
+      "column": 6,
+      "digits": "216435"
+    }
+  },
+  "source": {
+    "booklet": "SM_202504_IB",
+    "date": "2025-04-04"
+  }
+}

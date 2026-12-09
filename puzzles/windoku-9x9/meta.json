@@ -1,0 +1,27 @@
+{
+  "slug": "windoku-9x9",
+  "name": "Windoku 9x9",
+  "variant": "Windoku",
+  "size": "9x9",
+  "variant_key": "windoku",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each marked 3x3 region contains each digit from 1 to 9.",
+  "tags": [
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/pxk-3j4-v8g",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZbb+M2E333ryAI7BuxEEVdLL1ls0lRIJtuv6QIFoIRKLaSCNHFleWu10H2t++ZIV1LtosWBQp8sE2OjjgzZ4acoVfrRfuyVtqjr5kqzPgEeso/fxrxz2PcU7dlXxWpuCsb0hLJJhEXm7xeVoU6W/fPbZeKq08/K/W5yueFyMWifCp78di1tdCib0UiygZTkc+fRVEv+29iXlQVQNE/F+KpKxdi1ULOe7vG6ufLZZF3K1Fs8nlffRNtA+PQ4SVd+/Wdfy7mbbWuG5E3C2E2RrTrviqbYiEe2s178c7/iO8FLa/z7gUwremKp7JtoNn0ednA/N7jgPF79cvlpXrMq1UxySgH+M0mmdRSSR8/LWffpc2i/M5wMpu8bv+Xvm7v02z2pra/7cXpXrxJX2XkydQoGWk7+XYK7BTaKeIptmBswdiBUzslPE2tsakFpxZMLJhY04mxkzWmtTWjdexmq6p9q6R9y0v7VlsbhxuHmx3u7BnLThtnN3B44PBghzs/geWoQ7KLlFwjJWQjkx+kChC7nGHAy0yGEnmnXCNcBJHJeADATSanA4BtJAMAjnhrdgAlKZPBAOAV2M8dkLANswe0h6gzcBogrDRgojVrDahwDkeeOJujgDif4zU2C0M7lNNRTNpg18Z8KI+jMHXIWme7bCLHOn3F+GWX6VjJvEMJ3d+geHto/qkVHr2B3iVr+zze4hyrreHxI48ejyGPV7zmAn58P1F+gE3zUTCBUX4I4iSHsfJjhE5yrNFnQIjkaaj8BKklOUmU0VYXszK+1cWsTGB1MSsTOl3jwxfosy/0Ljo9JEcefOGcsK8AvnAA2NdUGQ8bQnY8H76sLmZl6LiTbNAY6SizrwC+nG6E/hg5nhFijJ2vmHwN4oqtfcyQXR5i5GHIh44sy4idqptl8I9dvNSctYtXI17tOGviPMiPdjw1eNJhZDkcx0XlzjJySCXPMvKgKRZs2h1v3TmPAY8Rb2lMjWsyyYKQ74jhJ/r/Qqg/33BLFtdtV+cV+rR7Pm+7pugGz0XTd4VEy5artrpfrbtHXF0y5YavGGvW9QNUhlDVtku6X0Zg+dS0XXHyFYHF4unU+oe2WxxY/5pX1QhY/b7OQXIIzctuXo2hvitHz1y+I6TO++cR8JD3uNBXz+VybAlJGRPo8zHF/CU/8FbvY36byI2cyHlbL+UkM9gRQ1dikm7P1PYn26J2d6fa/oo78VO6u0LpYsykhAb1EF7qQ7zYi3f8nqRz1+0iyNe2FwYQv0A8bGrbz2m2vVWSHH5gAyTKuv0DpC0hegblB4SVyUFi7BtHz3mkXnh2kjf5crwpBMebRMubpB1vz/F2gRFvu633V/8B6WT2ZjfG+4d/T+yNPLwz/t0N8LctZeOKr+1O1h/gEyUI9GSpOfyo2oAf1RU5PC4toCeqC+hhgQE6rjGAR2UG7C8qjaweFhuxOqw3cnVUcuRqWHXZbMLSDw==",
+  "answer_key": {
+    "A": {
+      "row": 9,
+      "digits": "978641532"
+    },
+    "B": {
+      "column": 5,
+      "digits": "526813794"
+    }
+  },
+  "source": {
+    "booklet": "SM_202501_IB",
+    "date": "2025-02-14"
+  }
+}

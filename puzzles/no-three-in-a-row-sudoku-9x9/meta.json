@@ -1,0 +1,29 @@
+{
+  "slug": "no-three-in-a-row-sudoku-9x9",
+  "name": "No Three In A Row Sudoku 9x9",
+  "variant": "No Three In A Row Sudoku",
+  "size": "9x9",
+  "variant_key": "nothreeinarow",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Digits in any three consecutive cells in any row or column must not be of the same parity.",
+  "tags": [
+    "classiclookalike",
+    "neighbour",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/dg1-vtu-zri",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVbva9tIEP3uv2JZ6LelaPXDsvQtTZqj0OZ6TY5SjAmyvYlFJa1PkhvHof3b+2akxCvbR7mDg8PW7vhpZ+bNzs6sm83Sft0o7dE3jBRmfMIk4sefjPnxGPfUTd4WJhVXVtysamPEu0qciU/2QVyzGZFsE2G2WbkujDrbtCtbp+L9h3dKfSyyhRGZWOb3eSvualsKLVorEpFXmEy2WAlTrttHsTBFAVC0KyPu63wpGgs5a7s1nX62XpusbsjVoi0eha1gHDq8pLYPr/xzsbDFpqxEVi1FsA2E3bRFXpmlmNvta/HKv8D3gow1pJhVj3BCES1s1ZjFps2/QQaVl9cwK2z9bLbcNK2obCvmRtg7JttkpRHrrM7bx9edffX75aW6y4rGjKa0e3hmo6nUUkkfj5azH7Lbf/mD4WQ2etp9Sp92t+l09l3t/tyLk714nT5hvEqfZJDIdCrfSBUqOZYzJSMGQglXZB6oR8DYAXwC4OsFCAkIHGBMQLwH4piAaA9M2KhjI2HAsZFoAhIHCA5saO9wifaYmkNeexNCJi7CATqetGb+Z/s90Jr5OgFozVoOYe0zY5dPwAjyskeYs2snZF8un5A3y7UTMmfXV8SW3bgijv0lK8im5px+ec5prGRW48TdXqOEWqx7iTQ6egO9S9b2ebzBIVG7gMcLHj0eIx7f85q38OP7ifJDhOjjNIaB8iNsG8lRrPwYBEmONco/6uQJ2kECciQniQp0p4tZBX6ni1kFYaeLWQVRrxv48IWtYl9oKXQsSR578IWw2FcIX9g89jVRAR0HsuP58NXpYlYBJYrkwIOvThczfPW64wns9zzHiDHufcXky4kr7uxjhtzvQ4x9cPnEPf8Yscc9/xj8qSSYDzjoPl6NeHXPWRNnZ38odSyDp+5sYh7GRceWZeyh7mLBDJliQdI+c+rOeQx5HHNKY+oKo9EUzZtat/sZ/78Qan7Xm/oOVwHaX39lXNm6zIr973NbV6Z2fpuqrY1EZ5SNLW6bXj/lvqoYqzblHCouVFi7pn4/APP7ytbm5CsCzfL+1Pq5rZcH1h+yohgAzV+bDCRdaJHXi2IItXU++M2FPEDKrF0NgHnW4sZtVvl6aAmbMiTQZkOK2VfcREPb+5i/j+RWjuTClms5muL8I1UTunuSdHemdr91Dez5klK7P3D5fEif7yq6gaaSmxL6CS/1Ib7di5/5PUnnfS/0IF91PS+E+AXiYYPbfUynuxslyeEbNkCiLO030O4I0W+QniOwqXS2pnvT0+s9Ul88+xXvYM+bxI43SYe8+8CId5fY2/f/Aelk9r1LjfeP/ge498e/uw1+2V62ffnZ+mQFAj5RhEBPFluPH9Ub8KPKIofHxQX0RH0BPSwxQMdVBvCo0ID9Ta2R1cNyI1aHFUeujoqOXLl1N52NWPoJ",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "digits": "237815694"
+    },
+    "B": {
+      "column": 9,
+      "digits": "958734162"
+    }
+  },
+  "source": {
+    "booklet": "SM_202402_IB",
+    "date": "2024-03-08"
+  }
+}

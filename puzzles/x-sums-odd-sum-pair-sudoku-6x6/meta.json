@@ -1,0 +1,29 @@
+{
+  "slug": "x-sums-odd-sum-pair-sudoku-6x6",
+  "name": "X-Sums & Odd Sum Pair Sudoku 6x6",
+  "variant": "X-Sums & Odd Sum Pair Sudoku",
+  "size": "6x6",
+  "variant_key": "xsumsoddsumpair",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each number outside the grid is the sum of the first X numbers placed in the corresponding direction, where X is the first digit placed in that direction. Adjacent cells marked by a circle contain digits whose sum is odd.",
+  "tags": [
+    "math",
+    "neighbour",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/c8d-ob5-p7h",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVV/b+I2GP6fT2FZummTvAonEEL+43rtNKnX9kan3SlClUkMZE1i5piVpup99ntfOwwCQdNOE2CePLbfX/bzptqk6mnDQjZifsj6jMPHH3jM7w/YIOD217d8nz1kJpcR+fzzdFNU5Adyl6YEILkXmQaAhkiwDcjVVhTrXBI22ZiV0hG5+fgrY/e5SCQRJM2WmSELrQrCiVEkIFkJf1IkKyKLtXkhicxzIIlZSbLUWUoqBVgYt8btF+u1FLoicisSk78QVYJx2GOXaPX8zrskico3RUlEmRJv6xO1MXlWypTM1faCvPM+wPcKl5ebYi41zldZKvdus8riClJUCwsXma4M+dzsqMgac4KFLtZEaS2rtSrTrFxCnFomJlMlhvK8klrCxsaks+MyObQBOf6z7cJFOEn/hPnS2KpUpBD6CVN4gUommU6gzIkqjYDt1lwFrlTlggZnKk0vCLu7vmYLkVeyF+M5whnPejHllFEPfpzOvlJ3D+hXS49nvdf6t+i1fozi2Rurf9/DcA+n0SuMt9Er9UY0iumEsgGjAZ0x6ntIvD8gQiR4SMG5YwK7hA/2zNi3jL9jwDi3Lr7sXIwYFRoO93EK18pQ5u1cdU+gz5BRV6bH6dTxAz84w6OLLv6MnaB/hudneIy0gx9h3h18ODjDD8/wXXlB+a5tET07PsDRsdq34wc79u04tOONXXMF5eYge46BeXA/Rj7j6BRxOGR8DIVCPB4xrz+2GP6Z50HiiD3OPL/ZG3qwd4fRDiRl8aBtE4O3OADc2A9HgKH41n4AvhwP/4B3fNiOgcOhIOZ9wE08HOLhUHwPkvvDpnhpx4EdA5v6CO90rxf7Y9sC3Qf8fy9GgTUt8VbpQuQgtOb5UulS6oNnULeWFDRHK5U/Vhu9AMXTyCqWWc71mxaVK7XGdtYis2WptOycQlKmy671c6XTI+vPIs9bRPXXRkCQh5S7Zy3K6Kz1bEXZYgphVi1iLgy8VapVtm5bgqK0AzCiHaJ4Ekfein3Obz26pT2aqGJN4VDxpYY9bRzVE1b/gm1m3/xY/Qma2seovsWeFlPoP1YLMS4YMqqX8x/50GdkN/yEe66cEVAe3CnchOjSkbwP+BZwAB0Q4BeAx/2pvo/i+oFRtPXeGkBIC/U35ODiw2fIYA5ZxvSgTm6m6diNRxT6xKaxmzhOBlb5+7gRurgRHcfdJIZxN93kxhn6X4Mez97cOfH/9Lo5fC98X3v71z6wbbSodKccge5QJLCdymv4E/EBfyIzdHiqNGA7xAbssd6AOpUckCeqA+6M8NDqsfYwqmP5oasTBaKrQxHGs55F3wA=",
+  "answer_key": {
+    "A": {
+      "column": 1,
+      "digits": "413256"
+    },
+    "B": {
+      "column": 6,
+      "digits": "152643"
+    }
+  },
+  "source": {
+    "booklet": "SM_202402_IB",
+    "date": "2024-03-08"
+  }
+}

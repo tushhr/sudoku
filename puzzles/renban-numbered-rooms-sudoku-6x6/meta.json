@@ -1,0 +1,30 @@
+{
+  "slug": "renban-numbered-rooms-sudoku-6x6",
+  "name": "Renban & Numbered Rooms Sudoku 6x6",
+  "variant": "Renban & Numbered Rooms Sudoku",
+  "size": "6x6",
+  "variant_key": "renbannumberedrooms",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each marked line contains a set of consecutive digits, not necessarily in order. Digits do not repeat within a line. Each digit outside the grid is the digit in the Xth cell in the corresponding direction where X is the digit in the first cell in that direction.",
+  "tags": [
+    "consecutive",
+    "outside",
+    "placement",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/lp4-kgm-8f1",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=rVXtb9q6Hv7OX2FF2tWZZu3EzksB6X6gLd3dTtv1Vd2KqiqAgWxJzHFMy6i2v32PnaQkFHbvro4A8/j5+fdmO0/yxVh+XdA2PoFLXcrw8YHMj7sd+yt4l17FOhFdciGyYZSRf5HTRToUSozJhZRpTi5tKBIuQ9JfRuk8EbS30DOpuuT45D2lZ0k0EiQi43gaazJRMiWMaElCEmf4E9FoRkQ619/ISCQJSKJngkxVPCa5BI50sabwj+ZzEamciGU00sk3IjMEh49douTjK35ARjJZpBmJsjHhS4/IhU7iDPUO5fItecUP8e2b5WmkvoI2RvhkOoqzHIXmQhM5MUwuRgsdP4gid25iZ1KTTIxEnkcqRn6klmos1FtyaNeQsbRrlECdmjzGeoYlkU3ytpa76Aal5fFYrDuOc4sLa7kVn/SssTUjqZTI5zIbx9kUS5UY6Vhm5HGGUyGftsaYxCrXtSgo7dnRlEU/Hh3RSZTkgn74PDs+kL3Hw96nh7a+vWXv3MV79+bL0Zc3F+lf72NPsaPT9tnJ2UnMp73/HOyfh/034dkiv9bi4Txl+1+ub68mZzfTDv/WP731V7cf3eDD7eTPh971v1sDc9PwuWsNHOZQh+PHnLsfTnEjnR+W7ty1nlYX3afVfXdw952urtewvYaX3SeMp90nh+853YGJxWw0hO1sEB7bJNqG8NeEHxgCySsicA3Rc6hPndAQId9w2fMNsb9e0Q43VjB3MypjnmG8OmO9nhn0xGxnn9GZLSKgTqRwue8v8Vhph/Iq90sD3I6sM7fjFXaKrjw7HtrRtWNgx2Mk8F0aYG8QKfRpiGqBAq9CzPUoc5EKuMNLiLh9eLI92NpYx7GuHVDWwSkY3Nkz+mGx1RKO+AZzRrmH7g32PMrNjtv1PnwrbOJgPywOGzFZB0dmcRu4iI9/5MIemZisTTkr8zKTt+Q5NK1eA8c5WsyBy3o46uFozmAfviHWt11MQjhXExagihAZnicBSrITbB4ze1ZM0MQeCrcBfGQMkMVOsLM8QJq2i028sUd0YEffjqE9lj1zvVutgdcpnhX7QbL/F5tnrVTpU6nSKMEzV84PpMqEqs1FppVw8Pg5uUzu84WaQL3vrdo63UIg6pYGl9kXQ4NKpJwb6dsSoTI1yHiaSSW2mgwpxtNdoYxpS6ihVeeG4TFKkmYvfy8iNF2nRrEaJU1Kq7gxtw9eg0kjPWsQw0jj1ZnP4nkzEja5WYCOmiVGX/F2acZeb8f3lrN0Ws5IpnMHl4TisTRy2emuzunqXaE2la7S1Tn08qS76hu5HDjQGGhHukh0jLekRNaSgxZYeQwA+0UMc2HVdPgHd31KquG1iXljvaBCuLyFuLnAp8AhtBDwM2CxhfeXl8XKs+5g5VHHuO9bdwOdVD6graJkM0dTQzQ+cGpbRz0YytdDmc7IXM82Vhn+l/bgiVBVewYWjRi02QiwqbrWyHERyPRx9Q/10bn7Xhwm+63XXf0F8bt6X2r3s8aZE47sEVc/9tpcn0r2dtiflfBXdiOOu+yVXu60lxK6q75KVXfZK6Hdav+v2rss9U+qX0jg2rhJbxFCsL/Qwpp1G79D9mrWTf6FxpliX8oc2C1KB3ZT7EC91DuQLyQP3A7VM1E3hc9Utal9JtUL+TOp6go4uGtZ9BM=",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "digits": "164235"
+    },
+    "B": {
+      "row": 4,
+      "digits": "415326"
+    }
+  },
+  "source": {
+    "booklet": "SM_202603_IB",
+    "date": "2026-03-27"
+  }
+}

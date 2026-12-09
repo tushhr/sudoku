@@ -1,0 +1,27 @@
+{
+  "slug": "even-sudoku-6x6",
+  "name": "Even Sudoku 6x6",
+  "variant": "Even Sudoku",
+  "size": "6x6",
+  "variant_key": "even",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Cells with shaded squares contain even digits.",
+  "tags": [
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/zr5-z97-gks",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVVdb5tIFH33rxiN1LfRynwYA2+pm1Qrpdl2k1VVISua2JMYFRgv4MYlSn97z72Q2GBWq/0QZnx8uHPn3BnOdbVb2687NcflhWqqHFze1Oc7mNKHLgf3TVpnJhbn30whrnmWCPaBON/rfJsZdbarN7aMxeWHX5X6mOmVEVqs04e0FvelzYUjaisCkRb4Mnq1ESbf1t/FymQZSFFvjHgo07WoLLCu25h2vt5ujS4rYfZ6VWffhS2QHHM4pLSPb9yFWNlslxdCF2vh7j1hd3WWFmYt7uz+lzfuuwWWqcRjWm9EtdFrPKj+3OnSVJhY1JqSUV28XkUT1G8XF+peZ5WZJFQ97uUkkY5U0sXtyOUP2e6d/MF0tJw8Nb/HT81tnCyfVfPHAYYHeB0/YbyKn6Q3k3Eiz6TylQzkUkl/SsRMYilKDyIcEDOO8I8IlwjvQAQcATWvBEcEB2LOEcfEMEfIESjyleCIIx2hP1gl4ilvD7VEPOU1AiU7XPiXl8JnSuoSR3d7jZemlsqleiM88JRsT+b2smVno2zgjLHzcdYbY8NRlis5FQfpF1yAy+MNDlM1Ho/veJzyOOPxkmPOUarjh8qhAlxswyxSDu0+4TleqBBiCYewHO0X4chV7hTCgPGtXAc7TXwwV06A14ExcgZdzmCQkzaAMXLSwTJ2gducToh4KpHXQnzUxUd9DU7UxUcecKch8oFxdi6K+8wlLnj0eQy49Dm95ZNJ4gXcSNrrP2CyXNdrrmyZ6wzW634vbFmY8ui3KerSSLhQVja7rXblPXqQjNnDOGZwxS6/w5RjKrN2S42iR6YPhS3N6CMizfphLP7OlutB9kedZT2ifdl61CotV1mfqsu095tfxh6T63rTI+50je5cbdJtPxM2pS+g1n2J+qserJYfan6eyL2cyJXNtxKHihPxqctFcfNJNe9bh7+0Q9V8Qpv7EL90Rep1iZTKY0dwKAwGW7zCz/yc0KJrFlPgq7Y9+YBfAHv2bD7GSXOjJK32lmcTlLn9BsWtGvoNvXeoKZFHu9I+6bR1y5Gtz0ZFOwfRpL8TTbAVTWgouquKRLdnSqIp0f8qOlo+t6fi/KO/m+MO/O+a2d+6ft85z5aj5gM94j+woz7r+BOrgT8xFS146iuwI9YCO3QXqFODgTzxGLi/sBllHTqNVA3NRkud+I2WOrZcspww+gk=",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "423156"
+    },
+    "B": {
+      "row": 6,
+      "digits": "614532"
+    }
+  },
+  "source": {
+    "booklet": "ASC_SudokuPages_Juniors",
+    "date": "2025-01-14"
+  }
+}

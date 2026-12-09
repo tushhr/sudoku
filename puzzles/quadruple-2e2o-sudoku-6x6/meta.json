@@ -1,0 +1,28 @@
+{
+  "slug": "quadruple-2e2o-sudoku-6x6",
+  "name": "Quadruple 2E2O Sudoku 6x6",
+  "variant": "Quadruple 2E2O Sudoku",
+  "size": "6x6",
+  "variant_key": "quadruple2e2o",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. A circle at the intersection of four cells indicates that those four cells must contain two even digits and two odd digits. Digits given in the circle must be present in those four cells at least once for each instance given.",
+  "tags": [
+    "parity",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/zdv-f1z-vr6",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=rVXvb+I4EP3OX2FZ2k9r9ZIAgSDdB0rpXvdaSretegWhyoCBdJOYc5yWUnX/9h2PwxEC3dv7oYB5eTOZmWc8kzSbyq8Za8BVd5jDXLhqjoNfHz+WddhNqCPRIlcZn6psGQnidb1Lco3PE3/lk+6Kx8CzdqYXUrXI+cUZY/2ITwThZBrOQ01mSsbEJVoSn4QJ/Ag+WRARL/ULmYgoApLohSBzFU5JKgFzbX3s83y5FFylRKz4REcvRCYQHJ5BFyWfP3gdMpFRFieEJ1PirapEZjoKEzElY7k6Ih+8E/i0ySRUE5AA0U06KEWoVEx0KBMiZ2QmM4X1pGCahhOuRWprAWWpKNrjLNWQMtHclP4Mip5EYqtNsQbDyek0p47IiTXNQ+OXy82rwVhjQZZKpCLR1lrKBzVEgoMfSp9JZbWHSaq5YTDuEWGXPTbjUSrY5/vFeUe2n0/afzw19WDgfnKyM+fu8fTx45f497OwqtzTXrN/0b8IvXn7t87xld/96Pez9FaLp6vYPX68HdzM+nfzwHvp9ga19eDSqX8ezH55at/+WhmakwHfUWVIXcqoB1+Xjr5Re67oN6SDUeV1/aX1un5oDUdvbH27hc0tvG69wtprvVLPp60hPaasxqhPR4xW64ZoFwj0qFHIbfIxGiAB6TeEWw+2LviM6yPjQkF/UQ237NTYe6xZxdDVAhVYyt9SnlPyAikuCrrfCGowyhUc0odraA9NmbcRVj9gsOU3GbVn4+Eip1HDPo06DtCHvVHRPh0cDoJi92gruESD3FMU7eF6A38sW1dxPcHVwbWO6zn6dGF73FqToWAPhTO34VjcgMPVhKoMbsJoCjyLA49hfsDwyzy3Znm/wVy/mWOIaXYLcSmm2S7EELORx2x4gG1Mtwn+Qe4fgL/ZGcS7NeDWIK4CzmsIaoDhb/VA3B1K7OBaw9VH6Q1z4iuVYdXHgWuv/4BN++WTuCdVzCNow/y+I1UiVOEeJosSFDqSpjJ6SDM1gwn9gBOVtuzMKFp2uCSLxxCsSEVSLs2APRBhY9ohw3kilThoMqSYzt8LZUwHQo2lmpZqeuZRtKvlz4yD6CJlj+0OpVW4c49NucPEXC92iDHX8FZMF+FyNxJs8m4Bmu+WyL/yUrZ4ux1vFbqiFTqR8ZLCIWFw0swEDVrrNlt/MjNsO2rZ+gpG6EVr3TMTdEhh/kB3xlmkQ3gTSsiac9BvOCDrALs2BvQxHFFjN6hjSdcB3ANsphvAe4Dl8bTut4brKqMm/TEGMJDG8gkk2PLMPQgYg8ghLWwTq4IhfzvkCc3YaKOIjeFnpMCTEGojxUArxaCylFyrkZKPq3MbyOi4+Z90BKM3+8c5/+htV3xR/Lv5+beDZpU3u1Q/6PetsUwf6Hpgf9D4Besh/p0eL1jL/F5Dm2L3exrYA20NbLmzgdpvbiD3+hu4d1rcRC13uamq3Ogm1V6vm1TFdh+OKoi+Aw==",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "463215"
+    },
+    "B": {
+      "column": 2,
+      "digits": "621435"
+    }
+  },
+  "source": {
+    "booklet": "SM_202603_IB",
+    "date": "2026-03-27"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "quad-sums-sudoku-9x9",
+  "name": "Quad Sums Sudoku 9x9",
+  "variant": "Quad Sums Sudoku",
+  "size": "9x9",
+  "variant_key": "quadsums",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. A dot at a corner implies that one digit is the sum of the remaining three digits at that corner. Not all dots are given.",
+  "tags": [
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/79o-zu3-k0c",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZRb9s2EH7Xryj4zAeRlERJb2nX7CXL1jlDUAiGITtuY1S2MlleCxnJb893R7mmJBfDBgwYbFHnTzx+3x11R+8PD/WXg1QhfU0qcccnUilfOk34ChkP5d2mrdb5G3l1aB/rBoaUv15fy09ltV8HBc3ANQ8KoYQUGpcS85du9lIIIdU8OHa/58dukRfzZ9n9cTbTsznLjxhv86MwSuSFeCtkJEUi5lJECQExVuJ1AWQEgOYExJoA6wE8wwMSXtRzSQwBiQfEBGQeYEe0llmuzsIsz/Bc0nC0aMYukQcwLbL0HYgIMGdAhSzV41UhS/OcVDiOTylOUuojrG4wJx3pVYYF+3MMC/TZo3GmVMR6BnOYy2d3e+SvHHNcXi5UPNHjtsmfk3B+PC6d8MpvhLTYZ0KMy5iPuGx8R/BmKX6/Pp7eL+Bl09RfFzO8zy29pP3+xpMHcLtmZ83jHd5X2Rkef+Ix5DHm8YbnvAeN1pnUlDsNzZGROkaOyI6t1BYayLYKZYZskp3GUmeIjewsk0Y5X9yl0c4Xd2ki54u7NHHvazS4EDNzoXQT7CvZSQguZJC5InAh48yVShMiXFon1OByvrhLQ+8E2QZ9IXK+uIOr903QHmgP2EaMtueyxOXFRelkG9psnweLPPh6bK/fInbb67fQT5XFeqBB9fEqxKt6zYo0e/lRvU4FncqtifswLqoHtpFDqgS2kQdFsWDT7nnr3vEY8ZjwllpqUEFQRDG3SP+T/L8QNGD0WrGvq8X+0HwqV2uRc4uWjO0O2+W6GUBVXT9Vm91w3ubzrm7WFx8RuH74fGn+sm4eRqt/LatqAOz/PJTN0Hm1aVbVEGqbzeA31+MA2Zbt4wBYli0OqP3j5mm40nrXDgW05VBi+aUcsW3PMT8H4psIxKrePomgMDjlMjrLsrz7ILufXUs+nXay+4DD7Je8m9FZ5s49agc8ScN8fzbv+TlZ7/q+HsK+7W2YH2G6xCxuHPJbXnR3UhDPW/YmU2zrv6DV6aDfULpENIXw8uGeuOP+dIxQT7v6sVxzlkumk0vWBbkUxX8sN5s/u50I/9EfCb/p/7se/rdN4VtfbXVzseAAX6g5oBdrq8cn5QV8UkhEOK0loBfKCei4ogBNiwrgpK6A/aC0aNVxdZGqcYER1aTGiMovM7Qttl4B",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "318795462"
+    },
+    "B": {
+      "column": 1,
+      "digits": "973251468"
+    }
+  },
+  "source": {
+    "booklet": "ISC2023_IB_v2",
+    "date": "2023-05-28"
+  }
+}

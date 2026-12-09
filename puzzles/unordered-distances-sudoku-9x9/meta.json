@@ -1,0 +1,28 @@
+{
+  "slug": "unordered-distances-sudoku-9x9",
+  "name": "Unordered Distances Sudoku 9x9",
+  "variant": "Unordered Distances Sudoku",
+  "size": "9x9",
+  "variant_key": "unordereddistances",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. The clues outside the grid give the distance between two digits in that row or column. The digits are not necessarily given in order from the clue's direction.",
+  "tags": [
+    "outside",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/07r-8x4-r9c",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVbdittIE733UzQNYW86wa3fn7vJJFkWkmx2Z0IIxgyy3ZkRkSWvJGccD8mz51R1T9yyvSzfBwuL7VbpqLrqVJWrS/121X7eKq3pG2ZqqiCpKE74p3XAP0Kn+FxXQ20K8b5pu5XpzEq8qPqhbJamF1dsSOS7XLzcletNbdTFdrhru0K8fvObUu/qcmlEKVbVbTWIT127FloMrchF1eBiyuWdMOvN8FUsTV0DFMOdEbddtRJ9C7kcrI7dX242pux6YXblcqi/ihYcaA+rdO39k+BSLNt6u25E2axEuAtFux3qqgHnRbt7Jp4EL65hf1lvwR2P+mplDh5vqy/2buXiEwsz3BsDUvetpdBbiqAFd6LtnLtngsw6jbIzomkH0RhkqC+7CkzJdEN7OYU2EeSJmPzSY2dnlkPVNs/U769eqU9l3ZvJjGqCz3wyk1oqGeCn5fy7tNWT3xnO55OH/Z/Fw/6mmM2/qf37g5gdxKviAevb4kGGoSxmMnqaF7CnlUzkXMkwIjB8mhSw+BOMCUygGXlgQmDwNC1iD0ytzWSkmVkwKxIPzK2jtAgPYDS1NiNfM9JWM/ZtRmzTckQqlIyZjt1mAaaiQSU7bEs4PE8rZY+WggWCM7FmrGUB1spYK/UANuzxydg9heJlN+dtF1JFjwCztgnkbflxXHrqCI3yrPUxb7TpEUetmZON3iGuPKNU6oB3Pj+w0gHT8sLTAfOyoVgktP5gy+rZnbaCPv+I9XIfYV6+9Yh5UYxe3XXMen5ECVv3yqcTxyIZ7UyYre8h5Yh8Xin7jP28ojE0t8dHtAfXKlay7NDgN1c4yQbo/czX6RPse8W7A16v0W9qH/L6gtcprzGvr1nnJfwEyVQFKTosQGOnsQpyBElyPlXh1OK4qjCwOK4qpI4kOQQeOzwGnjg8AU5/WpIz4Lmzn4TwheSwrwy+cAawrxC+LI4rfFkcV/hyOKZDGDs8Bk5JZl/AM4dnwOkvzHYC2HT4lOyjnCxH47imKA3LCWQUheV0zGeK04LlXIX01ydZIy6Ns4HkCPp0JLAM/cjpR9D38xM7/RjDLkYZWQZPPy7627EMnrHjGVOeiSeK9oFLd8lrxGvCJU3pgJ1MZvDvzuufn/S/hdAccfP6bdutyxrzxN1ftl1jOu/eNENnJEaL7Nv6pt92nzDHZcGDSTHWbNcLbCmGbuuQum03NGtHatUt3hrM2UcEmtXtOf0Fj8nRg/uyrkdA/9cWk3YELatuWY+hoatG99y9I2RdDncjYFEOeN/p76rN2BJyMiYwlGOK5WcM+7HtQ8zfJnInJ3LZrjdyMgvpdYsmd17sL9T+V3tKPY54tf8Do/tN8TjpaX7PJJ9DOEJYNYD48iB+4OckXboDbwr5rT02I4gfIR6faft3xWx/rSQ5fM4GSJTr9gtIW0J0D8oLhDWTXmLsE0fPeaSj8OIs7+zAOzzwJtHyJumYtwuMeNuy3rz+F0jn82+2MPp/eovyR8b/NwD+8UTZud5ru7PtB/ixA8fo2VZz+Em3AT/pK3J42lpAz3QX0OMGA3TaYwBP2gzY33QaWT1uNmJ13G/k6qTlyJXfdbP5hKUf",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "926581374"
+    },
+    "B": {
+      "row": 6,
+      "digits": "418732659"
+    }
+  },
+  "source": {
+    "booklet": "SM_202504_IB",
+    "date": "2025-04-04"
+  }
+}

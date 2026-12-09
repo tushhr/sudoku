@@ -1,0 +1,28 @@
+{
+  "slug": "outside-parity-sudoku-6x6",
+  "name": "Outside Parity Sudoku 6x6",
+  "variant": "Outside Parity Sudoku",
+  "size": "6x6",
+  "variant_key": "outsideparity",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each number 'N' outside the grid indicates that the first N digits from the corresponding direction have the same parity (all odd or all even) and the N+1th digit has the opposite parity.",
+  "tags": [
+    "outside",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/q3g-s5m-s12",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVVhj5s4EP3Or7AsVf1wVoVNQoBv2+3uqdJuune7p6pC0coh3gQVMGecNs1q+9s7HsgFSE7VVTqROI/HeObZ5k2a7Up/3rIIrsmU+YzDNfGn+BV+jF8feZ895LZQCfmwtU2+UuROmtx+I/eYgYS7kKidLOtCsYut3WiTkJvb94zdFTJTRJJVvs4teTK6JJxYTUKSV/CjZLYhqqwhU6aKAkhiN4qsTb4ijQYsbRvTzpd1raRpXKnMFt+IriA5zMEQo7++Epck08W2rIisVkTsAqK3tsgrtSJLvXtDXol38Lly4dW2XCpDXs9fuxhc0z+l82qVZ9KqplXg+KfcNJbMWyFNuxLHZ9oY1dQaZlRreGpUZnNdkY380iZsZKlI3e6WE+W4+W/cHta0ka6KIrqudZPbQ+wb0Mk+XF+zJ1k0ykvd0cC18FLKKaMCvpwuvtP2COl3pOOF97z/M3nePybp4oXt/zrC6Ajvk2cY58kzFRFNUpeLYzZGA39McEe8pWzCaIiEGEdgDih+ICYYMT0SU8wx6RHTUY7pbESEmKOXNAxHOUIsGxyJ2cQRF0elM6zS0xGhjl7SCJP2CUzamxKPdXB/nIT7WKfP8JMYHpwwwz2AA+F4LJ/gWHDTZ4xKA+/04z24yULcYY3Tkwcw7RonCxwf4JjZPsDxHY4+jlMcbzDmCsrwWcB4BDoESIimjMdwDA7HM+d8xNgFBOhxWHAmAliJw0HAxKSbG09g7gG7PLCviMNBTh7D9iKOALf54RdqwVvncvKICd7V5a5uxwt/qEHAqSAWgDs9AvQI2B4Bi/uIS7zEcYJjiEufufff89Igbs2EF+j6VezMeL81T9DiwI5dK5xrU8rieH+pTaVM715V1igKTqWNLh6bbn6CPmfIta1pQBVa166PDch8XWmjzj5ypFqtz8UvtVmNsn+VRTEgmr+3EkT2qSw3WTGkrMkH9/haDphS2s2AWEoLfyPNJq+HmWBThgKsHEqUn6EtDnMf1/zi0R31aKbLmnopvBXw4kWuF8bJ/oLtf2+9d2iabP8HNMPb5NA7XUdMKToM3IGhAuDVEX7E5w5ddjb2Ac8Bh9BvAH4COHbr/i5J9w+MuoJvMYGDtNRfQHYryN2D6CUsLKW9rWmfdPK6is7lFz/THRx1O9jqdmisu1uY090e7OPN/yA6Xry0R+P/p/+lfjP8td720yaw6+ynzVkHAn3GhMCeNVvHn/gN+BNnuYKn5gL2jL+AHVsMqFOXAXliNOD+xWsu69huTtXYca7Uielcqb7v0oWH6Ac=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "543612"
+    },
+    "B": {
+      "column": 5,
+      "digits": "325164"
+    }
+  },
+  "source": {
+    "booklet": "ASC_SudokuPages_Juniors",
+    "date": "2025-01-14"
+  }
+}

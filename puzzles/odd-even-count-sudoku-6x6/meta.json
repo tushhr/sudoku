@@ -1,0 +1,28 @@
+{
+  "slug": "odd-even-count-sudoku-6x6",
+  "name": "Odd Even Count Sudoku 6x6",
+  "variant": "Odd Even Count Sudoku",
+  "size": "6x6",
+  "variant_key": "oddevencount",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. The digit in each circled cell is the number of digits in the 8 surrounding cells that have the same parity (odd/even) as that digit.",
+  "tags": [
+    "neighbour",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/uo6-uls-x7p",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVV/b9s2FPzfn4IgUGADiM6SbP36L3WTYUCaZkuGojCMgLYYW6gkupSUuArSz97jkwxbtoZhGwbZ9On0+HiP1D2XdaK/1CLA5YViLBxc3nhCX39sP/vrPq0yFbOPScIun1TBZrouKnZH85m/89nlTubbTImLutpoE7PrD78JcZvJlWKSJek6rdij0TlzWKWZz9ICP0quNkzl2+obW6ksA8mqjWJrkyas1MCyamPa+XK7VdKUTO3kqsq+MV0gOeZQiNHPb9wZW+mszgsmi4S5O4/pusrSQiVsqXdv2Rv3PT73WKJNuJ+7Ss0qQ1AroiQRRZ0vlWH6sY0t9+JCVtbGoPokLdY0w8ZD6EY+KYooZa7YVpoUZf2kk+QXhQ37mckujtK9FR+vrsSjzEo1mju08+PFaM4dLriLr8MX33l7Ovw70dFi9NL8Eb80D/F88SqaPw8wPMC7+AXjTfzC3YDHc/6Oi4ngPl8IPnEsgeQOpQcRnhA+EReHKeHEEtNDREQ5vD2BpRxa8PN+wUBwid15frjDS1AhDpM8Hw8wod3lh+uWpdXPWH88yLqDrM0wHVgwGEwSDCahEs/YaEAyyryiYl0a77HhovFofE/jmMYpjdcUc4ltcSahcKYRj11s2TQSjlVncYBDD7GfFocwXgR9FkeucMceYfwK14FCy/uBcGzJhJHT73L6JzmDLmeAnLZmwi5wm9MJER918RHi7ZkS7mtwoi4+8oA7DdEEeAqM4j5RiTMaJzT6VHpg38TRaO751E7a6z9ga4u72jyik8AYXce50SaX2eF+pk2hzNG9KiqjODzDS509wLI0PybHCeJag/eoTOutbRc9Ml0X2qjBR5ZUyXoofqlNcpL9WWZZjyi/1hIij6n2hetRlUl79/S695hcVpsesZQVunW5Sbf9TNiUvoBK9iXKL2hb/dyHml9HfMdHfKXzLcfxomn5tidFcXMhml/RF46al2h+R1P6EO97mO1Mc86FR96gUBfw8gA/0XOLZi3pjIFvgH00JMDPgD2XNrfxvLkX3K72jmZbyHP9BMWtGnsPvUvUNOdHu9I+6bR1y1mDXwyKDg+irf5OtIWtaItORXdV/c+io8Vreyrjf/TncNy3/11b+1v/7zrnaTNoPtAD/gM76LOOP7Ma+DNT2QXPfQV2wFpgT90F6txgIM88Bu4vbGaznjrNqjo1m13qzG92qWPLzRcjQj8A",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "642513"
+    },
+    "B": {
+      "column": 3,
+      "digits": "563214"
+    }
+  },
+  "source": {
+    "booklet": "SM_202502_IB",
+    "date": "2025-02-28"
+  }
+}

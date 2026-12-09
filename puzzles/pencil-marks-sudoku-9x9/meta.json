@@ -1,0 +1,27 @@
+{
+  "slug": "pencil-marks-sudoku-9x9",
+  "name": "Pencil Marks Sudoku 9x9",
+  "variant": "Pencil Marks Sudoku",
+  "size": "9x9",
+  "variant_key": "pencilmarks",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Cells with pencilmark digits must contain one of those digits.",
+  "tags": [
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/ff3-3qe-sbl",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVbtb9rIE/7OX7FaqdKdur/W6/UrUj8QklQXJfySS3K5FKHIAQNubC+1TUIdpX97Z8bmMIb0XnQfToB3/Kxnnnl2PbPky4l+WApp4NeyBYzwsXybfqbn0M8g3BBXURGHXXYepuMoZmdB9pCzS4rA/JXPjlZBsohD0VsWc5112enZL0Kcx8E4ZAGbRLOoYNNMJ0yyQjOfRSkMYTCeszBZFF/ZOIxjAFkxD9ksiyYs12AHRfVM5R8sFmGQ5SxcBeMi/sp0CsHBhx7J9NMbs8/GOl4mKQvSCVMrxfSyiKM0nLB7vXrH3piH8O0DVc6eomLOFiTmfwmIqThy9lOeBJDKLHoM0xr7mSXLvIDQaREAnU5DpqeQnc7D+ol34v/Hx2IaxHkoTm4/Hxw+9J6Oer+/tz8pdT2Yvv18eHH9eXLzm7wwoveZMYi99Oz88CB++7H8dDbvPYZHoXOe6/E8DoNJUH66OVnF6bE3m09l/2Te96ZBauRfvCv/8eDiw4fOEPcDfqPOkEsuuAk/yUffeLWj/BvB/qjzXP7afS7vusPRiyivN6a3MS+7z3AddJ+5snl3yA+4sAR3+Ehwy0KgtwFsHwFgk8QHqETAaQAUQzUAFwHIZg24FLQBeAYCXgNou3hE628AX7Xy8InW3QDSMBGxmojXCitlO1kpibqRizTbCqVJ5I1spCIFzTjKaXtZ5GU3EWJvZmiRzmaGNrH/IRQ2SsJGSc8ldaZCb3zOqxbRspESAd+jZVYOaiHAJxfbrQHT8ClHZa0BaZCLBasNAFDdrt8JV/Agg/q6u4TKLqrH6d2wdybA7ZheKJOuV/COiVLR9ZCuBl1tup7SM0dAY5q+MHGJTEjEUsK0YSPQtl1hurAIaLsS+hHkg7YH/cmH5ULb94WSlS+MQpmVL4xCWZUvjELZta8ygQvEExf0OAfWDm3HAC6QRVwWcMELQ1yeUPg6YRzDBK7KF0ahcOvRVgZwVb4wAlft63gQv87TAY1uzeUiV0MXbijZkJtbr4ML69DMx63zd0G7W+fvQv5urReauJK1Xgl6ZZ2zxJwb6yPrPCXkiSVAtr2tCwuBbFhDWWmBEWzUApt2Q1vXp6tFV4e21MWm0ukM4TTBs6T5cf5bCPbO+vga6Ax6PvTQ+r6vszTMGvdhWmQhh3bKcx3f5ctsCsfaHR1DvFt1/ebMFpYuk3sI1oRirRd4Ku2JsJ7aAqNZqrNw7xSC4WT2Wiic2hPqXmeTVk5PcOhta/myDEB0ExpH2Tjehoos2rqndrCFJEEx3wLugwL+SOTzaLEdCRZ5O4Ei2E4xeAhabMlmOV46fMU7fKyTBe8MoXJwh59Lv1v2RPmxaqvrc1KUF3D+nXXLAR5/Q151tGQZFxH8fdDAWmPQocjRBPNoY97QPFr9ul8bYA+qjm+BeQtmu2OW591heSU40h9QADR5oh9BQpUe3oOAexA55I1lEgom6qO9JsRG2yMR64m/KAVCraWgWUlBqy2l1opSqn2/O/33dfijl2rj5N/6q1Kdg9UR9c9OnD9tYau62HX2g3rfTLbhPVUP6A8KvzG7D3+lxhuzbXynoDHZ3ZoGdE9ZA9qubIB2ixvAnfoG7JUSx6jtKses2oWOVDu1jlTNch+OOmR9Bw==",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "475183926"
+    },
+    "B": {
+      "column": 5,
+      "digits": "857491263"
+    }
+  },
+  "source": {
+    "booklet": "SM_202601_IB",
+    "date": "2026-01-31"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "pencilmarks-sudoku-9x9",
+  "name": "Pencilmarks Sudoku 9x9",
+  "variant": "Pencilmarks Sudoku",
+  "size": "9x9",
+  "variant_key": "pencilmarks",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Cells with pencilmark digits must contain one of those digits.",
+  "tags": [
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/2qw-oif-mam",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVjdb9s2EH/3X1HwmQ+iqO+3tGv20n10yVAUhhEoidsYdaJMttdCQfq39+5IU0eKirEBAwZb0vl05P14Xzx6d7jtvhykSvCrKwlP+GSqoiutCroS4ifycrPfrptX8uywv+t6IKT87fxcfmq3u/ViiRJwrRZLoYQUKVxKrL4PF9+XQki1WjwNfzRPw1WzXD3L4c+RrEbyonmC+6/Nk9CVaJbitZCZFIVYSZEVwCAlBoy9r+AhShIoUQBfmJdWiAnglDCDeeE+TKDmKpzYKJAnXIXDwQTUcQZPCRNITwkQBr6GYJmFxYAv2RxMgDC8JOAweMZiAtq3pBVhAtnUDr5AfkoFedP3pS/gvHmcJZihdCCt9nCZJYHkNggsWRLIwNl8FWUAcorBguT+9AUo5F7wRWnd7VmBC1Qs5NhCmYBz90xMVgHIiaEqmxezYV/ZvJhNnJpA8twMMNQW5Kwla4pJb3Qwg+fumAoXkyNQX4V1t6sM4SpUEqCcmFIlFqaXm/4cFmcQ+1wiABqZwyH15uESLjJ52HhayOsvRL9KWGwyGS4R+H2KVDGkcS3KQxqJX6WCTJ9aXbkAnfG9Uqxyx7WkLo9mwkOl0UTyJJz3Pe9xCfK+nwiBRIB0ajHtCrxnEy7h4nRmK1T6JFId5NPU6trGaZD3XMIV0JnKojTz/gxS5v14rGenMl9lHtJIAVNZZD8KJFh7Ec9b3l+wes4lXEbN2eNkh6F4ixEtpcr0GC/hyHEt4mzsnVRukQVbFR/jNqK56mgaj2Cr8yVYBsW9PbYes1oiGeQjPTYfflw6CegfFXWRH49dZClF2/fd16sL6Fr32IoebZRP3sC4cxqd0v0S2lI5aLr/RPeE7jnd35HMW9CTprVMMVBTaHwzLdMcggXpvJRpCWZBulTQTUMgIl3lMq3B5EjXtdTKjIWn1KkZC0+pMzMWnlLndqxOQRfAJ13QoaNjkC4S0AXGIV0Z6ILFk65Katy4cJ4kBV1mLDylxmKDtIb2H9OIdGWgy44t4BRQWJwFrLG0ukrUxdZVmvnhCbS1Qwl24Hiw3yIa1o6tFdGAH7sowgMYlF2vgvUqi1khZmYfZXEqwIkbENG5vy7cVIgGG+L2QTTYATeKFJz2gVz3hu4Z3QtyaYnnkMVimeU2t8ZP8f/iwDkLjlRi122vdof+U3uzFg2dxCTxHg731+veY2277nG7efDlNp8fun4dfYXM9e3nmPx1198Gs39tt1uPsfvr0Pb+4JtNf7P1Wft+4/2mfPQ49+3+zmNct3s4h+7uNo/+TOuHvQ9g3/oQ2y9toO1+XPPzQnwTC3HT3T+KxVJDSanxyFo3w3s5/Az1lB1q5fAezqy/NMMFHlnN8RbLAQmlQL4dyQ/0Hqk3hqmg3MER19BAfgTSGObqneH83iyHSylQz2sajaS47/4GrAYH/gak17CapWD2MG/Mqd7KUk07m4erR7hIGrhIReDiKv5juPXq2Xgi+Uf/F/Cq/+9q+Mmi8M1mW9dHEw7YkZwDbjS3LH+SXsCfJBIqnOYScCPpBNwwo4A1TSpgTvIKeDOphbOG2YWowgRDVZMcQ1U8zaBsEfUD",
+  "answer_key": {
+    "A": {
+      "row": 9,
+      "digits": "596371428"
+    },
+    "B": {
+      "column": 8,
+      "digits": "164835792"
+    }
+  },
+  "source": {
+    "booklet": "ISC2023_IB_v2",
+    "date": "2023-05-28"
+  }
+}

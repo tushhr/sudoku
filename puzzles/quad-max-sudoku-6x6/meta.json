@@ -1,0 +1,27 @@
+{
+  "slug": "quad-max-sudoku-6x6",
+  "name": "Quad Max Sudoku 6x6",
+  "variant": "Quad Max Sudoku",
+  "size": "6x6",
+  "variant_key": "quadmax",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. The digit pointed by each arrow must be larger than the other three digits that the arrow touches.",
+  "tags": [
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/xn1-ta2-w2b",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVVfb+K4F33nU1iW5mmsbhIgkEj7ALR0O1sYOqXqFoSQCQbSJjHrOC1N1fnsc22HLeHP/HZ/uwKck3Pj43sd30OazflTRhrwqVvEIjZ8apalf67+GtYiw1BGzEc3GZ2jHt2gWz0TuRsXXWxovI4YaWVyxYWPrntXhAwiGjBE0TxchhItBI+RjSRHLgoTuDAarBCL1/IVBSyKgERyxdBShHOUcsBUmmfMfLpeMypSxDY0kNEr4gmIwxz9iOAvn5wOCniUxQmiyRw5myrimYzChM3RjG/O0CfnHL5DWMIIrjmkoYKvRoMKUEFxlko0YyiiYsmEysKkxWFQt4IV81OToYqZmZJnwYqlZ6gFxax5moazqIilcGEo4RIlLGBpSkUIFcRUPLH5Gfna7ZIFjVJGvjysrju89XLe+uO5KUcj+9LKrqz7x+7j52/x71dhVdjdfnPQG/RCZ9n6rdO+cS8+u4MsvZPs+Sa22493o+FicL/0nNeL/qiWj75a9S+jxS/PrbtfK2P1EuE3qYyxjQl24GfjyXdsjgD+rmlvUnnLv/lv+dQfT95JfvcBmx/w1n+Dse+/YaeJ/TFuY1Ij2MUTguuacDEspeSBrSoCpLeEZymitZ0CQraWe9jKNQjW+za9hdMkMXG2k+pHArZrQwSkTKQ9vSz4xgm+eYL3jvGQVlcn5+hxCOWTvKrHcz1aeqzr8Vo/cwFl2LUmsese9h0QrnvEbkD6CjfgFagEFG5Cr3mOwZ5DHAs2CjBciWPXDO82iO3CnmgMmm6h6e5pqmI1Bs1GodlwABtNuwnPqy3Ua8HzqliNyznYXvG8VwVc5ODVANcBQ3H3usSOHmt6dHXpDXUuKpVx1dUOYj7/AqtDWhhMn4uYRnBYi/sOFwkTO/cskYJhOLc45dE0zcQCjGeqjQL7prN2IyUuyeIZiO1SEedr5RtHFLahEhkuEy7Y0ZAi2Xx5SkqFjkjNuJjv5fRCo6hcy58ZeEqJCkIRRGVKirB0r492iYmpXJWIGZVg8+kqXJeVYJPLCUhaTpE+ga2VtT+2472CN7iCAx6vMRwSAidN+Yzn5y2SXxp72BoSyW/AaHo+jvkzw8prxhjMA1o0ziIZgslzWLngoOf0ZOhgaLy/4L2OK9QpvMcC3DfGVAP4ALBsAPnAH+dDglUCbT1dQZNEkaC6hxJmUOYY72wUqUKgcNFiOWUcLVNGEfibhYDUthAFTSEK7RdSVKoKMW9+em2E/ss6vMm7eXX2P/pX2LX0/89B/6fVbIp25+InHf8R3KeP9D2wP2n9negx/kSX70T3+YOWVskedjWwRxob2P3eBuqwvYE86HDgTjS5Ut3vc5XVfqurpQ66XS212/DjSUWjHw==",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "digits": "364512"
+    },
+    "B": {
+      "column": 4,
+      "digits": "314265"
+    }
+  },
+  "source": {
+    "booklet": "SM_202601_IB",
+    "date": "2026-01-31"
+  }
+}

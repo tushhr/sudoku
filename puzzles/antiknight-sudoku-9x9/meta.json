@@ -1,0 +1,17 @@
+{
+  "slug": "antiknight-sudoku-9x9",
+  "name": "Antiknight Sudoku 9x9",
+  "variant": "Antiknight Sudoku",
+  "size": "9x9",
+  "variant_key": "antiknight",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. No cell that is a knight-step away can contain the same digit. A knight's move is 2 in a line and 1 to the side, as in chess.",
+  "tags": [
+    "classiclookalike"
+  ],
+  "short_link": "https://logicmastersindia.com/s/a2f-4nf-6qj",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVdb5swFH3Pr5j87AdswHy8dV27l65bt05VhaKKpGkblYSOkLUian97z704w5BM1TRNmgjm5mDOOb7mXlbr6/J+LRMcfiw9qXD4scdnHNDPs8f5vC5m6Tt5sK7vygqBlJ+Pj+VNXqxmo8zOGo8yoYQUGqcS4xfR8osXhhXub5qv6aa5SrPxs2y+d2Hchd/SDcbTdCN0LNJM+HiS6aTwNQGhAxgCgg4IAgKg/wvgGaYDwiFgPAIiB2DZuAMiRQCtYAuwiuMjZo7EAfyBsTgcGIuHi0uY1DGWRIMZyhtaVR6zOMJKDXOkNCPOepQe+ldtZh2/qk2tY1gFfXVskuKtuuTxmEfN4zl2UjY+jx949HgMeTzhOUfYYBUbqZJEpBqMSSI1mUeMq9QaGaNYh1L7WCbFeEl1iN2gOFRSGyyEYhNIHSFdFEeR1AmsUpzgVfawFcQfg9+z/B74leVX4Kc3jbXAH1j+APyh5Q/Bbyy/AT/tN8UoE520/LhCC0ljHvJvce0jtjwaPO669Ha+QWz5NfhdP7rND67Ig9X1oetbn4byYNdloGusroGumx9jdQ10jdU10HXXRa8+x9A1VtdANyJdbNoFb90hjwGPhrc0otIdjTL4pRbiHuH/haBFoQuJVVlcrdbVTT6diZSbmGRsuV5MZpVI62ptkaIsH4r5sj9tfrssq9neWwTOrm/3zZ+U1TWROzce86LoAasf67zqPzydV9OiD9XVvPc/r6rysYcs8vquB0zyGh18dTd/6DPNlnXfQJ33Leb3+UBt0a35eSSeBJ+Zj/QG1OGTtDmTzce2ZW6/BbI5Q4v/lG4/CdTnM4Fewg2Bp2qER114wfcpOrTd10N8amOElwjb3FydtMiXNGvOpSC19/w0hWJR/oTd1g39n5aLCRaUCScl7R3rbSuB1/vgLdN+Z5rC1jRFe0zTWv61aW/83O6J90ff2r9v5m92hydbdmW1t/IAb4uvj+6tMovvFBrwnZIiwd2qArqnsIAOawvQbnkB3KkwYL8pMmId1hm5GpYaSe1UG0m5BZeNR68=&a=RZFhCsUwCIPvst/+qFqrnmXs/td4bVJ4MAib8Yth7/vJ/3l0qPQjW5csaIpBW/SoDkmoikNdJnRKQZtzG5ybcs+uz4J8u3y7fHcJ6OV4cO5Jvxc53uBa47MPbLsidDOOZyPO6iYc0lSApyF/OpzzzhKwWYBNVgxeEME3WoKWaFCWInYZ0IsVFi/LAWcagpK1k22Kdxb3infWQl4l8podOrDXC84uWLp30PlR3w8=",
+  "source": {
+    "booklet": "M202501S_IB",
+    "date": "2025-01-01"
+  }
+}

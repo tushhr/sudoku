@@ -1,0 +1,28 @@
+{
+  "slug": "outside-parity-sudoku-9x9",
+  "name": "Outside Parity Sudoku 9x9",
+  "variant": "Outside Parity Sudoku",
+  "size": "9x9",
+  "variant_key": "outsideparity",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each number 'N' outside the grid indicates that the first N digits from the corresponding direction have the same parity and the digit in the 'N+1'th cell has the opposite parity.",
+  "tags": [
+    "outside",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/dea-dxn-m03",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZvi9u4E36fTyEMpS9OFEuy4z/vttvecbBN9273KCWERZtoN6aOlbOdNs3SfvbOjJyNbOdHuYODH0nsyWPNPM+MNLKa3cp+2nEhuRA8innIBXziNOZxFPJUZfQLCQ/5bdGWJmfvd21TrAy71nXRfmU3FINl+4yZvd5sS8Mvdu3a1jm7evc759elXhqm2ap4LFr2UNsNE6y1LGNFBTejl2tmNluItDRlCSBr14Y91sWKNRZs3boxzl9vt0bXDVIt2/IrsxUEBx8aUtsvL+QlW9pyt6mYrlZM7RWzu7YsKrNi93b/ir2Qb+D7FodXu829qdnL2UscQzk9UxfVqljq1jROAeIPRd20bOaENC4TxJe2rk2zteBRPcLT2izbwlZsrT+7gI3eGLZ11UJRiM1+Ee0xp7VGFsPsdmuboj2OfQU6+fsZf9BlYyZznBmYp8VkHoiABxJ+Ilh8D9wcBt8JzhaTp8Of+dPhLp8vvvHDXyczPZk3+RNcZ/lToKZBPsdYgqLxQCVDIEUAQh+BKEQg9gA5HKGGQDQIGotBjCkBkQcMdSQEeEFTYvFcUsrFB8gl9QDKRXlANtCRUXIeS0Ys/oihiwgp/8xHyCnxkXggRYSkduojFNnTLwR5eXqFoAy8sghBXv4YSbX0I0tS6OuRo8iKvLzMhaJZ8zNV5OWzu+XS8xrWWESjyBF5+ZnGVHdf4WiJiJiy8NljqrPPFZNmv84xcfljpiOvZLiUREJV9TW7peKzZ8PeEdmoGtmwe2RImXpc0q2f3hjS40WW4bCDkoTiXAQ8gmZxa5m4Xh8R6HBBff4R+twNj3mga9gk725ge24h2LPb+Ak4/krukq63sHPwg6LrG7qGdI3pekVj3gKRTFIuM1ArQXUWcSWAGGy4cyWhYmjLKVe4a6AdSa5ikIB2nHKVOF+4c4XdiHYW8gj7BWy48wjXM8ZPYUfEmhNXAlxQN+JSwAXzRVwZcMG6Ja6YK9xp0J4K4HK+cAeuzjdTwOV84Q5cna/EmJ02CdqecYjp5yW7mBJiyi4vCXn5elSXl4KaYN+RDXpUV5MEtR1tqA+uT7JBg1+fpNOQgIak05CABj+vpNMA86JwVZMNGlLUAJP2gabukq4RXac0pQm+KiaTeQzvnMEn/f9C8I14s6sf4JgB78TuODKz9UaXp/+Xtq5M7f03VVubAF6XQWPLu6bzz+llywlzx4MeVFq7xbNEDyweK1ubs48QNKvHc+Pvbb0aRP+iy7IHNH/vNIj0oWVRL8s+1NZF7z81cg/Z6HbdA+51C0e5Zl1s+5GgKH0Bre5L1J/gaNKPfcr52yTYB5NgaTfbYDKXHNpBpHggyfLDBT/85na548mFH/6AE8m7/HiAwWPJPKBNCfYTGirBfHsyP9BztC67DTMEe+ZedhGYH8EcbnCH63x+uOUBEr6mAGgGG/sZZDtB+B9E30Ni88ArjXvSyesYcV+8+JluddKNptON1lB3lxjqdhN7d/UfiM4W39zUhP/ocOi/QP7d2+Cn28u+az9bn+1AgM80IaBnm63DR/0G+KizkHDcXICe6S9Ahy0G0LjLABw1GmD/o9cw6rDdUNWw45Bq1HRI5ffdfDEh6wc=",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "531972468"
+    },
+    "B": {
+      "row": 9,
+      "digits": "853469271"
+    }
+  },
+  "source": {
+    "booklet": "ASC_SudokuPages_Juniors",
+    "date": "2025-01-14"
+  }
+}

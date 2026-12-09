@@ -1,0 +1,18 @@
+{
+  "slug": "antidiagonal-sudoku-9x9",
+  "name": "Antidiagonal Sudoku 9x9",
+  "variant": "Antidiagonal Sudoku",
+  "size": "9x9",
+  "variant_key": "antidiagonal",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each main diagonal contains exactly three digits.",
+  "tags": [
+    "classiclookalike",
+    "diagonal"
+  ],
+  "short_link": "https://logicmastersindia.com/s/gq4-3mn-19v",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVNT+NIEL3nV6z63Ad3225/3BgG5sLAMsMIIStCTjAQ4cSMYy/IEfx2XpU7oZ2EXXFZjRy3n5+r36tuuyrL9qZ6aGWCw4+lJxUOP/b4jAP6efa4mDVlkf4lD9rmvqoBpDw7PpZN3RajzAaNR5lQQgqNU4nxq+jlxSvTCs9X3Y901V2n2fhFdr/eYfwOf6YrjKfpSgS+SDMRYybLSRFEREB9TYQhEYFDcASZrYlkS8MoInyH4AhHNGJbJyJhF5fgKY6L8tg3chmOcSYpxc6hy7BT4jCaY4zLsPlmFrZG8QZd8XjMo8ZmqdiXPpkqjcBE48ajGzy+wMbKzufxK48ejyGPJyxxxBJGKlobKyRSK80YV6kpD8I6lNqPe4xPRofImHCopDZBj00gdYQdIRxFUifIhHCCD8vDmkk/hr5n9T3oK6uvoK+tvoZ+YPUD6IdWP4S+sfoG+rHVx0erk14fV3gZq0P5W177wFZHQ8ddl17HG2Crr6Hv5qP7/cEV+2B9ffj6Nk9D+2DXZeBrrK+Br7s/xvoa+Brra+DrrstYXwNf+kwZwzciX7y0S351hzwGPBp+pRFV0miUIV8qaPcI/ywGHQNNQSyr8nrZ1rf5tBDpbV4uC8ncop1PinpAlVX1WM4Ww7jZ3aKqi72PiCxu7vbFT6r6Zkv9KS/LAbH83eb1cPJ0Vk/LIdXUs8F9XtfV04CZ5839gJjkDRrq8n72OFQqFs0wgSYfppg/5Ftu8/c1v4zEs+Az86mdc8tN0u5cdt/6lrVuzrI7R8/9nq57NDXeTKDNcEvoO5cGPnLwJUcQOrT9zwM+tRjwCrDfnuuTnvk7zboLKcjvC88mKObVP8i4z4fup9V8gjVlwtmV/onNbmOHb/zgX/NGmG/TtrDPmtCerGkx/0PW/XvxPvX/91Gr/0RH33SR7uw/28WzrcOq3luKoNfVSP/5G3Jv0Vl+p+7A71QY+e0WGdg9dQZ2u9RA7VYbyJ2CA/dBzZHqdtlRVtuVR1Y7xUdWbv1l49Eb&a=LZDLFQMxCAN72TMHGzCfWvK2/zaCpT3NSxZGwr/fs9cSfWS4xcH4WLIv95ICVQJ0zu8m9fuuyj01adC5ryEJptilKb+bfb9dDng4Z8EcS/qt6LVmji94lfWULWxBahuuibjqSbimCbji8V/P6K/GN0acR7lj3VnB+QLOBG84D2seXnMKscHYoCUS6uBeLvyZfNbk1UlLMqgWwdbFByyDuvh8ddCz2LoSzirImvc1yzdHOiHrGvX7/gE=",
+  "source": {
+    "booklet": "Happy_New_Year_2024_Sudoku_Contest_IB_v1.5",
+    "date": "2024-01-01"
+  }
+}

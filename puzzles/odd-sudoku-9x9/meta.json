@@ -1,0 +1,27 @@
+{
+  "slug": "odd-sudoku-9x9",
+  "name": "Odd Sudoku 9x9",
+  "variant": "Odd Sudoku",
+  "size": "9x9",
+  "variant_key": "odd",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Cells with shaded circles contain odd digits.",
+  "tags": [
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/awb-tdp-vmw",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZbb9s4E333ryAI9I0oRFEXS29pmiwW6G03WRSFYQSMrcRCZcsryV9cB+lv75mREl2LYj9ggYUtanREzpnhcGZUHtb514PSDv3NXOGOn6fnfLnzgC+HcUddp1WWxOLjei2ueKGIjpG4ONrtPkvU2aHa5EUs3r3/XalPmV0lwop1ep9W4q7It0KLKheRSHe4JXa1Ecl2X30TqyTLAIpqk4j7Il2LModsq3pOvd7u94ktSpEc7arKvol8B+VYw1OK/OGVey5WeXbY7oTdrYU5GpEfqizdJWtxmx9fv3Lf4n8OplI8pNVGlBu7xrtVWqyypMTaXWWhL4dnzFi+Vh8vL9WdzcpktiDfcS1nC6mlki4uLZffZb178jvD0XL2ePozfjzdxIvlkzr91YrzVryKHzF+iB+l8WW8kG+k8pQM5FJJj4FIgorUA5gT4LWA7xAArhfAEBC2QKAJMC0QBgTA4heAlfotMGelHZZ5OJgRDVkitjRoAe2wkrPWGe0MF2mHV3WItDNk0prnzLsIz+k4oF3W3NkFbZi9s3PauEN24w1t9qKhZn/EFbDmroUBa+56EbDNL3uO8GoO8pfnIIdK2gKn9OYK+VFhHgWKFBsl6xN4865BybUxSjEcoSGpHqPk1AiNJtkicmWE1rH0J2zWzk8W0JEaw3oadidt0YZO7gQ86aX2KJoTMAVwDHPeDGAE6JLD5PJ4jfRUJ8PjWx4dHn0e3/GcCwTUdSPlegiTizrgGeXSmSHZD5UbwgeSQ42yCcNJnvvKjRAUkqNIGV2vxV0Zt16LuzJevRZ3ZfxmrXHBheAzF0oxHRqSAwdc2AHm8sCFnWauuTIUI9LjuOCq1+KuDOUIyQZ1nnaPuTxwNWsDlPugsTOAj2HDFRJXx6+w1o875GYfQuxD1x46mizDdypALMP+sPGXeo1u/NXwVzc2a7K5sz+6sVPDTqoMLPt9v6g+sIw9pBPHMvZBky8I2mcO3TmPHo8BhzSkejybLTyfW173F/y3EGo7Tbv9kBdbm6H9NM/nebFLis5zsquKRKITyTLPbspDcYc2LGPuY4qx3WF7iyVdKMvzPfXKHpje7/IimXxFYLK+n5p/mxfrgfYHm2U9oPz7YGFkF6oTswdVRdp75mrUQ7a22vSAW1vh+6TcpPu+JmxK34DK9k20X+2Abdv6/DSTRzmTq3y7lzNUEXweUaeP4tOZOv1Wd6LnTwJ1+gOt/n38/GVA/X4huQqhhvBUF+JFK37m9ySdN03NgfyhblUexC8Qe+Xs9ClenK6VJLY3vJpEuc3/B4tra+gZ9t7Cp4Xs7Er9prGtoaNCePYro01rNIm10SQNjW68+peNjpZPdVT0P/rk6nbm/6/8/7KeHJvMy4vJ5AM8kX9AJ/OswUepBnyUVEQ4ziugE6kFdJhdgMYJBnCUY8B+kmakdZhpZNUw2YhqlG9E1U25xXLG0g8=",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "137642598"
+    },
+    "B": {
+      "column": 5,
+      "digits": "376845291"
+    }
+  },
+  "source": {
+    "booklet": "ASC_SudokuPages_Juniors",
+    "date": "2025-01-14"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "inequality-sudoku-6x6",
+  "name": "Inequality Sudoku 6x6",
+  "variant": "Inequality Sudoku",
+  "size": "6x6",
+  "variant_key": "inequality",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each inequality sign (‘<’ or ‘>’) between adjacent cells indicates the larger of the two digits is on the open side of the sign.",
+  "tags": [
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/6xf-uof-vqa",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVXtiuM2FP2fpxCCQgtiiT/iL0phdjotC7PT7c6UZQhhUGJN4q5tpbLTyXqYZR+jfb19kj1Xdpo48VD6QWLl6tyre48kn5tqk+r3GxHi40ViLBx8vLFvn2BMX/o4eG6yOlcJe1Wq3zYyz+oP7NquZcE2YBdbWaxzJc429UqbhF2+fiXEm1wuFJMszZZZze6NLpjDas0ClpX4UXKxYqpYI9NC5TlAVq8UW5osZZWGLes2pl0v12slTcXUVi7q/APTJZJjjQ0x+uEr95wtdL4pSibLlLlbj+lNnWelStlcb1+wCwrEdEe/ypYl+/rzpz++/fzpT6YNg/kdzG/YXNUPSiFP+it2UNaWX4W1abaQtaosz1yapTJM39tZ/aBbngirwM2Ceo0kVZbCaqOo5Avx05W4l3mlRlM6Vzyz0ZQ7XHAXj8NnH3l7K/yjhePZ6LF5mzw2d8l09iSaX/ZmtDevk0eMV8kjdyc8mfKXXPiCB3wmuGeBswMgIsDjqE31BJ+MCfD3QOASMNkDoY04WBLZCDDeAbFPAPi2AMg4ltLtjlIouDS4qLtrvCI1F+6O2mTA4UZUEIT3F9atsLmGHHEMB4ofO/yxA4c34HC8Zxy2xpDDo10P1fBp90MrJsFzDrqEk1Q4sB/ssbl2vMHlisaz4/d2HNtxYsdLG3OBA3b8SDgTHICLw5/EwqH7IjvECxZh/2RHEHeMDZAdu8IdY/uw8StcB/wJD0LhBGBmbeQMupzBUc6wyxkiZ9jlDF3YbU4nQnzcxceIj7v4uM/Bibv42IPdcYh92LgBF5t7Z7d4bkffjoHdekhv/Wg09QLbstrPf7BJgl0/u9KmkDmk2M3PtSmVOZijIxjFoUpe6fyu2ph7dAmeWE0Li5WbYo4lh1Cu9ZqaUQ9EO9BGDboIVOlyKH6uTXqU/UHmeQ+o8E6B5CG0yMwi70O1yXpzK8MeUsh61QPmssb/QLXK1v1MOJQ+gVr2Kcr38qhasd/z04hv+YgvdLHmuFTciE9dL06aM9H82PaVXXsUzc9oe6+T5pa63pSj41gt2CBIC4L4y3xn/WSdd81pDPsKdoB2CPMW5pE0mzfJtLkRnCq9tOvJ5IX+HWxbJjQH1zn2M+UHJ9J6uu7dFSRJn1nCO8cAbW9Pm8yWNlnHtLt9Ee32Pu8u20T/K+l49tTeiPOP/noOe/6/a2R/q/htpzptBoUHeEB7QAc11uEnMgN+IigqeKopoAOyAnqsLECn4gJ4oi9gz0iMsh6rjFgdC41KnWiNSh3KbTobWesL",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "463215"
+    },
+    "B": {
+      "column": 1,
+      "digits": "456213"
+    }
+  },
+  "source": {
+    "booklet": "ASC_SudokuPages_Juniors",
+    "date": "2025-01-14"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "thermo-sudoku-6x6",
+  "name": "Thermo Sudoku 6x6",
+  "variant": "Thermo Sudoku",
+  "size": "6x6",
+  "variant_key": "thermo",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Digits along each thermometer are strictly increasing from its bulb to each of its ends.",
+  "tags": [
+    "line",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/uvt-eae-xt6",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVR/i9s2GP7fn0IIChuInmU7dmwYI73ejcHd7cddKcWYQ7F1ialtZZLcXn1c6QfZvlw/SV/JDontjA3GcKI8fvTqfR8pel7VFuJ9SyJ4ggVxCYXHD1377T/7567UFU/Q3ZbLWqBbuw6FjyG6eGT1ruJk1eqtkAm6uv6ZbLXeqeTsrBKbMq+Z0lyqsilK9jIX9VlVfuBnP+ai0VzpH26vPdfzXEpWu131CeUVU6rM9xVkW3H18oX3Gj6roih1KRpWVZ9eeOdIbzkqyk2pFSobxFm+RV+//AksKKw51Pz65S+ktmzHCyT5BlaiulUarTlSWpa5hnJlk0vOQNwGPUhR25x5KfO2YtJkW7fV2qTRwk4Jkx3xpvhOfW9UkV8uL8kDqxR3UmrPz82cFFNMsAdfirPPuD9j/NnSceY8db8nT919kmbPpHtzgLfJE4w3yRP2Ypyk+BUmAcEhzggOloZYYMhvchK8cA3hHxGRIVaHJeE0IvIMARL2xHJGBIYI9gSIoVbSu72kiGAmpfh4fwv/tIa4feHFbAKWXdrFnh3vkjQNYrKISUTJEtalS59EPgkpWdAsI50PZ0C613Z07biw45VdfgEKaLAkdAEyPFAHiWgEOzQ4gmNf0h4v4QLHsC+DY494rm8x/BKPwvYMH0aEhnCgFkPOcMgZTnJGQ05QTM3hWewB7nPSJcTHQ3wM8fEQH4810HiIj33Ag4Y4ALwADJt7a7d4bscAxmfHSf3QWrF//gM2l3Fw0o2QNavgUg7v50I2XB6980ZLjuF+YiWqe9XKB5ZznNjbTSzXtPUalhxTlRC7qmzGceWmEZKfnDIkLzan4tdCFpPsH8HqI0L90TIQeUwZt1ZjCsw9erd3c8TUTG9HxJpp6G9qW+7GmeBQxgI0G0tk79mkWn3Y87ODH7GDoentsJPaRmr8HyfdinQ/9e7bNwrS/Qa94DrpbkwrSLG1F9x/G+QBvDjAt3beoPPBwi7gG8AhdACA7wBOrdr9mqTdHcGm1CubwEBciw8gt5di3kHsGjaU4qMj6WeGRjZUNBZfWcX7iRO6/YNuA3vdBk11Dxszuvs/9P7qfxAdZ+Au85e4/9yFj9vfvJv9m5Z1wtukC21MZIo5j4PXhDxpN6BPOA7Yk84a+Jm5gJ/ZyBScOwnYE2YCduonoOaWAnLmKuD+xlgm69RbRtXUXqbUzGGm1LHJ0uwb",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "143526"
+    },
+    "B": {
+      "column": 5,
+      "digits": "562341"
+    }
+  },
+  "source": {
+    "booklet": "SM_202501_IB",
+    "date": "2025-02-14"
+  }
+}

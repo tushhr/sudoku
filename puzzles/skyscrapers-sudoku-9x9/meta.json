@@ -1,0 +1,18 @@
+{
+  "slug": "skyscrapers-sudoku-9x9",
+  "name": "Skyscrapers Sudoku 9x9",
+  "variant": "Skyscrapers Sudoku",
+  "size": "9x9",
+  "variant_key": "skyscrapers",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each digit inside the grid represents the height of a skyscraper in that cell. Each number outside the grid indicates the number of skyscrapers that can be seen in the corresponding row or column. Taller skyscrapers hide shorter ones.",
+  "tags": [
+    "hybrid",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/v35-hno-x87",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=3VVNT9tAEL3nV1R73sN6/bX2jVLohX7QUiFkRcgJBiKcmDp2QY7gt/Nm1iaxY1RV4lQ5Hr15nt2ZWftN1r/rtMyk49DPNVJJIOn5Ad+Oo/lW7XW2qPIs/iAP6uq2KAGk/HZ8LK/TfJ1NkjZqOkmEK6TQfE+fxbq+Ku5q8ZwIR0gHzzfNj3jTXMbJ9Ek2v7bQbOHPeAP7Nd4INxRxIgKslFg/lcJTRPhbwg+ICLdEqInwtoRxB0QUEYEKO8JRnCbaYbQ/yON4DjHo7ZXxOZPZYQIz3Md4vfLQlsPNXbA9ZqvRqPZDqQP0onFuAV6AQjpgN9KvmGLgW15p6TptjAeezoHXKsSgeMYuMEoiHGqpDeKNgmOQLMICclwHq3XnuNiWOmUngBN2Togw04Zp32BnnKt1Ijjok50AX1K3taYNIpytdTw4OHrr+GgL79IoHMAZXrtsXLaf2Cq2PtsTPqQjtudsD9l6bAOOCenDmUwSlE+f8PDy/18WgoOmxLrIL9d1eZ3OMxGzJCVzq3o5y0oRV2XdMnlR3OeLVT9scbMqymz0EZHZ1c1Y/Kwor2jznQcPaZ73CDtjetR8Uc7zPlWVi56flmXx0GOWaXXbI2ZphXm0vl3c93fKVlW/gCrtl5jepYNsy23PTxPxKPhOXJqFNK+iuDmVzWer/m6yyeYUA+tL3A04mlqJgM75i+VppwGP7CqjgM85gNhDG4BxSGPOYsALQHs4lyeW+R4nTSgFpfvIqwmKZfEH9fIy9ufFcoaOErFzJvZJW1yXAno5+FvVblt1C23RhEaKpl7Giz57t6LV9Mm+FPVPfx1vTdp3HDePre6KclR6oDv19dlRmbX8ntLA72mKEu7LCuyIssAOxQVqX18g9yQG7g2V0a5DoVFVQ61Rqj25UapdxSXTyQs=&a=RZLNqQMxEIN7yXkOnvH81hLSfxtrS/t4EBA20ietyff7k//fR9eS/MhRlYC2KHTEruqSDVVxqNGnmzl1KWhIQ1Pmqm3em9Nnf/dFnzX5Nuzbi/yt7NvN3B72+WLOjRzfzLkz58E+T3Jjv+rkRdAXSV4U+dHMxZCfi/xU8vPdV4u+UnLLyKvNXDm5FeyrBN8bNh9Qg48dikwY0GfpTb5Dz87Lz41TOpwZcGZiQxYtDeYZeJln36WcebevmqdBoBcCrXC2Ad2OeBPdiaLh1wwfdQKWSVimAJs+8fvv+T0=",
+  "source": {
+    "booklet": "M202501S_IB",
+    "date": "2025-01-01"
+  }
+}

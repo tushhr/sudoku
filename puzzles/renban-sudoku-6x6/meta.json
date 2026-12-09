@@ -1,0 +1,28 @@
+{
+  "slug": "renban-sudoku-6x6",
+  "name": "Renban Sudoku 6x6",
+  "variant": "Renban Sudoku",
+  "size": "6x6",
+  "variant_key": "renban",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each marked region (or line) contains a set of consecutive digits. Digits do not repeat within a region (or line).",
+  "tags": [
+    "consecutive",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/gd6-bmy-mvp",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVXbbts4EH33VxAE+kYEpq6XtzSXxQJptttkURSGEdA2EwuRRK9EN66M9Ns7M1RqSfZiUSwWsqijo+GZIaUzbrYr87wVMRx+IqZCwuFPAzqjKf7wkHDe57bQGfukq4Wq2B3NY9EuYlc7VW4KLc63dm3qjN18+F2Ij4VaaqbYKn/KLXusTckks4ZFLK/gotVyzXS5sd/YUhcFkMyuNXuq8xVrDGBlXYybrzYbreqG6Z1a2uIbMxWIwxwKqc3LO++CLU2xLSumqhXzdj4zW1vklV6xhdmdsXfeJfyuMLxU9TPQ+BDmVFblVQOFNtoy84hMo5dbm3/VLndzxi7pylaGVcayWkMtlr3kdg0VKBI6E39cX4tHVTR6MsPNgnM+mXHJBffglHz+nbut5t+JTueTffsp27cP2Wz+Ktq/DjA5wLtsD+NttudezLMZf89FIHjE54L7RICSJHnBgykSkO0nQRHhgQgpojcl9JAIegRNOT9kiSiipxGTRo9IiPB7xHhKEo7SpuO0KUX81IAlS1r4l7eFx4KrGt7zwx18YRbi3moNjx7AtGua7NF4DxspWp/GSxqnNIY03kCCIBFhwjNQAgMEDiVSpJJQLEXiUCRF7FAoReRQIEXYxQUiCdzcQKSIIPkVyEvQl2HKMw/WFqZC4g4ijuErQWnEkE/iriBOPeFNfcJwFZ4EMeSjWMgIyiMMmlGnGY00sUjCoBl3mrEH2GnKBOLTLj6FeFwo4WENMu3iUx9wV0MaAIaX5cHiPtP+XtAY0BjRnsb46U4mMz+iZuKO/4DRR123uTV1qQrwU3d/YepK1717Xdlac7AWb0zx0GzrR+hCPCNjCuKqbbmAKX2qMGaDJh6Q+VNlan3yEZJ69XQqfmHq1Uj9RRXFgGj+3ioosk8t83pZDClb54N7+soHTKnsekAslIUO3azzzVAJNmVYgFXDEtWzGmUrD2t+nfAdn/ClKTccXir+PWDrSrP2XLS/OWO/9TjR/gm960PW3mLrmnEyKpiM2lII8MrFewA/03NEF113mAK+BRxB+wH4BeDY9O3HbNbeC46p3pMAQl6ar1CuKwXvodgFLGjGe1vinnQ9uMuIzeKcKn57MK4bovxD3Qhd3YjGdXcLw7rdC324+R+KTuev7pVMf+kPpN9Tf7VFuk72r5bfdbYz9UnnAX3CfMCeNFnHH/kM+CNHYcJjUwF7wlfAjq0F1LG7gDwyGHD/4DFUHdsMqxo7DVMdmQ1T9f02m08I/QA=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "261453"
+    },
+    "B": {
+      "column": 3,
+      "digits": "421356"
+    }
+  },
+  "source": {
+    "booklet": "SM_202403_IB",
+    "date": "2024-04-05"
+  }
+}

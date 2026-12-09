@@ -1,0 +1,19 @@
+{
+  "slug": "distanced-alternating-lines-sudoku-9x9",
+  "name": "Distanced Alternating Lines Sudoku 9x9",
+  "variant": "Distanced Alternating Lines Sudoku",
+  "size": "9x9",
+  "variant_key": "distancedalternatinglines",
+  "rules": "Classic sudoku rules apply. Adjacent digits on grey lines must have different parity, and have a difference of at least 3.",
+  "tags": [
+    "line",
+    "neighbour",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/hnv-ko6-w1f",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVdb+pGEH3nV1T7PA/etb3+eMtNk76k6W2bKoosFBlCEhSDU2OayIj89pwZL/UHtNVV+1AZlsPx7jkzY2bYbB/Kly0luPyYPNK4/NiTdxzwy3PXzbIuFul3dLatn8sKgOiny0t6zIvNYpK5XdNJprQiZfDWavqhWn31IbTG/V3zS7pr7tNsuqfmtw7GHfw13WG9TnfK91SaqRgnRY6UHzAB9QMRGCb8HhEzEXZEKEeijrByxHZEpEdHYp+JpEeMNeKQCU7JEUk0EtWeHW3Rehy8NpLfgJFTPWvdphz0GUnxTy/USkvF7mS9lNXIeoOCUuPL+r2snqyhrFey5wJ11rElnSQqNVBMEjIaNQLGJxmDXBmbkAxbM8ZvxYQoG+NQk7EIkrENyEQoBeMoIpMgQcYJflEeqsr6MfQ9p+9BXzt9DX3j9A30A6cfQJ8fonhB3zp9C/3Y6ePXapJWH5/wQhlFh+N3vPGBnY6BTj8vLrtgC+z0DfT78Zi2PvhEHZyvD1/fxWm5Di4vC1/rfC18+/WxztfC1zpfC99+Xtb5Wvha52vhG7EvHtqtPLpzWQNZrTzSKM2yMKYgoMCnMCScjzUlIVovIY0KaI2vCcURRQEh4iCiwFIYT6f7ySRDmjwA+heO/p8YDBjMELUpi/vNtnrM5wuVyggi4dbb1WxRqbSuto4pyvK1WK6H25ZP67JanLzF5OLh6dT+WVk9sHjvxlteFANi8/s2r4aH58tqXgypuloOvudVVb4NmFVePw+IWV5j/m6el69DpcW6HgZQ58MQ85d85Lbqct5P1LuSd4bfBhmez0nanFHzQzu8DpOcmp8xoH9MDwOdp3SmMIJkjshWA3jRwVu5z+jczUEP+NphwDvAtjb3Vy3zNc2aiBS7fZHTDNWq/APhttHw93m5miGhTPVK0t5xsbV7Ex6MZ/8UtN8FzbANmtGJoDmX00Hf/FdBw27fPhPvm/4p//1/wN8PFUyHd9d2ZXWy80Afmm/Inuwyxx81GvijlmLD464Ce6KxwI57C9Rxe4E86jBwf9FkrDruM45q3GpsddRtbNVvuGw6+QQ=&a=RZFZCgMxDEPv0m9/jNflLKX3v0YTqVAYEHasZ03yfn/k/730ecReclRFoS0LHXHoylzVRwKqUlCThLo0dNk3ZW2/c3NyLcizJM+aPDfW7pz3pN+LufyXx5eceMCxwbhxqzP8Yd2zg7qIQ7obDugCQsELZxXwBcNEYTIalFjYk/YsNLNhz4E9F9uLWUpBKSatgaGYrHltbbA3kzXvorl9SBlShpPDSNOgDP92Hc0NUDbZLNh3YN89Ie7bfr4=",
+  "source": {
+    "booklet": "Happy_New_Year_2024_Sudoku_Contest_IB_v1.5",
+    "date": "2024-01-01"
+  }
+}

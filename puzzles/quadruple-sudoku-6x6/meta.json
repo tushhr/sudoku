@@ -1,0 +1,27 @@
+{
+  "slug": "quadruple-sudoku-6x6",
+  "name": "Quadruple Sudoku 6x6",
+  "variant": "Quadruple Sudoku",
+  "size": "6x6",
+  "variant_key": "quadruple",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. The four digits at the intersection of four cells must be present in those four cells.",
+  "tags": [
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/du7-r20-uhh",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVRRj5s4F33Pr7As9c2qAgQIvE2nndUnTWfbnVlVFYpGTuJMUAFnjfmaYTT97T2+EAWSrCrtakViDofre48vPq6btf7WiBjXLBRT4eEKoin9u9/heshtoVL2uZFr0+wKxe5pKov2EVN7WYISV43dapOy24//E+JTIVeKSbbOn3LLNkaXzGNWs4jlFW5KrrZMlTv7zFaqKEAyu1XsyeRrVmtgabuYbr7c7ZQ0tSu1ssUz0xWSYw6FGP39jX/NVrpoyorJas38fcB0Y4u8Umu21Pu37I3/Hr8HlKCENUN+VxBilKnVyua6YnrDNroxpKhmZVNbtlRsZ1StKttJ1LUaxiBLoSTiJOJl9cxsXirQNRuI7tc2LFW/hRrx+82N2MiiVpPMo+5PF5OMe1xwH3+PL37w7gvxH0Qni8lL+0f60j6m2eJVtH8e4X36gvEufeF+wtOMv+NiJnjEF4KHsSOujoQXUojn+SgTIoDIqCP9YMDFvuP8YBYOyLnnyDCMogGZTPvZw8gkOCf9KZFBMJsdSAj3SP7Xg/xYcGnwWR/vsaEsF/5hGZhw8gLTbmiyT+MD2iHagMb3NE5pDGm8pZgPKOPN5oL64FM/hBdjAQ7H+A5uhQ7P4YcELXA48QVJB8Zd+N6s46NYeNG8x8jp2kj4JGfc54yR07WVsA/c5fTmiHdNpFqIT/r4ZKyBeko4AO41JDPgEBiL+0JLvKZxRmNES4/dPplMsiAil3fXv8Bup/ZnwJ02pSywY/vna20qZQbPcI9RHJuX17p4rBuzwdnAU9r6griqKZeYklrT9Eyh9c75dxSWP1XaqIuvHKnWT5fil9qsXfLBi++yKEZE/VcjoXFIrXKzKsaUNfnomfbiiCml3Y6IpbQ4OettvhtnQk/GAqwcS5Tf5Em18rjm1wnf8wlf6XLHJxm2Zoid5E6HJG2vRPubs93xGBHtZ5wUH9P2zh0UGeciIjPA2vAg4Icu3veAv1AAHIdNRKw3Bb5zlu+CvwKeurP9lGbtg+Cu1jtK4CAv9f+huNPinqF3iTVlfNCV7k1/zvUVnauvSPLhxUG4U+iEIyo4Cnew0+3QqW63sl53900fb/8D0cnitfsq018f0sMT758dYL90+r53mzYXDQf64Lkxe9FcPX/mL/BnTnIFz80E9oKfwJ5aCtS5q0CeGQvc33jLZT21l1N16jBX6sxkrtTQZ9niJw==",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "415632"
+    },
+    "B": {
+      "column": 5,
+      "digits": "643125"
+    }
+  },
+  "source": {
+    "booklet": "SM_202301_IB",
+    "date": "2023-01-20"
+  }
+}

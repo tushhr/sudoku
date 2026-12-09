@@ -1,0 +1,29 @@
+{
+  "slug": "nonconsecutive-sudoku-9x9",
+  "name": "Nonconsecutive Sudoku 9x9",
+  "variant": "Nonconsecutive Sudoku",
+  "size": "9x9",
+  "variant_key": "nonconsecutive",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Digits in adjacent cells must not be consecutive.",
+  "tags": [
+    "classiclookalike",
+    "consecutive",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/ttq-ioo-cm6",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVVdT+s4EH3Pr1j52Q+xne834MK+sNzLliuEoqpKS4GKtOGm6YJSwW/nzDhVnbRotSuttGpjT08zc87YnvF6c189b6Ty6WsSiRmfQCX86CTix2fclzeLppxnv8mTTfNU1TCk/H5xIR+Kcj33cnoDz9jLhRJSaDxKjD/a0UcuhFRjb9v+mW3bSZaP32X7c28me3OUbTFeZVthUpHl4lTIQIpIjKUIAgJOHCAkIEBoJpIiNASAdwdEPgGxA0QDl5hjRA7AtOEeSBgweyBlFmS4A5SvBz7KTwZKlGIiR4rSHMcJrPSQSpl4GNmugpOBCvgdV0/IabtxQo7sstulSV2Es0hcpL+e2BjF23O3255YiqKuq9fJCMehoT3utik8+ANuF+ysebzBdsvW8PiNR5/HkMdLfuccNFqnUgfQoXGgAiN1iGzJDmOpY2XtWOGUYn3JTkKpU2gjO02lUdYXszTa+mKWJrC+mKUJO1+jwYUTwlw4+bRGZEc+uJAWcwXgwu4yVyIN7T3F8TW4rC9maYz1xQwu64sZXJ1vhOqKOp0Rcow7rpi4nLxiGx8z7G4dYqyDq4cOMdvIPe70x9Afd/lSaasuX4V8VadZkWZnfVSnU0EnnVe2w35eahcTa6hsLphhUy7YtFveujMeAx4j3tKY6tvz8iDkDuN+ov8Xgv6FViXWVTlZb+qHYjYXGXc4ydhqs5zO6x5UVtVLuVj131s8rqp6fvQvAuf3j8fen1b1/SD6a1GWPWD9a1PUfefZop6VfaipF73fXI89ZFk0Tz1gWjTo7+unxUs/0nzV9AU0RV9i8VwM2Jb7nN898SY8MauWL8LLDS6JlK6CNGuvZfu7bV27y0K217gL/sjaEV0F9tqgdsAvaZjne/OW/yfrrOt/PuyrzoZ5B9MuzOTSIj+yvL2RgnhO2ZtMsaz+glarg35D6RTZ5MJZD/uPvS137ZZ62snXcs1eLplWLllH5FIW/7HcdPxud8L/R/ew2/T/XQ//26bw1lVbVR8tOMBHag7o0drq8IPyAn5QSER4WEtAj5QT0GFFATosKoAHdQXsi9KiqMPqIlXDAiOqgxojKrfM0LbY+gQ=",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "495861372"
+    },
+    "B": {
+      "column": 9,
+      "digits": "261973584"
+    }
+  },
+  "source": {
+    "booklet": "ISC2026IBv2",
+    "date": "2026-08-15"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "german-whispers-or-thermo-sudoku-9x9",
+  "name": "German Whispers or Thermo Sudoku 9x9",
+  "variant": "German Whispers or Thermo Sudoku",
+  "size": "9x9",
+  "variant_key": "germanwhispersorthermo",
+  "rules": "Classic sudoku rules apply. Some lines are placed in the grid, and each line is either a German Whispers line or Thermo shape with exactly one unlabeled bulb that at the end of the shape.",
+  "tags": [
+    "line",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/ai5-x4k-0ww",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVNb9s6ELz7VxQ870EkJerjlqbNu+Tl4zVFEAhGIDtOYkS2Ull+CWQ4vz2zFFVLtlqgaA+FLGo8FGeXS896tb4rntYU49IReSRx6cizd+Tzx3PX1bzKZ8kHOlpXj0UJQHR+ckL3Wb6ajVL31niUCilIKNxSjN9Eoy/eLC0xv6n/Szb1bZKOt1R/3cFoB78kG4xnyUZoTySpCLDSypHQARNQbwlfMcHaLREzEe+IwN8jQivaWRJHTJgdIaVd03lFSiurO4wyzIQdRuu95KS2yn7LYFfS7u3Gjid2VHa8wtap1nb8ZEfPjoEdT+07n1ERGRmSMZJRUIxjUhIFAMaTlEJ1GKuAFIdmjFNVgWxwIEkZbI2x8UmFYYPDkFSMqjCOcfYeNsL6EfQ9p+9BXzp9CX3l9BX0fafvQ5/LbWNB3zh9A/3I6eN3peJGH0/EQhmtDufveKWBnY6CTndfXHaLDbDTV9Dv5qOa+uCJOri4GnG1y9NwHdy+DOIaF9cgbrc+xsU1iGtcXIO43X0ZF9cgrnFxDeLyr0zh0K7t0R3b0bejsUcaJmnqG/ID8n0KDGF9JMeUoj4xfKcAQzxDmAauxOlKVEIqDV5KMKiX1Ia/aZ4D40UUG3ZsqMh45EeE+fF2NEpRE/Z19wr+LgZ9A61BrIr8drUu77PpTCS2s5DlluvFZFaKpCrXjsmL4jmfL/uvzR+WRTkbnGJydvcw9P6kKO9YvDPxkuV5j1h9W2dlf/F0Xk7zPlWV8973rCyLlx6zyKrHHjHJKrTV1eP8ua80W1b9BKqsn2L2lO1FW+z2vB2JV2HvVKO8PrfdOKkvqf6n6Wttg6b6En3336S+4LabCnQq227sS/gNoud8h9d2ntGxa44e8JnDgDeATVVuTxvmIknrkATH+WhXMxSL4n8k2uTB36fFYoKtpKJTjGbG/Xu0IWCeI5tuOzGQNAzSJs2wSZrRQNK8l+Gkr/5Y0t5425yG90t/fb//V/Hz3lOfozO8OssV5aDrQLfG67ODDnP8gcnAH9iJAx46CuyAqcDu+wrUobVAHrgL3A8Mxqr7HuOs9m3GoQ6cxqG6ZkvHo3c=&a=RZHbqQNBDEN7ybc/xs9HLSH9t5GMtJcLAZG1dSx73u+P/P9eeo7oS36qYtCShLYUdCSgK3NVD/tUpaEmC3Xxq3b435T9ZvSbk2fBeZbkWHOeG797kOtJnhd5/te35MQB34aymOKK4sNyh/Uh/kAXGMwdjvERoEbCHk8LVw+ik0Gy8DEb9nxqC0rxhqWAFTeuZm1gqEWWZksb7M2bdcDQiQlzKLzfcJVh3AkYhnGHTzUN9HDQOmrLxZbhl0dcht/7lPf9P18=",
+  "source": {
+    "booklet": "M202501S_IB",
+    "date": "2025-01-01"
+  }
+}

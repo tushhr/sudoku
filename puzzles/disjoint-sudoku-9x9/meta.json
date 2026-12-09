@@ -1,0 +1,27 @@
+{
+  "slug": "disjoint-sudoku-9x9",
+  "name": "Disjoint Sudoku 9x9",
+  "variant": "Disjoint Sudoku",
+  "size": "9x9",
+  "variant_key": "disjoint",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. No digit can appear in the same cell position in different 3x3 outlined boxes.",
+  "tags": [
+    "classiclookalike"
+  ],
+  "short_link": "https://logicmastersindia.com/s/9md-5ee-ljs",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVvb9u2E37vT0EQ6DuiEPXX0rs0f34YkObXLRmKwjACxlYSrZLpSfLqOkg/e5870bUkexg2YMBgizw95N09d9Qdm83Sft4o7dE/mCrM+IV6yo8/jfnxGPfUXdGWeSYuiuY3W6xaccvaIt2m4nJrqnWZq7NN+2zrTFy//0mpD6VZ5MKIZfFUtOKxtpXQorUiFdC2IjeLZ5FX6/arWORlCVC0z7l4qoulaCxk03Z7On2zXuembkS+NYu2/CrsCsahw1tq++WNfy4WttxUK2FWSxFsA2E3bVms8qV4sNu34o1/gf+NdfYWBhvZ5t5zY6q8o7K2TdEWdkUry+LxMa9zxDs2mTdv1f+vrtSjKZt8MqMU4ZlPZlJLJX08Ws6/yS7J8hvD6Xzysvsle9ndZ7P5q9r9ehCnB/E2e8F4k73IIJHZTL6TKlQylnMlw4gAGNdsHkBMQNADpgSkPSAlID4AUUAA2PwAeEcPiD0Cwh7gEzDtAWwjOQAJ7zg7MJ0y9Z7bKRPrqWhPExL1kbEf7Y0D1t44Yq3H/LU/DkBHjPS1IvY+2MOU+3vicMwwZj4/wsI5aT6tT/vTSpQ0NT7I+1uUQot9++RERwtQu2Jln8c7nL7aBTxe8OjxGPF4zXsu4cb3U+WHOAAfn1kYKJ94kxwlyk8QFcmJRvGCK8nTSPkpckRymqpAd7qYVeB3uphVEHa6mFUQOd3Ahy9knH2hIdCnQXLswReyw75C+MLpsq+pCugUyY7nw1eni1kFQaeLGb46Xczw5XRjNJ3Y8YwRY+J8JeSrFxelk2VwS1weEuShzydx/BPEnjj+CfgnLl7qeNrFqxGvdpw1ce7lRzueGjx1ZxPzMC69t4kc6i4WzJApFhzaRz66cx5DHmM+0oTKfTKZhRE33v4v/m8h1NVcv7+xdWVKdDf3fm7rVV733tEr61yi0cnGlvfNpn7EPSAzbpOKsdWmeoBKHyqtXVNnHYDF08rW+cklAvPl06n9D7Zejqx/MWU5AJrfNwYk+9CiqBflEGrrYvDO5TtAKtM+D4AH0+KWbJ6L9dASkjIk0JohRfPZjLxVh5hfJ3IrJ3Jhq7WczAK6pOkiSbPdmdr9r+t9+xtH7X7GTfI+293QRTKT3IHQPXiTD/HyIH7kdZLOXQP1IN90DS6E+AniuJvtPmSz3Z2S5OodGyBRVvYP0O2o0DvIPiCgmeylpFtxN6LzSF3wjBnvF07wDg68Sex4kzTm7QIj3t2B3l//C6TT+Wt3JPpvXef9y+Kf9f6/bCZbV3a2Pll5gE8UH9CTRebwozoDflRR5PC4qICeqCug49ICdFxdAI8KDNif1BhZHZcZsRpXGrk6KjZy1a+32XzC0nc=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "869431572"
+    },
+    "B": {
+      "column": 7,
+      "digits": "835146792"
+    }
+  },
+  "source": {
+    "booklet": "SM_202501_IB",
+    "date": "2025-02-14"
+  }
+}

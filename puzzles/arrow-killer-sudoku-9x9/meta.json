@@ -1,0 +1,28 @@
+{
+  "slug": "arrow-killer-sudoku-9x9",
+  "name": "Arrow & Killer Sudoku 9x9",
+  "variant": "Arrow & Killer Sudoku",
+  "size": "9x9",
+  "variant_key": "arrowkiller",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. The digit in each circled cell is the sum of digits along the path of its arrow. Digits can repeat within an arrow shape. Note: Arrows intersecting at a point go straight and cannot turn. The number at the top-left corner of each cage is the sum of digits inside the cage. Digits do not repeat within a cage.",
+  "tags": [
+    "line",
+    "math"
+  ],
+  "short_link": "https://logicmastersindia.com/s/jps-gnp-ntg",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZLb9tGEL7rVxR7ngN3l++bk9a9pI/UKYKAEAzZVmIhsunq0QQynN+e79sXSUsu0EOBQiJ3vtmdJ2fI2e5v+s970Rn/thas+OW6dpepS3dljp/Ju9VuvWx/kLP97rbfgBD57fxcPi7W2+Ws4wlc81mntBJlcGk1/3a4+NYpJXo+ezz80T4eLttu/iSHPweyHsiL9hH3X9tHZbVqO/VKSS6qVHPoyg05Z5GDcxrnmromW8Oc5qksz4nLCOvMbTcBG10SG3jocen2TRawzZy4ySP28k4dLH6InlWiFptN/+XyApnYhcPOw+JoB3LnLi7j7u8Qqhxs23V5IWUmVSEN81+INtlcOq0roFwa6Oy0MQCNNLnUWsqSLIuTeS26dAegRBdARTOH2h+d8szdC3d/44z+BMeNacTkVrUGTye3YorK00UlpkJUpCuNR154ui7ENI2nm0as9rJYxRovi1Vs7mWxii2CrDWwhVw7Wygj5pk0AjYVcuxs5bCFx+ds1WIz5I96MgNbXharWOtlscKWl8UKW0G2RKmWwc8SMVbBVkVbo7gqrx8r6JCHCnkY+1MF//FUTBX8r+B/FeJln+gQr0a8KDxP0+dRfnTwU8NP7XVincalo07kUPtYsIJmLHho792je+2rXJoGYcG8BzXOeIDiaOCEA40GgGUPMgC46oEBgH8eWAA45QFKLQK2D4sPTo7hsItiy3K4HWApWmfBLW4QBovcIAyucYMwuMCNMUSfQnMdDwcYVYEiDIGBsoTJyZo9Ug+q6DNrOED6zDILkN0VU0kt3E0RIbW4hdyS4uHkhuvTBPEuQcvywY1hVAWKMKrCOUBWYIDQ7IrQQ5QwYPTKQ5Z0gO5wkkUt4xazwTInL0Ekx5VxgMjGCKL/cEuqPEyyJTWXSXNJVWXMM8REuwIedl0NB0hD5WCI77Ny2GVyEmT54xZTxw7ALcbLJhhDvAxxi3YDjIZAESZVmVMVMwkxQL58RrspXohRdjCEPLvuDm4gOSPIXNmUOmghjE8QGxPIArapngNMqljPNtWzZT3bVM8QIxxUMd5Uz6AIU7ysZ5vqGVq4m/LMerapnkHxcHKD9RwgXjS5e92U+DAVWgqDjwueYdVgRQ3hfVi5rw9TZlgmPKBdGVOLdV8mlzB8nXL3ZcJeAU6h+WWq+IWfzfjR44wx/sHl/xMHEwyGFbXt15fb/ebj4nqpWjfjiOPd7++ulpsJa933D+vV/fTc6tN9v1me3CJzefPp1PmrfnPzTPuXxXo9YWz/2i82U+Hr1eZ6PWXtNqsJdlPJhHO32N1OGFeLHSa87e3qYappeb+bOrBbTF1cfF48s3Y3xPw0U1/VTF33dw9q1lmMiQ2HwaY9vJXDz5zOhnFRDm8xDf7SHi44DPrBkTOMO4SKwyCTyPdun9Rrz9QYnzA8ehrkB5A+MZdvPOf3tju8E0U7r5w0SXXX/w1fvR/E8PQK0XRqlA+/4+flcNZNdmcvu4uWiO6S9O6SOuEuo/iP3W3mT/5JZP9qEvdztp99X5pk/3nwHE8y49dMeil8Dd3Wb042HNgneg7ck70V+EftBf5RI9HgcS+Be6KdwH3eUWAdNxWYR30F3gutRa3Pu4tePW8wmjrqMZoatxleW476Dg==",
+  "answer_key": {
+    "A": {
+      "row": 8,
+      "digits": "695874123"
+    },
+    "B": {
+      "column": 1,
+      "digits": "957481263"
+    }
+  },
+  "source": {
+    "booklet": "ISC2025IBv2",
+    "date": "2025-06-01"
+  }
+}

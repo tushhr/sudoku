@@ -1,0 +1,28 @@
+{
+  "slug": "sum-frame-sudoku-6x6",
+  "name": "Sum Frame Sudoku 6x6",
+  "variant": "Sum Frame Sudoku",
+  "size": "6x6",
+  "variant_key": "sumframe",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each number outside the grid is the sum of digits within the first box in the corresponding direction.",
+  "tags": [
+    "math",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/lwx-mzm-jlf",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVXfb9s2F333X0EQ6BtRiJR/SHpL02QYkGbdkqEoBCOgZdoWKon+KHlxFaR/ey+v6IqyvH1YgcE2fXRE3nuuRJ5bH9b6y4FF8JnOWMA4fKbBDH8iiPEXIB+wx7wpVEIeDiW5NbJUgOxiMj/Oyc1RlvtCsatDs9MmIXcffmXsYyEzRSRZ59u8IRujS8JJo8mc5BX8KZntiCr3zVeSqaIAkjQ7RbYmX5NaA5ZNN6dbL/d7JU1N1FFmTfGV6AqCwxqcYvTzG3FNMl0cyorIak3EMST60BR5pdZkpY9vyRvxHr43dnp1KFfK2Pt1vlZ92rxGXEOJeoMQc9fkOW92Tt8mN3VjI54EZ9oYVe91tc6rLSwwKmtyXb1lv93eso0sajVJ7XOFz3KSUk4ZFfDjdPmNds+ffkM6Xk5e2j+Sl/YpSZevrP2zh1EPH5IXGO+TFypimqR0QSEy5QFdMhoGlpn7DLfMO8qmDHhLCEtM/SmRZSKPmWGYq37RHDPxmTdnMR1RPJidR+Ic88OFz6GEcECF45WYoK8FiuZY+mcoHctaMCoNvPmnB9hzDUw8SZ+NbsCyW1wscHyER8naEMf3OAY4znC8wzk3kIYvQsYjqEqAhmjGeLzocLywRwMxHhMBeiwWnIkQarE4DJmYurXxFNaesI0zd3g+iMljeBeII8BdfPiHXFCWjckjJrjLy21ex4tgqEHAI0YsADs9AvQIeKgCivuEJV7jOMVxjqUv7B6bTNIw7jYsfkDXz2K74Z1N3GtTygI2vru+1qZSxrtWVWMUhTNAa1081QezAfugCZ4ghlx3bAdUofXenvEBmW8rbdTFW5ZU6+2l+Stt1mfRn2VRDIj6fwcJIn0qy01WDKnG5INr3IwDppTNbkCsZAPuWu/y/TASPJShgEYOJcov8ixb2df8OqFHOqGZLvd0ksJegO0WWZeJk/aKtb/Yo9nbEWt/B5v5kLT31mVSiicKTgNOEgBvevgJ71t03ZE8AHx/OuuAPwM+P57txyRtHxm1ud5hBAtpqf8CxZ0Wew16V1BTSr2n0t1xfulS2mN9hZJPNy4ID3vhFnbCLRoJ7+qxurt3+nT3H4iOl6/dWwn+pdmDS3R6u3dFBdo2vLofBJq0s9W+Gzir/4dm4Dy27wVeFmtgg6Az1OEFnftu3jcL1xj6VuEpjVCHlzYCOxykjbEfeEGtMQ6CumbjRXW9xp/TtRUvrusqXmAOLex8Dqr5EdlvPD/XR/6v4R6d6Wlz0feAvmB9wF60OMePXA74kZ/ZhGNLA/aCqwF7bmxAjb0NyJG9Afc3DmejnpucVXXuczbVyOpsKt/t0uUE0Xc=",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "digits": "346251"
+    },
+    "B": {
+      "column": 5,
+      "digits": "654123"
+    }
+  },
+  "source": {
+    "booklet": "SM_202403_IB",
+    "date": "2024-04-05"
+  }
+}

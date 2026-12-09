@@ -1,0 +1,29 @@
+{
+  "slug": "no-three-in-a-row-sudoku-6x6",
+  "name": "No Three In A Row Sudoku 6x6",
+  "variant": "No Three In A Row Sudoku",
+  "size": "6x6",
+  "variant_key": "nothreeinarow",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Digits in any three consecutive cells in any row or column must not be of the same parity.",
+  "tags": [
+    "classiclookalike",
+    "neighbour",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/c7l-wvv-d6i",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVRdj5s4FH3nV1iW+mZV4SMQeEtnOqtKM7PdZlZVhaKRQzwTVMBZYzoZRtPf3mNDmkCyqnZXK4JzOFzfe2x8bt2s5deGRbiCKZswF5cfTuzd/czl4r7LdSEScivJ3UYJQT5UZE4+ySeysClIuAuJ2PFyWwg2b/RGqoRc33xg7GPBM0E4WeePuSYPSpbEJVqSkOQV/gTPNkSUW/1MMlEUIIneCPKo8jWpJTDXXUw3n2+3gqvalMp08UxkheSYY0OUfHrjXZBMFk1ZEV6tibfziWx0kVdiTVZy95a88S7xuzTJajORV88oYlaUyaoWWaPzb8CQ8vM10hKp9mnLptakkpqsBJEPVmzNS0G2XOX6+S2Ss9+vrtgDL2rhpGbrcC+dlLqUUQ+3S5ffabfx9Lul46Xz0n5KXtr7JF2+svbPA5wd4CJ5wXibvFBvSpOUvqMsYDSkS0Z9S8yPiNAQU4raph6jgWsI1PpJxIaAnj0R2ojgQESWCA/EzB/liMdJY1vW3xOQ61rRX/aiI0a5wn7eL3BANOL24qcnLzDtyk727HiHTWCtb8dLO07sOLXjtY15jzJuMGPuFIvzIGEaMzeadDjCh5hBsMEznPPY63DsMW+ClQHjn3lu0PFhxNxw1mPkDPuc4Sin2SaLkTPqc0YecJfTnSE+7uNjxJtNs3iowY37+NgH7jXEATC2x8PiPtslXtgxsGNolx6Z0+E4qR9a93bXf8DmqC4a9QDX4rD27r6VquTF4flCqkqoo2dRaSUozjGtZXFf9/MT6wJmuaopV5hyTBVSbo01B2T+WEklzr4ypFg/notfSbUeZX/iRTEg6r8aDpHHVJarrBhSWuWDZ3ssB0zJ9WZArLhGc6w3+XaYCZsyFKD5UCL/iqYxzH1Y86tDd9ShmSy31ElxSvGRZqZTxEk7Z+1vnfX2LYW1f6BV3CT7zmL6RUqtw+AOG+oBvj/Az/a9QRe9iyfAt53nA8AvgGO3th+TtL1j1BR8ZxMYSEv5DbI7QeYZoldYWEqPtqZ708vrKxqXz3+l2z/oNrDTbdBYd78wo7v7sPfX/4PoePnafZrJP+rax83w3/W2XzaBXW8/qc46EPQZE4I9a7aeP/Eb+BNnmYKn5gJ7xl9gxxYDdeoykCdGA/c3XjNZx3YzqsaOM6VOTGdKHfsuXToW/QA=",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "543621"
+    },
+    "B": {
+      "column": 1,
+      "digits": "563421"
+    }
+  },
+  "source": {
+    "booklet": "SM_202402_IB",
+    "date": "2024-03-08"
+  }
+}

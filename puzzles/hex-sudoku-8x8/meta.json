@@ -1,0 +1,26 @@
+{
+  "slug": "hex-sudoku-8x8",
+  "name": "Hex Sudoku 8x8",
+  "variant": "Hex Sudoku",
+  "size": "8x8",
+  "variant_key": "hex",
+  "rules": "Note: For Online solving, there will be the added white space as seen in the example, because of the way Hex grids work on Penpa. Place a digit from 1 to 8 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x4 outlined box. Digits do not repeat along any of the three directions in which the hexagonal cells share edges.",
+  "tags": [
+    "diagonal",
+    "irregular"
+  ],
+  "short_link": "https://logicmastersindia.com/s/d04-hoi-ra4",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=rVbvb9s2E/7uv4IgsG90IdGSKOtbmibbgDTru+RFURhGwNiMLVQWPUleXAfp3967Ix3rh4dhwyCY5vOQvOd45Om0Nnuh4IkCEYgQnjgJ6CdjST/k8bnPm8Jk7BezZ3e7pf26Y+k+ZVd7vdkWRlzsmrWtMnbz8VchPhV6YZhmy3yVN+ypshsWssaylOUl/Bm9WDOz2Tbf2MIUBZCsWRu2qvIlqy30dePmuPV6uzW6qpnZ60VTfGO2BOOwhqZU9vkneckWtthtSqbLJZP7iNldU+SlWbLKrHJbvmMf0FLNlpaVtgEWLILhwpYrWAMmn8iDZl0ZA6qVWTSwrEaV53UOMjgKkdIrW+qCvK5ZvdaVYWa5MvU78dv1tXjSRW1Gs2A+mvGQCy7hF/L5d15TvPh3oqfz0cvh9+zl8JDN5q/i8P9TNz1177IXaG+zFx4GIc9m/D0XkeAJn4PNcIoM2ApJABoZIxO1mQSZSYuJJDLg1IlRfTtJ1F+V0Jy0xaTEtLXStLdKBsQkbYZ8jluM7O9CTsjD9irn4cVp7zKiVS1/ZEw+qxajgr4dRTFs+SxVd18Q7JBC/uUt5InguoL79XAHN7uBiW8OgTO9EVh4TcsltfdwiOIwofYDtQG1MbU3NOcKhBIZizDE0EjYH4EQfCeQDAA4RUANAMSNQDoAEw+mAwBRQzCBrO8BuEsE4G3QA3CnCMgWSFAn9qIOeJ0EdbrA6yjU6QKvo1CnC7yOQtEugLMgMBkAuH4EogHwsVYYaw9UiDpTJ+qB01Eh6nSB01Eh6nSB01Eh6nTBUQdF20AG7oBVCAfcA+6AVQgH3AMu1iqEWPeAi7WaoGlM9zcgj6bBnSNIprQfHxACmBRvgT+CiE7OB57AxJ8cXbEjCOiO+tNGEEyd13EKHjgA1/4zXf5LaiNqE0oKhe+90WiGJWcswRkhoQYJiSVpjNcKu2PkINYptuNwKmDieIpTYABxBHOgkgGN0xI3TdE02MPJiJ+XAJ8AOTmuiNwKzAP/uAFo4xQG4iPdWjRO4FT8TLQu8f3vS+StrTa6gDrg8aUpm8pwKAG8tsVDvaueoFTyjEqHIK7cbR5NxbOm2nmmsHaL5awzLV+VtjJnh5DEsnRm/qOtlmi8NfCsi6JD1H/soLB1qEVeLYou1VR5B9MLscNsdLPuEI+6gU+Iep1vu5YgJl0HGt11UX/VPbXNac+vI77nI76wmy0fzSbwpRJjhZ1mhwtx+NlVmGMpFof/QYn9mB1uscLOOL3U4X1MkyR0r07dzzSOvUtfpgLo37rCEkH3C3T7BeLwKZsd7gVHqfdkALt8Y/8Ed50riMHZR9jQjOPZ7T3pvxK8GJaUC3L2OHDG5cnJZew6l7HXd9nvCV12Z/lw89/6O52/uoMI/tHXTbvs/rsa+revlL3PNVudTTegjxnXZc+mlucH2QX8II9QcJhKwJ7JJmD7CQXUMKeAHKQVcH+RWWi1n1zoVT+/UGqQYijVzrLZfES9Hw==",
+  "answer_key": {
+    "A": {
+      "digits": "28531476"
+    },
+    "B": {
+      "digits": "78246531"
+    }
+  },
+  "source": {
+    "booklet": "SM_202303_IB",
+    "date": "2023-03-03"
+  }
+}

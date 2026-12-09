@@ -1,0 +1,28 @@
+{
+  "slug": "no-touch-sudoku-6x6",
+  "name": "No Touch Sudoku 6x6",
+  "variant": "No Touch Sudoku",
+  "size": "6x6",
+  "variant_key": "notouch",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Diagonally touching cells must not contain the same digit.",
+  "tags": [
+    "classiclookalike",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/1ru-glv-tqj",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVRdj5s4FH3nV1iW+mZV4SMQeJvOx2ql6Wx3Z1ZVhaKRk3gSVMCpMduUaPrbe2wcJZCsqt3ViuAcDpd7z7V93LQr+bllCa5oyibMxxXGE3v3P3P5uJ8KXYqMPEjyJNvlhjzaL0m8i8ntjlfbUrCrVm+kysj9+18Z+1DypSCcrIp1ocmLkhXxiZYkJkWNP8GRQ1Rb/Y0sRVmCJHojyFoVK9JIYK77mP57vt0Krhoidnypy29E1kiOb2yIkl/fBNdkKcu2qgmvVyTYhUS2uixqsSILuXtL3gQ3+N0UfC1rXiKDNl0U9dqWb0jVNprUUiNLrblT0/BK9ALest/u7tgLLxvh5WY6cM+9nPqU0QC3T+ffaT+Z9Lul07m37/7I9t1zls9fWffnEc6O8DHbY3zI9jSY0iyn7yiLGI3pnNEwMQQy+TY9o9HEENEJkRoC5Q/E1EaERyKxEVfHpGkwikjDUZU0MkR8Qlhh0wMBub4V/ekgOmGUK6zB8yNWXyPuUHh69gKf3dmPAzs+YRJYF9rxxo4TO07teG9jblHGj2bMnyJlAAnTlPkJGjU4wULM/B7PsHdNewanAQsm6AwY/yzw0ZTh44T58cxh5IxdzniUM3E5E+RMXM4kAO5z+jPEpy4+RXzq4tOhBt/MrsUhsNOQRsCYtwDNfbQtXtsxsmNsW0/M7vC8PIytI/vrP2CzVZ1hH6SqeIkt656vpaqFOnkWtVaCYvfSRpbPTateYGSa2b3PLFe31QKfnFKllFvjtgFZrGupxMVXhhSr9aX4hVSrUfavcOyAaL60HCJPqWWhluWQ0qoYPNvNOGAqrjcDYsE1jrlmU2yHmTApQwGaDyXyz3xUrTr2/OrRHfXoUlZb6uXYm1iamTkf0qy7Yt0vvQMPBwnrfscB8T47nCfmlMip9RU8YUMDwNsj/GjfG3TtzDwBfuh9HAF+Ahx7tPuQ5d0To6bgO5vAQFrJvyC7F2SeIXqBxnJ6MjX9GyfPVTTevvqZ7vCo28Bet0Fj3a4xo7tf2Of7/0F0On/tl2byj87q0yPw351oP7X+ztlPqosOBH3BhGAvms3xZ34Df+YsU/DcXGAv+Avs2GKgzl0G8sxo4P7Gaybr2G5G1dhxptSZ6UypU9/lc8+iHw==",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "digits": "654231"
+    },
+    "B": {
+      "column": 1,
+      "digits": "351462"
+    }
+  },
+  "source": {
+    "booklet": "SM_202604_IB",
+    "date": "2026-05-01"
+  }
+}

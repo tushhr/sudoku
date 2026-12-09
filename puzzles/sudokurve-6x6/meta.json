@@ -1,0 +1,28 @@
+{
+  "slug": "sudokurve-6x6",
+  "name": "Sudokurve 6x6",
+  "variant": "Sudokurve",
+  "size": "6x6",
+  "variant_key": "sudokurve",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears AT MOST once in each row and column, and exactly once in each 2x3 outlined box. Some rows and columns are bent, marked by grey lines. If there is a gap between cells that marks a discontinuation of the row/column, unless there is a grey line connecting the cells. Note: The answer key should contain the digits in the direction of the arrow, ignoring any gaps or curved lines.",
+  "tags": [
+    "direction",
+    "irregular"
+  ],
+  "short_link": "https://logicmastersindia.com/s/c2z-2v2-ikx",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=rVbdbts4E733UxAEelWi1b8lAXvhpEk33cR1Gwf5GsMIGJux1Uiil5ISx0H77J0hpViyk+5+wEK2fHQ4nJlDaoYu/q64EiyCyw2ZxWy43NDS39DDj1Vf46RMRUzOq7m8q9S9IME6IEdrnq1SwQZVuZQqJqdnJ4yNUj4ThJN5skhKcqtkRmxSShKQJIcfwWdLIrJV+UhmIk2BJOVSkIVK5qSQgHlpbMx8vloJrgoyGJOzz+djInNwDnO0iZIPhOdzMpNpleVvnEP9JNZ8VqaPXVNn7RJZlWmSizm5ket35I3zAT7nMhPop2g5AqwEuRF5iS4zru5wziPkKB4JeijekZNbTBvMErAmC74C+/JBiFyrKowOnIrD86SYybxM8oqXicyJ1JMx7Ptt6lWeigInbr028SCvPBczcLDQE3WId0bAUJawL2NgeV48CEXuYFKxlFWKcvKS1wusl7NolnueKPS3zYUryAbTSBa5VBiI56CYrwoiFZnhls9r7RCUfT4+Zrc8LQT79G15eigHDx8G/7sPy6sr+6NVnViX34+/v/2a/XWSuMo+Hoajs9FZ4iwGfx4efAmO3gajqrgoxf2XzD74fnE1vh1dLiLn8Wh45W2uPlv+p6vb9/eDiz96k/r9m/Ym1KaMOvC16fQnLfSLSH9qOpr2njZf46fNdTyZ/mCbiy0Mt/A8foL7MH6irkvjCT2gzGM0oFNG/T4SLoXXH90DESHhb4nARgJiPRPaAvJpiL522vIR7k4JdZRgS0R6ymCbR+TvhLUt7cRrMa62aXmxXZ3KcyAQaWup3xqpfUb1/l6fQ5mWYNfE9vcGYNoYlottXH3/oO+Wvvv6fgpOoS/4kUVjmA7QcxwNo34bBpZnYAgQUm6gYW3bYZ4L69Fg37izrQj42gaxZ2x8H3vSM8TkAQYh86yggQ3rOc+2AH0PVgeh24F1PA+UtCGsNkK/C40oL+jCOlq/C03uXtiFZgG8qA1dfB8wdczXwL4Pgkw6wDYQWduEsC2QjHvaYM/It20LcPiMA7tZW7uDPb0EsMlHsI2O7THHgUEHCsvpM8eDeIg9GzAo1dgBDAERu2DjQhCNQ8DgDHE/Yk5U20egBvfbgSCX+jU81HdP3wP9DvWxIHu9iR/oE8dcYQv3zUmk78bGYMccUXsTsD2Yo4kMpcp4Cm2ifj6UKheq9QxtXQkKHYMWMr0uKnUL59W1PjRobHpae6TD5VV2A87aVCrlCvviCx6aoQ6p+6t4cQhJMV+85gqHXnB1I9V8J6cHnqZdLfqc71CzRM3SLlWqpPOsW0OHyXi57BA3vIT/BcUyWXU9wSJ3Eyh5N0V+x3eiZdvl+NGja9qjM5mtaG/iMnilsMNH8WbANh9Nr2uOArb5Ai3+LN4MscNPqOluWZWWCZytEqLWHHQu3Vp9gEfGhwPwUo8jOqybqAV4aFos9OWvGOIbPO520M0onmzGjOL4gXaCkGbyHmSYFPEZRNyA0AltLRXIAc3mBKuDYuMdaCHNQCMHUntVDswEV40chEYOol05qLclx+z/9el/ryWa/jAbaP1fp3L72Po3p5BpYv/YZdZ1oUv1m1rfDu7SL1Q8sL8p+tboS/wr9d0a3eX3ihmT3a9nYF8oaWB3qxqo/cIGcq+2gXulvNHrboVjVrtFjqH26hxDtUt9Mu1p9As=",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "digits": "354534"
+    },
+    "B": {
+      "column": 6,
+      "digits": "5635"
+    }
+  },
+  "source": {
+    "booklet": "SM_202604_IB",
+    "date": "2026-05-01"
+  }
+}

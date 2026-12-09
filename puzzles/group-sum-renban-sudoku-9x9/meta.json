@@ -1,0 +1,29 @@
+{
+  "slug": "group-sum-renban-sudoku-9x9",
+  "name": "Group Sum & Renban Sudoku 9x9",
+  "variant": "Group Sum & Renban Sudoku",
+  "size": "9x9",
+  "variant_key": "groupsumrenban",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each number at the intersection of cells is the sum of digits in those cells. Each marked line contains a set of consecutive digits. Digits do not repeat within a line.",
+  "tags": [
+    "consecutive",
+    "math",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/qpa-wwh-xb3",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVbfb9s2F333X0EQ6LABRCBRskT5LU3SYkCa9WsyDIVhBLLNxEIl0ZPkxnWQ/u09l6Rj+cfwocAeBtvU0SF577kkL6/b1dx8WYkwEJmIlAhEiE8cKrwEIokS+wv8567oSj1i7xuzWrLbVcV+YZ90Pc1rvJAZlq0zdrXOq2WpmThfdQvTjNj1h9+F+FjmM81yNi8ei449NKZiIesMy1hR46Hz2YLpatl9YzNdliBZt9DssSnmrDXAeefGuPn5cqnzpmV6nc+68hszNYxjjh3SmKc38oLNTLmqapbXcxatI2ZWXVnUes6mZn3G3shLfK9oeL2qprphcEAeoUY3rZ51hamZebBqWla0trNFyOCsBpCk0bTajTnrmazy5gs8kT/IqLu8qFvE3urOmjQ1HKy64qv2ps7YpTM5N6w2HWs0wuvYU9Et4CS3hs7EH+/eiYe8bPVgTJsRimAyGPOQCy7xC/nkO3e7yb9bOpsMnjefRs+b+9F48iI2f+6g2sHb0TPam9EzjwI+GvNzLmLBEz6ByVgS83bHyDgiJoo43G+phCiZ9ig1JCrsj1KKqNdBcBlax5+3joeC5w227v4Wh6bjQr4KONXjhCSCz4pmVur7D1uaxBzTVtAJmkQd0ND0ziqTtr3DKolNZNtL2wa2Hdr2Gupj5AgCgMoEGRNaFKevSCGDLBpSPjkUigSCaMZQJFBMnNyiUCIFI9dvscQiWCzBuzHITeXsq1Bkbmw2RBZnbmigXnEmRebcpkqkjkukSL2hTGROfBhEmBN7nMCt58MMbr0Ei/2YEGNo57Y4TD1OwTtxaSRSNxpIuX6F7sB14wlMprHQV1hKCUKGCEdic8KhkBJ6CctM2B0nHEdCDmGL8DAVMoUxwinm0j4TVpib+bkZLjYcRcJ4iggn1fJBDF84ANaXEpJiJBxJ+MLqWF+JkLS5hLG7kqKxvjCXDo/1hbuSgiD7gYQvNxdPEdH6WDuYG3udMXTSubaYfPXiir39GPZjH0uMWPp6Yq8fZ0zGXgNOmYx9vAo2lbepYFN5m4o099ZHeZsKNmlvLIbNXlxSbW1i/emc2PVELBnFgk37y+bIhW1j2yY2L1K6WwaDcUTVZP+Dk/JfYugK9cXrxjRVXuIq9e8Xpql103vXdddojluVt6a8b1fNA2oaH9k7WVjO1ZI9qjRmSff3Hlk81qbRJ7uI1PPHU+OnppkfWH/Ky3KPaP9e5RDZp9zttkd1TbH3bu/XPabKu8UeMc07FP92USz3LWFR9gV0+b7E/Et+4K3axfwy4Gs+4DNTLTmOC5U1bMnzJhttzsXmPVWRXX0Tm/+hbn0Yba6pbI05iom9g1F9uMB90jxOfw2HkWDb5jeac+WM4MLHcaVJhC4cGQbAN8AJahzgZ8DDWrP5OBpv7gQnW2+tAYK8Ml8RhNNH7whhijDHvLdQrscXZe+RCsy5DWPbcRgMRkU73QSdbkKHun1gpNsXsWtn6F8VnU1e3EaFP/WPol/kf7asuorwf6+YtU9G05zMR9AnUhLsydTz/FH2gT/KM3J4nGpgT2Qb2MOEA3WccyCP0g7cP2QeWT1MPlJ1mH/k6igFyVU/C8eTgUU/AA==",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "491675283"
+    },
+    "B": {
+      "row": 9,
+      "digits": "728534916"
+    }
+  },
+  "source": {
+    "booklet": "SM_202402_IB",
+    "date": "2024-03-08"
+  }
+}

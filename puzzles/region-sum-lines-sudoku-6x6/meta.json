@@ -1,0 +1,29 @@
+{
+  "slug": "region-sum-lines-sudoku-6x6",
+  "name": "Region Sum Lines Sudoku 6x6",
+  "variant": "Region Sum Lines Sudoku",
+  "size": "6x6",
+  "variant_key": "regionsumlines",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Lines are split into segments by region borders. For each line, the digits on each segment must have the same sum.",
+  "tags": [
+    "line",
+    "math",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/niw-51h-07x",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=rVVrbxo5FP3Or7As9VOt7jyYp7QfCAnddhNKXsoWhKIBHJh0BrPzSMhE6W/vsT0oDJDuVrsaMGfOtc+91/a95OVMfCuZh8cxmMFMPG3DUF9XfTRrsKu4SHhILvg8FktyWabkNF7yHEgqEHftkpN1lK4SzjplsRBZSE7PPjE2SKIpJxGZxfO4IHeZSIlJCkFcEi/xw6PpgvB0VTyRKU8SkKRYcDLP4hnJBXBU6Dl6fbRa8SjLCV9H0yJ5ImIJcaxRUzLx+M7qkqlIynRJouWMWGubiLJIEOmMTMT6A3lnHeOjQ48yTvJVAlkVSs7nKV8WOZk8kUynORHZjGf5B9ITmfYhpaQTGaQKKUcM2lSvJ2mZF2QRPXA1KY9SDGX6gbAvvR67i5Kcs89fF6dd0Xk87vz14BfDofnRKD8ZN/e9+/cX6Z+fYjsze31/cDY4i61554/u0bl78t4dlPl1wR/OU/Po/np4dTe4mQfW00l/2K6GXwzn8/Dut4fO9e+tkTwvfMetETUpoxa+Jh1/p/q06XdFB+PWc3URPle34Wj8wqrrV+i/wsvwGWM/fKaWR8MRPaKszahLxxh8SXReicCVhEPhW/rDOlOt/rpZ7TEaZTil20vcjwLzNirOngHLemqxpcYrRMMqW43HajTU6KjxFA5sj9mQgpLtMzvQKMBFVqhtMMdSyLGYayvk2sxrK+S1ma+R32aBRoG9Qb7JgnpFwHxTq/jM1T7aqBzttw1Oe3NM5sp5CPwEoZmwmA6mW9gXJ2Cmh2kSezgmKSgxvJgBQpQ4sJhlwCUwfpllIhDJux4z5X4pDE0ZgsI7ml6t6UHTqzU9C1hrmj7mB/X8APODen7QjMGUaStsA9cxBG1gBxjJ3aiz6aqxrUZXnYcn706rNbJd1VD08x+wvMh1n+mLLI0SXOj6vSuyJc+23lGBGae42zQXyW1eZnfoP7eqX9BQV9+2pcEty3QCsW0qEQIdYnlIYWNqkPF8KTJ+0CRJPpu/JSVNB6R0C2oYHqMkaebyd4le1qCmcTZNmlSRxY13VXENJo2KRYOYRAW6fr6IV00lbHIzgCJqhhh9i3a8pa/b8dKia9qiU5GuKC4Jw02TvSgIq3NWfUQL2WparDpHMzoLq77sRSOqm0ZaJkWMPi/gtebQBEZykQN4ojUswBtll6irSdMA7gO7aFyAXwF3m1I1CEfVFaPS/ZESkJCm4gEp6PDkOxKYIMkR3domZsNQ99naoexlHZXExvBvUsFKSG1SkVCnItFuKnWuMhV97ren/38ewfhFH5zxS/8b2/8Cv9rUdf/8x0azrotdZD+p91fjLn2g6sH+pPC3rIf4N2p8y7rL7xW0DHa/psEeKGuwu5UNar+4Qe7VN7g3Slyq7la5jGq30KWrvVqXrrbLfTRuKfQD",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "534612"
+    },
+    "B": {
+      "column": 3,
+      "digits": "532461"
+    }
+  },
+  "source": {
+    "booklet": "SM_202602_IB",
+    "date": "2026-02-27"
+  }
+}

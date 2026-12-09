@@ -1,0 +1,30 @@
+{
+  "slug": "thermo-region-sum-lines-sudoku-9x9",
+  "name": "Thermo & Region Sum Lines Sudoku 9x9",
+  "variant": "Thermo & Region Sum Lines Sudoku",
+  "size": "9x9",
+  "variant_key": "thermoregionsumlines",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Digits along each thermometer are strictly increasing from its bulb to each of its ends. Digits on each line add up to the same number in each box it visits.",
+  "tags": [
+    "line",
+    "math",
+    "neighbour",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/u0f-yrg-lgr",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVdb9s2FH33ryAIdE8XhajPj7c0bYcBada1GYpCMALZZhyhkuhJcus6aH97zyXlxbKzDXsYMNgijw55v0jde/vtynzakvL4H6SEGb9Qpfbx09g+nuU9uqmGWufi5l53jRE/iXd6XZlWvN824qpqdQ/E6kS2y8SrXdlsak0X2+HedLm4evML0du6XGpRilW1rgZx15lGKDEYkYmqxaTL5b3QzWb4Kpa6rkGK4V6LdVetRG+Ay8HtcfLlZqPLrhd6Vy6H+qswLZRDxm7pzJdn/qVYmnrbtKJsVyLYBcJshxqersTC7J6LZ/7Ll6ypF2Vt2rUThEVE1+hBd6LstOiHrrLqq3bZ6bKvsNF6znKLbb3gAKykubOcblf980fVOCC7ynZFuVqJ7YYlOLC+bLRot80Cpg5+wzFoEZ+rHsLP6dfXr+murHs9K/gG8MxnhVSSpI9Hyfl36e5Qfrd0Np897N/lD/vbvJh/o/3vjzB9hO/zB4zX+YOMQ5kXMpHQzNowKMtcSApJxpYJfWZeHDFxxEx8kIIuZTV+hEanICJZdriD2/e4/QEb/1R0vgLB11bct+NNXhRJSLGi2KckoQyfpBfiCeZUqCAmFWZ4UlJBQEoBe+C8hFc9HwzeAhxVCBk/s2xKWUipR3FMqZrPaR/gHGj/0o6eHSM7XnEAXsQqZQ5PM+jzEKyDWWBRkh1QHFGSOQSH3b44ID5UIIUUgo8OcwTK7U3ZZbclTSkdyYTS1KkPKE0sijJKnDgjJ4G4QyeBU4hxoIwSCp1sGFPoZIFiz8l6FCmHFEVOIvIp5n047lcI2fcz8kOY8vFdhQH5ERYZRwn5CYQZJwrFADEyTiPyM7jBOMsoUE4WMwW+k8VMQehkMVMQjbKBD1s4XmsLBYbdZBx7sIUgra0QthCStZVS4MFt1oP7DZSTxUxB4GQxw5aTxQxbo2yMIhaPfsaIMRltJWzrKK7E6ccMPJ4D7mHiTzL6nyD2ZPQ/gf/JGC9XUDXGqxCvGn1W7PPR+XB+WAw/ldOJeRqXOujEGSoXC2ZgjgWX9sFmyqUdQzvG9vtNOL9nsyLEJ3zyQ1b8nxguY2O7uDZdU9YoZ+P7pela3R2963botERlk72pb/ttd4c2InNbF8lyrohOqNqYDdfcCVmtW9PpJ5eY1Kv1U/sXpludaP9S1vWE6P/YoltMqGXVLesphV4yebeVcMI05XA/IRblgK7b31ebqSYcytSBoZy6WH4qT6w1jzF/m8mdnMmlaTZyVqCOUsidI8v3F7T/GcX9qMXQ/je0jjf5/po7RyFtNUepLHhDBPjK7fcBP9h1RpeOVB7wtesWIeBHwNPOsH+bF/sbkmzqhVXAUDbmM9x1rvA7nF0goEIeHYlbGVvgaJEbyoX1+LBw6jd2oZkc/Gbo/GZ06vcYGPvtLvT26j9wOpt/c1ei/lX/Pu6852307xudq/3/WEx2Y9qZ7snMA/1E8oF9MslG/izPwJ9lFBs8TyqwT+QV2NPUAnWeXSDPEgzcX+QYaz1NM/bqNNPY1FmysanjfCvmM4t+AA==",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "digits": "762459138"
+    },
+    "B": {
+      "row": 8,
+      "digits": "481693257"
+    }
+  },
+  "source": {
+    "booklet": "SM_202504_IB",
+    "date": "2025-04-04"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "confetti-sums-sudoku-9x9",
+  "name": "Confetti Sums Sudoku 9x9",
+  "variant": "Confetti Sums Sudoku",
+  "size": "9x9",
+  "variant_key": "confettisums",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. All pairs of digits having sums of A, B and C are marked with circles of white, grey, and black colors respectively. A, B and C have different values and need to be determined as part of solving.",
+  "tags": [
+    "converse",
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/6h5-r5y-v7q",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZRb9s2EH7Xrxj4zAeRlEhJb2m37KXr1jlDUQhGICdqY1SOMlleCwXJb+93J6aWLBrDBgwYbJHnz8e77468o/aH2/bzQaqYviaTmPFJVMaPziw/MeOxvNr2TV38IC8O/V3bQZDy18tL+bFq9nVUkgaedVQKJaTQeJRYPw+r51IIqdbR4/B78ThcF+X6SQ5/HMXsKK6KR4xvi0dhMlGU4pWQiRRWrKVIUgJSWGK7AHICkiOQGgLcEXCagIujDRUrQkDtRUXFbDafImzXTJDUEZJNEMt27BRhO9/ZIArFsXx4icVJUXVd++V6hdz1lBBPMA38kRhyqaW42XY3TX29WnmcY8SKCa4Jt0Q6W+KOiAb0HdkJ2M+J6tJOGhOfpZ00Jv2lnVTFYX19xo4m/gE8If5L+9ZQupf61oTt2CQcl+VDFNDnPAf0bThe68L5tzntcEA/D++jzSmupb7jY7rUd2fy7AzlbcnHmeQMHo7LpWT/FMexvuTDrXm8Qu3KwfD4I48xjymPb1jnJ5SB1rnUCQKHPcxSU12RnDqp6aCS7BRaDoIlOUulzpFYkvNcGjWuxSwNHSSStZOGDgnJiZIm9WuNhi/rfaGNWQRCso3hC0lgXwl8IXD2lUkTY7PITqzha1yLWRozrsUMX+NazPDl11q0SipAlhGj874c+ZrEReXOMrhRAbKMPEz5OM/fIXbn+Tvwdz5e6tPKx6sQr/KcFXGe5Ed5ngo81WgT8zwu9WITOVRjLJghUyzYtPe8da95THi0vKWOmnUUlUnK18X0Y/9fCC4j3Dti3zbX+0P3sbqpRcHXlWTs/rDb1N0Matr2odnez/W2n+7brg7+RWB9+ymkv2m72xPrX6qmmQH7Pw9VN188ltoM6rvt7DffFzNkV/V3M2BT9bis93fbh7ml+r6fE+irOcXqc3XibXeM+SkSX0Ukbtrdg4hKgxs/p3s9L4Z3cvgZF+Dk5pfDO1zsvxTDiu718R2A2gEroemgJ3wX3/P/JL0eQRVDfutliB8g+h70ZkR+K8rhSgry84pXkyh27V/gOvKg32C6QTSlmORj/Gd89fG63NMuztM1R7okjnRJCtClKP5juvn6adyJ+B+9VE1fSv5dD//bpvDVV1vbBQsOcKDmgAZry+OL8gK+KCRyuKwloIFyAnpaUYCWRQVwUVfAzpQWWT2tLmJ1WmDkalFj5GpaZmhbLH0D",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "748126359"
+    },
+    "B": {
+      "column": 8,
+      "digits": "215489763"
+    }
+  },
+  "source": {
+    "booklet": "ISC2023_IB_v2",
+    "date": "2023-05-28"
+  }
+}

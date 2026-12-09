@@ -1,0 +1,28 @@
+{
+  "slug": "mathdoku-9x9",
+  "name": "Mathdoku 9x9",
+  "variant": "Mathdoku",
+  "size": "9x9",
+  "variant_key": "mathdoku",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Some boxes contain four numbers between adjacent cells that are the result of a different mathematical operation (+, -, *, /) of the digits in those cells.",
+  "tags": [
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/snd-4t1-rv6",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVbvb9s2E/7uv4IgUGDvxnWWqJ/+lqbtMCDNuiVDURhGINt04lU2/Ury4jpI//Y+d1RiSvYwbMCAwRZ5enS8e+6o46nezu2nrQqG9NeZwoxfFGR8hVnC15DxobpeNqUZiXdFc0fLRL7LxZtdsdqURp1tmztbjcTFu5+Uel8WMyMKMV/eLhuxqOxKBKKxIhfLNSZTzO6EWW2az2JmyhKgaO6MuK2Wc1FbyEXjdNz6YrMxRVULsytmTflZ2DWMYw2rVPb+RXguZrbcrtaiWM+F3mlht025XJu5mNrdS/EifH1lV4ZuTA3VdVNg+cJuK7HerqYGtqemuTcGBua/g/q6YWK1o1JUhvlVpt6WjbALjmyxMBUprpANg2E5K0phN6aCaNfim++I1vc0fEvDD/+jhWSGg6pd0LY2ztNL9fPbt2pRlLUZjCnXuCaDsQykkiGuQE6+SLdb8gvD+WTwsP919LC/GY0nj2r/20HMDuLV6AHj5ehB6kiOxvKVVJGSiZwomQUExBKuyDyGgFXODipBmBOiDzqRzggJAMWtUhSxIbA8IGwoBMtnKA4JinwkJiT1Ebbtm86GR4ju28mSI0Y5+w8Q2wFKe97iIdtOPd5xyCR9U3HILKPMh/o0Y80UfEuaE9exFLFxD0m0i8Wjmbhd8mgmrW0v4kRzLIGX3sT5841HHF5HKWMl313OSrmPMMvEt5QzTT+WJOesdCwxTY9lirj6COv4GU+R2G7m0qhPMo35/UL6PIhZPiN4xQN+0T8+veipkkWFs+HmCqdSg/f3+f3Git4TrHvLq0Mer1E5aq95fM3jkMeYxwvWeQM/YZirMEJuQpRopFUYY1tIjlMVpuBMchrgBEUiSM5iFeaIjuQ8VxoZJRmz0qFbi1lpqieSo0BpKhLS1yF8IX3sC6dygo0jORnCF8JiXxF8IZ/sK1N6iCSRnWEIX24tZqW1W4sZvtxazPDVrk1w8ictzwQxpq2vlHx5cWEjnQxuaZuHFHnw+aQt/xSxpy3/FPzTNl5qO3hHnYx4g5ZzQJy9/NDWsQyeqGsnx924giebyGHgYsEMmWLBpn3grTvnMeIx4S1N6agcDMZRzN3P/yX/LYQ6whU3AXFpq1VRojO09+e2WpvKu0dvqoxEk5C1LW/qbbVAY5MjbjGKMdf7OlBp7YYaZwdc3q5tZU4+ItDMb0/pT20171m/L8qyA9T/36K5dqDZspqVXaiplp17Lt8OQj24A0yLBp8q9d1y07WEpHQJNEWXYvGp6HlbHWJ+HMidHMiZXW3kYKzpS4macD7an6n9j3RGHrq12v+CLvxutL+kJjyWfATh9GClEOKbg/iBn5N07sBgCPmSzmGccBA/QuwfZ/v3o/H+Wkly9YoNkChX9g/QdVToHmSnCGgsvZS4J+3XROuRTsEzZvz04ARvfeBNouNNUp93Gxjxdht6c/EvkM4nj25Lgr/1KeR3i3929v/lYbJry85WJysP8IniA3qyyFr8qM6AH1UUOTwuKqAn6gpov7QAHVcXwKMCA/YnNUZW+2VGrPqVRq6Oio1c+fU2ngxY+go=",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "digits": "638512497"
+    },
+    "B": {
+      "column": 4,
+      "digits": "618495273"
+    }
+  },
+  "source": {
+    "booklet": "SM_202502_IB",
+    "date": "2025-02-28"
+  }
+}

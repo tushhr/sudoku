@@ -1,0 +1,28 @@
+{
+  "slug": "odd-sum-pair-sudoku-9x9",
+  "name": "Odd-Sum Pair Sudoku 9x9",
+  "variant": "Odd-Sum Pair Sudoku",
+  "size": "9x9",
+  "variant_key": "oddsumpair",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Adjacent cells marked by a circle contain digits whose sum is odd. All possible circles are not marked.",
+  "tags": [
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/sf6-lkg-47i",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZdb9vGEn3Xr1gskLdtoOXnx5vi2EUBx0krXwSBIBiUSFusSa1KUteyDOe358yQqkhKRtECBQqJ3NHh7pwzs5wdVdvEPG6VHtPXDhRGfBwd8GUFHl9jxsfqNqvzNBKfk+Sn6bYQX+KsFFP2IMJdKC53cbHJUzXZ1itTRuL60y9KfcnjZSpikWQPWS3uS1MILWojQpGtMaTxciXSYlM/i2Wa5wBFvUrFQ5klojKw47qZ06yPN5s0LiuR7uJlnT8Ls4ZzrOEppXl6Z12Ipcm3xVrE60TYO1uYbZ1n6zQRC7N7L95ZHyfJ75C0rpmwEkVcPtLTZ4hcZuUyT+FhXcfwypyVeFqZKhUVIs4qYZLkvZhA6cZUVbag2byoEnGZirWpW4fv1eerK3Uf51U6mlHycM1HM6mlkhYuLeffZZN++Z3hcD562f8Wvezvotn8Ve3/dzSDozmNXnC/iV6krWU0kx+kcpT05FxJxyfAkaAi9wACAtwj4I4JANefAPuAngPgMWB3AJcA/wj49mCJ7wxmBMzS0RGw046OwCNgcpQesPTgOCMc0mrNSMeJtlhJ2EXCAbO2WUvHsbaZu6Nf20zeiVk7zNX17LDnLrt7gnjM1fXsWUM9Hmv2Dgi2UvOGfjtsqK9kXOJNvpuihmrMO6TLPfPAcWiJpWTzDt5Npw3u2iTuFPeY/gzuvzE/eAMPz/N6Ib0L53CK4BT3x2/gFiVuiCNNV5wsi++3KAi1t/n+ke9jvrt8v+Y5l0irZYXKchA4/GFUlov9Jtv1leUjELJ9jZMOu0524CorROBkh6GydbMWo7KtZi1GZVPyyXa0st12rW2BC0ExF05PeifI9sbgQnKYywEXSpO5AmWPESz5GVvgatZiVDa9u2TbOJqdZi1GcLVrPZzQXqvTQ4x+y+UTVycuv/GPEXabBx956OrxW/0+Yvdb/T70+2281B50G69GvLrVrElzJz+61amhkyqWbbcflz74RA51EwtG2BQLNu0rb90F3x2+e7ylPp2Ao9HMcblLdT/efwuhg366Le/RZ3DUty3yxpRFnB9/X5hynZad3+hJZSrRBWRl8ruqXR9xD1GMrbfFAku6UG7MhvpbD8we1qZMzz4iME0ezs1fmDIZeH+K87wHVH9s0ed6UFOjPagus95vPrh6SBHXqx6wiGv8uahW2abvCUnpC6jjvsT4MR6wFceYX0dyJ0dyaYqNHM1s+m9DXTaM9hO1/7nphYd2rPa/os1+ig5dmXrtTPKBhNOEp1owL4/mV35O1kXbVsewb5oD3oH5DWb/aNt/iWb7WyWJ7gMvJ1MW5v+Q3Mih3xC8QFAz2UlL86QV1/LRmTg5qzo4qraPqslsVJM1VN2G1VF9/S+IDuevzbbov/V/p9sq/1kn+MujZdeWninPVh/gMwUI9GyhtfhJrQE/qSoiPC0soGdqC+iwvACdVhjAkyID9kadkddhqZGqYbUR1UnBEVW35mbzEVs/AA==",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "892645317"
+    },
+    "B": {
+      "column": 1,
+      "digits": "912835467"
+    }
+  },
+  "source": {
+    "booklet": "SM_202503_IB",
+    "date": "2025-03-21"
+  }
+}

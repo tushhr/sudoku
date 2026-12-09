@@ -1,0 +1,28 @@
+{
+  "slug": "slow-thermo-sudoku-9x9",
+  "name": "Slow Thermo Sudoku 9x9",
+  "variant": "Slow Thermo Sudoku",
+  "size": "9x9",
+  "variant_key": "slowthermo",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Digits along each thermometer cannot decrease at any point from its bulb to each of its ends.",
+  "tags": [
+    "line",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/bab-gfl-vnd",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVVLj9tGDL77VxRz5kHz0Iyk2ybN9pI+0t0iCARhofU6WSP2aivbTaDF5rfnI0eOHnbQ9lCgsD1DfxLJj+SQszvcNR8PpBP+2oyw4+N0Jj+Tefklgid0vd5vVsUPdHHY3zctBKJfLy/pfb3ZrRYlv4FftSiVVqQMflpVX7qrL6VSpKvFU/d78dTdFGX1TN0fg5gN4lXxhPWX4klZr4pSvVDkSHlVkUotAzksiV2gCQPpCHAMwPc3QGxkAxByBsIAZJoBPwC5mQNi1A2ATtKZX52EmZLW4nmCZHM7RvjbEWKFzQSRoEcRaCcEL4a8aCcMke7hHfE+SpVOheEoNTqVVIwte4nrm3fUQUs13h2rEUjVbdt8urlC9fdc0iOf9OQJ9C5F28h6XZSl8+RSSnMKtqJS6xRnzlCG/568pTRh1FnSFudIBzx1lGsKGeMe59IBsw57jt0zagwkoCk0vKsq6izOEXU/yprImsr6Wmi8QijG5GQc8mpwRuHOcG5YTgOZgAqwHDQOPvLBcpaSyZEtlvOcrI662MmaqIudrIu62Mmmva418IXciS80E59Zln0CX6ib+HLwhdMhvjKyCTLKdpAcy+dIfHmyNupih6+oix2+el2PhvU9T48YQ+8rsK9RXCHaxw65z0NAHsZ8Qs8/IPbQ80eZTOjj5Wmh+3g14tU9Z82cR/nRPU8NnjraxD6NSx9tIofcJSIjD5pjQdHeSuleyupk9VLSwCNjsShxqHhojT/+/4VgJGL6qV2zudkd2vf1cqUKGZok2MNhe7tqJ9CmaR4364fpe+sPD027OvuIwdXdh3Pv3zbt3cz6p3qzmQC7Pw91O1VertvlZgrt2/Xkv7T8BNnW+/sJcFvvcWXs7tePU0urh/2UwL6eUqw/1jNv2yHm54X6rBZq2Wwf1aK0uHdyvl3yontD3U9x0B3vH+re4Hr5ueiu+HaJNxGPA3nJQHw1iG/lOUsv+2mJmYTbKMoQ30GMibl5HZHfirK7JsV+Xog2i2rb/AWukQf/B9NbRFOqUT7ik3gBH4czj82L79PF3DzSZTHSZekMXY7iP6abV8+xEsm/utrHF8vpNfFPZvjfDoXPfbc17dmGA3ym54Ce7a0eP2kv4CeNxA5PewnomXYCOu8oQKdNBfCkr4B9p7XY6ry7mNW8wdjVSY+xq3GbYWyJ9BU=",
+  "answer_key": {
+    "A": {
+      "row": 8,
+      "digits": "524937861"
+    },
+    "B": {
+      "column": 6,
+      "digits": "819623475"
+    }
+  },
+  "source": {
+    "booklet": "ISC2026IBv2",
+    "date": "2026-08-15"
+  }
+}

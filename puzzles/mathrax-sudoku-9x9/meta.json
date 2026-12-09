@@ -1,0 +1,29 @@
+{
+  "slug": "mathrax-sudoku-9x9",
+  "name": "Mathrax Sudoku 9x9",
+  "variant": "Mathrax Sudoku",
+  "size": "9x9",
+  "variant_key": "mathrax",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each number and mathematical operation at the intersection of cells indicates that the number is the result of applying the mathematical operation to each pair of diagonally opposite cells of the intersection. Each 'O' at the intersection of cells indicates that the digits in those cells are odd. Each 'E' at the intersection of cells indicates that the digits in those cells are even. Some numbers may be replaced with '?'.",
+  "tags": [
+    "math",
+    "neighbour",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/fy6-pl2-lu7",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVVdT+s4EH3Pr1j59Xql2M73G3DhvrCwbFkhFFVVWgpUpA2bpgtKBb+dM+OgOG3Ralda6SqNfXri+fJ4xuvNXfW0kcqnn0kkZjyBSvjVScSvz7wvrxdNOc9+kUeb5rGqAaS8PDuT90W5nns5rcA79nKhhBQarxLj93b0ngsh1djbtn9k23aS5eM32f7Zw6SHo2yL8SLbCqNFlotjIQMpIjGWIlREBNDEeqWIzQ6hVEDMUS+jTExM5KwJU2KSntEBW7oUMuqkdBASo351qDAiyrhUzA4p/Y05qytmST1YxpKu+oSdCq0cU8b3d+WMz26dugyHF7iLFC8ayCnWnrraNXvlOm80e+WGaHTCO/PqUIY3a2Ax4F1XnfcctQlYWe8FUqg4kbefiYylKOq6epmMcHAaOg2f6Qr3vkDujKU1j9c4GbI1PH7n0ecx5PGc15zCjtap1OSdpgwaqUNsBOEwlpwrwrHCgcZuEE5CqVMESDhNpVFWFrM02spiliawspilCTtZo2ELUbMtFEmE/BGOfNhCWGwrgC3sKdtKJCeU9PgatqwsZmmMlcUMW1YWM2x1shEKMer8jBBj3NmKyZYTV2z1Ywbu9iHGPrj+0PlkjNjpYDKG/3EXL3UB1cWrEC+dL8bks7M/lDrG8FNZnZiHcdFBZIw9VDYWzMAUC5J2w6k74THgMeKUxtQKPC8PQm5G7hP9XAxaHbqaWFflZL2p74vZXGTcDCVzq81yOq8HVFlVz+ViNVy3eFhV9fzgJyLndw+H1k+r+m5H+0tRlgNi/demqIfCs0U9K4dUUy8G/7keB8yyaB4HxLRocBWsHxfPQ03zVTN0oCmGLhZPxY61ZR/zmydehSdm1fJZeLnBfZLSrZFm7ZVsf1Db6e8V2V7h2vgta0d0a9gbhtoBL9KApz284e+ETiypfOCLDgPeAtqNmZxb5vcsb6+lIDvHLE1QLKu/4av1g/7D0ymiyYWzH/aLvVi7tdzTjr521/TuErTuEjrgLkXxP7ubjt9sJvx/dWW7Xf+/9fB/bAqvXbVV9cGCA32g5sAerK2O3ysv8HuFRAb3awnsgXICu1tRoPaLCuReXYH7orRI6251kVe7BUam9mqMTLllhrbF6AM=",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "digits": "392578614"
+    },
+    "B": {
+      "column": 2,
+      "digits": "132879465"
+    }
+  },
+  "source": {
+    "booklet": "ISC2023_IB_v2",
+    "date": "2023-05-28"
+  }
+}

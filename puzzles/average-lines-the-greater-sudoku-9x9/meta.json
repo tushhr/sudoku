@@ -1,0 +1,29 @@
+{
+  "slug": "average-lines-the-greater-sudoku-9x9",
+  "name": "Average Lines & The Greater Sudoku 9x9",
+  "variant": "Average Lines & The Greater Sudoku",
+  "size": "9x9",
+  "variant_key": "averagelinesthegreater",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. A digit in a large circle is the average of the digits in all cells connected to it with a grey line. Digits can repeat in a circle- line combination. Each digit in a small circle between adjacent cells is the larger of the digits in those two cells.",
+  "tags": [
+    "line",
+    "math",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/asu-429-ppl",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVffb9s2EH73X0EI6J64QNQvWn5L27QYkHbtkmEIjCBQbCXRKkueJDeug/Zv73d3yqxfw1BgD4Ns8vyJvPvueCTP9W5dftpp49LHn2v0eAIz5683j/jrts9l1uTpQp1+TqvkPlXnWZHW6id1+ZCqt1WaNGmlLlihivexOtsnm22e6tNd81BWC3X+7hetP+TJKlWJWmf3WaPuqnKjjGpKFausQJcmqweVbrbNF7VK8xygaqD9vsrWqi4hJ42MkfnJdpsmVa3SfbJq8i+qLKAcc3hIVT6+8F6pVZnvNoVKirXy974qd00O3mt1W+5P1AvvNT6nrTrMTFSeVPBtlVWrHLpqtp+0Hpd3/JNH1zwcHIloDTNFka4aKIYb0PWYNQ/Qdl+lXxQZPFGvZdYqKVSVgndrTyz9TGOgZHObFUmTlcWJUDs7Osuj6w2bFHa3afOYpoDXfyKqRdNSaUmzI9WYM1ajTlXzWMrwE/3rmzf6LsnrdLY0nAHu9WzpGEc7Hr7Guf52uPq2dMTozbmjvevZ0+G3xdPhZrG8/qoPvx/F+VG8WDyhfb94cvzIWSydl44OtBM512h8AmIHtki/dqwlYH4E5gzA/jMQhwSER8C4ZqDEuDEhUQcxo1kemw46iM8I3P0bCYbGTcgenB49CPwOY0ECtmU7yJwZ9pDgaF2QmDV39cTshX9EQp81d5GgE8A2oox09EQS9Y6tSDhLNAQJ3KEeOz/GUJCYx3T1yFp0/LIua+7osRINiWGLsOaOdRuwpx3NNvR6XiB/DGfR1XMWWe0kFXb2zQXOlIZSEQOJYKR7CQqUho9QS7TGKBEZocan9ZuAJ3WYgNZ2DIeT7CSjwglvJLPgfzvhooU5oGOYc2wCJjJjmLNtAib/R7Dk3Rjm5BvBkoET8KRJycUxzAk5hjkrxzCn5gQ8yVuSdAxPB1bSdQKeDJUk7gBG3r7h7PW4vcSxqA8+t6+5dbkNuT1HhkeutggisiKwmrIakg31HEwgRZ6m7CUp0JSx9DbWMVYaUmg0ZTy9jTQlBSRjIs1JTLKPmz2QEcaLIcs89NqEos14HsaLDfQYI5aNbzFG+KDXhs7vEC6dgbQHZR6lhIf7IvC1FyLMJIdWexbGSbYGhQQUkzwPtUcJR3Ica9/IXPTa92Queu0HMhe99sN2ru/BFpxgWyhOKEgkI3KehUNsK4AtEGdbc+27WBrS43qwJXPRa9+XuehhS+aih612boQCKGp5RvDRtrYs2er4ZUU/eshtHCzi0OVDC8cyfLctfwv+dO8xH3Awrb8G/pqWsyHOnfiYlqcBT7rbWA77fplnnYihEV/QQyZfsGh/cDa+4jbgNuIMtHRtz2bLAAs/eJBG/ycE5QkqEKcu85t6V92h9nEWXMBoxord5jatelBelluqsHpgdl+UVTr5isB0fT81/ras1gPtj6jJekD91y6p+pPlYOhBTZX1fvNV0EM2SfPQA26TBiV4/ZBt+5pQ/PUJNEmfYvIpGVjbHH3+OnP2zsxB9bl1ZksfNWBAFV68OHzUh7dSHD3XgvrwESXeu8XhPVV4SwdXNZ9efNeHEM9kPE5FZBq9J+lVW2G5kN9LfRFAvII4vAAPHxbLw6V2yNRLVkCisyk/g65Qod9cKhPQCYm8kf80zzUdncKnwvhqyBjv/SNjEoUxSUPGrUvEuHeT/7d04+uvshjuD1XY3TrpR28dOcb/9VzYtxuurCb3HOCJbQd0cnu1+GiHAR/tJTI43k5AJ3YU0OGmAjTeVwBHWwvYP+wu0jrcYMRquMfI1GibkanuTsPJxdJ3",
+  "answer_key": {
+    "A": {
+      "row": 9,
+      "digits": "129543768"
+    },
+    "B": {
+      "column": 6,
+      "digits": "526419873"
+    }
+  },
+  "source": {
+    "booklet": "SM_202302_IB",
+    "date": "2023-02-10"
+  }
+}

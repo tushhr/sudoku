@@ -1,0 +1,18 @@
+{
+  "slug": "hidden-dihedral-shape-sudoku-9x9",
+  "name": "Hidden Dihedral Shape Sudoku 9x9",
+  "variant": "Hidden Dihedral Shape Sudoku",
+  "size": "9x9",
+  "variant_key": "hiddendihedralshape",
+  "rules": "Classic sudoku rules apply. There are some numbered shapes that must be put into the grid. Shapes can be rotated (in 45 degree increments) AND reflected. Different shapes may not intersect each other or share cells. There may be multiple ways to place shapes.",
+  "tags": [
+    "hybrid",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/0bx-2gj-l95",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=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&a=LZHLEcNACEN7yZmD+S1QSyb9t5G1xEmDEQ8t/n4/+jxSH7mqEtAjAy1paItDR/JVXb+qKNTkQJ3zGmLQ9ZuytvVZ0GfJeSvy3Vi70+fr89z+5vIiz5v5fPcEc1mjbfzqD4Zc0bsrXtRu2AWX/+69+BcXvELQEoHx2F6BEkRnoErGS1qyAMsGJek8DHF4iMM7HD77MO4ZwOrBXCksZZgrB6UCG4px+0HVPFo7KJ2g9AG6G+PDpwyfMgnYMO4w7vAXz1zK7/cH",
+  "source": {
+    "booklet": "Happy_New_Year_2024_Sudoku_Contest_IB_v1.5",
+    "date": "2024-01-01"
+  }
+}

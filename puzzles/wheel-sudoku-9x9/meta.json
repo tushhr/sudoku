@@ -1,0 +1,27 @@
+{
+  "slug": "wheel-sudoku-9x9",
+  "name": "Wheel Sudoku 9x9",
+  "variant": "Wheel Sudoku",
+  "size": "9x9",
+  "variant_key": "wheel",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. The digits inside each wheel must be located in those four cells in the given order. Wheels can be rotated, but not reflected.",
+  "tags": [
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/w18-pj7-rra",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVbPb9s2FL77rxh4fgeRkkhJt7Rrdum6dclQFIIRKInbGLWjTLbbQkH6t/d7j1REyS6GHgYMtsjPn95v8pHeHW7bTwfSCX/TgjDjk+lCHlNYeRLhE7pc7zer6hc6O+zv2g6A6I/zc/rQbHarRc0SeJaLWmlFyuDRavmtv/hWK0V6uXjs/6oe+6uqXj5R//cIixFeVI8Y31SPKi1VVasXijJSVi1JZZYJWNViF4RIZCORp0yUESESbiRswgSiGwid6JmOTkQp8qN1xszZGIrOxU4ayeRiJ3Klczf3ZUUmtmzFcuQ9y4XJFVmE79Mugq9nxokdGzFFPtcqhYH3gcl9XpGdXJuZVm6GGg+MtVLTSMv6mCMtW0g1ipiRCCMZl4gWFmtkJMLIlzOiFcsYifA5C2wNLRvk/bBBHKmm69ovVxfYkHveZcN65UdvoHcOPZSYJAlIoLgzjHQZi0zATpMkxLjIZxipP8sEXOYkyQGj6DMcfImMx1gGkkQZGzvD3peXYYwkjJTgEg1DfSrjrzImMuYyvhaZV0jXmJJMhlQMWjJLyfC+ZJw7MryTGCN8w3uIMdIyJWrLuCwp1V4XM6XG62KmNPO6mCnNg25q4At7SHzh7OB+Y2wT+EK64iuDL+xp8VVQmiBdtpMY+PK6mClNvS5m+PK6mOEr6GK5jA1xWuTogi/HvqK8nLePGTjUwaEOcTwuxO+QuwvxO8TvQr58OOqQr0a+3DmCOeaoPrzzBCNO7W1inualB5uoofa5YAbmXLBo72TpXsqYyWhlSR2fkItFneVyRscf+/9icAPgsFe7dnO1O3QfmpuVquSOIOHuD9vrVTehNm37sFnfT+XWH+/bbnXyFZOr24+n5K/b7nZm/Uuz2UyI3T+Hppsq36y7m82U2nfryW85TibMttnfTYjrZo8bcne3fphaWt3vpwHsm2mIzadm5m075vy0UF/VQt202we1qFNcsyVfpmXVv6X+N39ADtct9W9xm/5e9Rd8mfqLl48DETKAr0b4Tt4zehluqgT4TcCA7wF9Ya5ee+bPqu4vSbGfF6LNUG3bz4jVx8G/Eek1sqlVVA//xv/fGC5GPpLPfhxuOobL0IfL6ES4nMV/HG65fPIrkfzUP5n40vJX0M+e4f96KHwN3dZ2JxsO9ImeA3uytwJ/1F7gjxqJHR73EtgT7QR23lGgjpsK5FFfgftBa7HVeXdxVPMGY1dHPcau4jbDsSXoOw==",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "digits": "546271983"
+    },
+    "B": {
+      "column": 9,
+      "digits": "961423875"
+    }
+  },
+  "source": {
+    "booklet": "ISC2026IBv2",
+    "date": "2026-08-15"
+  }
+}

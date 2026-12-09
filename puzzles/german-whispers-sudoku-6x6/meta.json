@@ -1,0 +1,28 @@
+{
+  "slug": "german-whispers-sudoku-6x6",
+  "name": "German Whispers Sudoku 6x6",
+  "variant": "German Whispers Sudoku",
+  "size": "6x6",
+  "variant_key": "germanwhispers",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Adjacent digits along the marked grey lines have a difference of at least 4.",
+  "tags": [
+    "line",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/xty-iwl-tvx",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVRdb9s2FH33ryAI5I0o9GHr681Nk2JAmnVLhqAQjIC2aVsLJXqU3DoK0t/eQ1JeLNnDUAyDbOro8PLcK4rn1ruletqxGFeYMI/5uEJvbP+RZ36H675opMjIR6FLXpGHTVFvha7JnRUg0T4iV3tebqVg012zUTojN59+Yeyz5AtBOFkW66IhK61K4pNGkYgUFW6CLzZElNvmmSyElCBJsxFkrYslqRUwb1yMW8+3W8GRVez5opHPRFUQxxobotW3i+CSLJTclRXh1ZIE+5CoXSOLSizJXO3fkYvgA37T5Z+oqmqcak24VNXaJi65fkLsWotnYpbVZMO/uvpXK6GFyadWBFVJweuGjN8R9uv1NVtxWYtR7tst9GajnPqU0QB/n86+U7fN9Lul09nopf09e2kfs3z2yto/3mDyBu+yF4y32QsNIprl9D1lY0YjOsPgGQJKvpUH4RsiPCISQ0wPSyDkW7kvB7mYUa6xYY93+FQNFh4WTU4msOzaLg7seI/yWBva8YMdPTtO7HiDBKE5SzSDEo5UmDqUsjGqBoo9ljiUeCwN/uYcSkKWThyaHFAcssQhqEzc2knCYoNQ0BVS+uOE+ROkCrABk5T5ZtJgKPsJdsfgBIfbJDQ4DVjghRbjzgJ/7PgoZr7ZB4uhGXWa0UAz7jRjaMadZhwAO00/QXzaxaeIT7v4tF+Dn3bxaQjc1ZCOgfHCAV7uwe75pR3HdozsPsfmkIxGeRhZy7rrP2BzYjsr3yo4XOLkds+XSldCHz3DOFpQHGJaK/lY7/QKZqKZtQCzXLUr51hyTEmltsZQPbJYV0qLs1OGFMv1ufi50suB+jcuZY+o/9pxFHlMLQq9kH2q0UXv2Z78HlPyZtMj5rxBH6w3xbavhE3pF9Dwfon8iQ+ylW/v/DqiezqiC1VuKT4qukhkmkSatVPWfnRmP3QT1v6GLvEpa29Nk8ipNS+Ml5uACeCViw8AH+y8QZddx/CAb4Ej9AbAL4DDRtB+zvL2nlGT6r0VMJCW6ivKdaWYZxQ7xwvl9GhL3EzX7bqMpoFMbcWHiWHdiArf6jbQ1W3QsO7uxUzd7oM+3vwPRaezV/dJvJ9q1cd99mfbputk/2r5fWc7pc86D/QZ84E9a7KOP/EZ+BNHmYSnpgJ7xldgh9YCdeoukCcGA/cPHjOqQ5uZqoZOM6lOzGZSHfstn40s+gE=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "563421"
+    },
+    "B": {
+      "column": 2,
+      "digits": "214635"
+    }
+  },
+  "source": {
+    "booklet": "SM_202304_IB",
+    "date": "2023-03-24"
+  }
+}

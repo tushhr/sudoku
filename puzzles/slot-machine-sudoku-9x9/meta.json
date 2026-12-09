@@ -1,0 +1,27 @@
+{
+  "slug": "slot-machine-sudoku-9x9",
+  "name": "Slot Machine Sudoku 9x9",
+  "variant": "Slot Machine Sudoku",
+  "size": "9x9",
+  "variant_key": "slotmachine",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. The digits in each marked row or column are in exactly the same cyclic sequence wrapped around the grid.",
+  "tags": [
+    "direction"
+  ],
+  "short_link": "https://logicmastersindia.com/s/iez-2fo-r77",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZNj9s2EL3rVxQ886Ah9X3bTbO9pGkTbxEEgmHIXidrRLa2stwEMja/PY8zNCTZXrQoUKCwxTd+4nA+yBl6f3hovhw0he5rMw3EJ6KMH5Ml/ITMh/p+09Xr4id9c+gemxaC1r/d3elPVb1fB6WbgWcelIqUVgYPqfn3fva9VErTPDj274tjvyjK+bPu/xjEbBBnxVFFiSqMVlHOEBuGJBSwAjIljQRShkymZBlDTgIyhUJZhsLYo8wikpWIxBoZP8/KYmTFIFk/L/LrRWKTYj8v9uslYpYSNw8BvUVAFnKpbpWO4LmaIzQ4wUkiThFYaJUuYycihdkSkwcC9kplByKDw6WKByJnlWggKORV0zHDnozscD7OtBDpxDSF56aI2Jt8xBi2NQqJDDJSqpshas7ldGXL64y13K5P4qSEPcxODHJKxRHjx1NmU62qtm2+LmY4lJ07aSfr8cUb6N2xtuHxHqdO95bHn3kMeYx5fMNzXsOOMbk2kRwFoDaxbD9Qm1S2HIhikeMF1CaXIwXUlkQXqK0RXaC2kegCtY29rjWwJccNqI0/+kDYkuMHhC05ckBt/fEGwpboArX1xxgIW6ILhC2vm6DIE+9nghhTbyt1tkZxpbI+ELLPQ4o8jP1Jvf8pYk+9/yn89+VpXYchHy8hXvI+k/N5lB/yfhL8JFkTOI3LHUCWkUOSWICQXSzYtA+8da94jHhMeEtT12aCoIxibnTjT/L/YtBG0THVvqkX+0P7qVqtVcGNVjO3O2yX63ZC1U3zVG9203mbz7umXV995cj1w+dr85dN+3C2+teqrifE/s9D1U6VV5t2VU+prt1MfnM9Tpht1T1OiGXV4ZrZP26epiutd93Uga6aulh9qc6sbYeYnwP1TQVq1WyfVFBa3FW5u5Hyon+n+1+kC53uLN2/w5X0a9HP3I0kt5drBzzJQHw9iB/4vZNe+VYWQn7rZYgfIUpiFm+E+b0o+3utnJ1b1nai2jZ/wVfxw/2Gp0tEU6pRPuSNXNqnzul62s3L7trBXSeKu0664q6L4j92N58/y06E//DvgNyh467/73r43zaFb77amvZqwYG+UnNgr9aW5y/KC/xFITmDl7UE9ko5gT2vKFCXRQXyoq7AvVBabtXz6nJenReYM3VRY87UuMzQtlj6AQ==",
+  "answer_key": {
+    "A": {
+      "row": 7,
+      "digits": "574368291"
+    },
+    "B": {
+      "column": 4,
+      "digits": "469128357"
+    }
+  },
+  "source": {
+    "booklet": "ISC2024IB",
+    "date": "2024-08-11"
+  }
+}

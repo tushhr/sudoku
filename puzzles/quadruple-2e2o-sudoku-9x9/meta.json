@@ -1,0 +1,28 @@
+{
+  "slug": "quadruple-2e2o-sudoku-9x9",
+  "name": "Quadruple 2E2O Sudoku 9x9",
+  "variant": "Quadruple 2E2O Sudoku",
+  "size": "9x9",
+  "variant_key": "quadruple2e2o",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. A circle at the intersection of four cells indicates that those four cells must contain two even digits and two odd digits. Digits given in the circle must be present in those four cells at least once for each instance given.",
+  "tags": [
+    "parity",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/qdn-zzj-4cn",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=zVZZb9s4EH73ryAI9KlEV6Quy8A+OFe33SRN2gTdxjACxaYdtZLo1ZG4Dtrf3pmhXMuW2z2wDwvb5Pgbcma+oYajsp6aT7WQDn59R8AMHx8k/Kl+QD+LO+IqqVI9YJd1PC3qRaqZOlZv2DuywaJlxI6XcQa4GNbVvSkG7PTslRAXaTzRLGbTZJ5UbFaYjElWGRaxJIdJx5N7prNF9ZlNdJoCyKp7zeZFMmWlATmu7Bq7P14sdFyUTC/jSZV+ZiYH47CHlhTm8Zk6ZBOT1lnO4nzK3KXLTF2lSa6n7M4sX7Bn6gi+QzZJiglQAOvoDkLRRaknVWJyZmZsZuqC4ilBNU0mcaVLGwswK3Vbn9VlBS7zKsbQH4HRg85ttCXFgJiZThvoBTuyqnmC6xq6TTRk606zRaFLnVdWu+MPYkh1DOuI+swUlnuSl1WMCNklnuLNyYmYxWmpxesP96eHZvh4NPzjoV/d3MiXTv3Kef/x5OPzt9nvrxK3kCfn/Yuzi7NEzYe/HR5cBsfPg4u6vK70w2UmDz5e31zNLt7PI/X5+PzGW928cfzXN7NfHobXv/ZG+HTAb9wbcckFV/CTfPyV2+eLfyU4GveeVm8HT6vbwWj8RayuN2J/I74bPMF4PnjiruKDET/gwhM84GPBvT4CYEmSecF9iYC7AQIXgf4G6NOKoAWECECAa0A65KZlVTrkJ2ohiuy216hoF/HIznATrvTIV9uOT7taAcuAdrUiVpZlSAjZUb6N2WtBAfHyW0joEFNryUIN19Y+16FVnk2IhWR3lQp2rLtux7rrEpfvccKhSTq6D+ujCwWPCyjJ23dwGVRcqO9Z8vdolIeU+oLbUrg9W8OYji5MOenClJcuTMnpwpSgDmyT1IUpUV2YktWFKWN7YMxaF4YT6cCQyxPKqKLxCupDrFwaj2h0aPRpPKU1x5B7pSKhPHhgFWbPFZQqlP1QqBDyg3Io4Wb3rdz3hYogLJSjSLjS7oVZuMruhVm4eEAoe1K4frPXVeALYidf0C0CYI1yAN0j9BpfHviCUyRffeFiwaEdR4EvuxdmQRlD2XXAl90LM/hq9gZ9sN/EGQBHPFSyj75avEJrH2aQmzyEkId2PGETfwjcwyb+EOIPG77QDl3Z8JXAVzYxS4y5lR/ZxCkhTmltwrzNC58bkiGH0nKBGWTkAof2no7ukEaPxoCONMQLsdcbeT515fYn+H8heO83rwHnpsjiFO7/5v+hKXJdtP5DWys0h1bAS5PelnUxg9eDW2rnfGCbVVuzheV1dgfG2lBqzAK7+x4La9UWmMxzU+i9KgT1dP4jU6jaY+rOFNOdmB7jNN3m8mcdA+k2ZAt9C6qKZOs/XZFbSBZX91vAXVzBK1l5nyy2LUGStwOo4u0Q40/xjrdsk44vPb7kPT4x2YL3RlA5eMJPq2iwuhSrl7btrXu8WF1C7z4brM6xdY84tAO4z7I6rRJ4DTPgtcHghqK+64N4bG3AzQcPP+pROmz6qQPyuW3aHogfQNxtFquLwWjlCo7uD8gAijwzD0DBhof/gcAdkBzxVpqEC4rmtaRxiBftkEisFX+HCuwEU2sqKFoqKO1SabgileaCP7WGkMfVf8QjGn+xB+f8o9esdt/+dx3nL6+wZVPspvhJvW+Uu/Ceqgf0J4Xf0u7Df1DjLe0u3iloDLZb04DuKWtAdysboG5xA9ipb8B+UOJodbfKMardQkdXnVpHV+1yH417JH0D",
+  "answer_key": {
+    "A": {
+      "row": 8,
+      "digits": "752491863"
+    },
+    "B": {
+      "column": 2,
+      "digits": "238714956"
+    }
+  },
+  "source": {
+    "booklet": "SM_202603_IB",
+    "date": "2026-03-27"
+  }
+}

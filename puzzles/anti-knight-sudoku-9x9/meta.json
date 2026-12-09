@@ -1,0 +1,27 @@
+{
+  "slug": "anti-knight-sudoku-9x9",
+  "name": "Anti-Knight Sudoku 9x9",
+  "variant": "Anti-Knight Sudoku",
+  "size": "9x9",
+  "variant_key": "antiknight",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. No cell that is a knight-step away can contain the same digit. A knight's move is 2 in a line and 1 to the side, as in chess.",
+  "tags": [
+    "classiclookalike"
+  ],
+  "short_link": "https://logicmastersindia.com/s/3hn-hus-pe9",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVtb9s2EP7uX0EQKPaFC0y9WvrmpskwLM26JUNRGEZA20osRC+eJC+ug/S397kTU8myh2IDBgy2yNMj3t1zPN6x3q7Kx63SY/p7Y4UZPw8SPc4k4KfFx+o2bbIkFtOiScUvRfqwbsQNGxDRLhIXO5NvskRNt826rGJx9f5npT5kZpkII1bpQ9qI+6rMhRZNKSKRFpgSs1yLJN80n8UyyTKAolkn4qFKV6IuIZumXdPqm80mMVUtkp1ZNtlnURYwDh1eUpVPb5xzsSyzbV4IU6yEu3NFuW2ytEhWYlHuzsQb5x3+12Xrjc2nNeg9cjQ/1k2yEebJgI0pYKlojGVUmzxpSZyJqV3+Qy3y8i8QqIVDLIwgT+yZY2S9dJUQK1PTiuU6qesz9evlpbo3WZ2MZrSteOajmdRSSQePlvMvsk2M/MJwNB8973+Pn/d38Wz+ovZ/dOKkE2/iZ4zX8bN0IxnP5FupPCUDOVfS8wmIJFyReQC8wusAXxMQ9ACXgLADgjEBkx7AK9weEAyMhryiZzQa2ogcAvwO0GMmgqA75HjNZMBNjzmenmGtPUKm3R5ozVq9TdAO0+kR1m44RDy209fyeE0vKu2znT5nn9cgmx1yxDDgSPuWA07Tt0iRTc05/fSa01BJU+Gc392gwhqs+xapf/QFepes7fB4i0Oi9i6P73gc8+jzeMVrLuDHcSLleEicg9PoucqhUEj2Q+WEoExyqNEXQJbkia+cCORIjiLl6lYXs3KdVhezcr1WF7NyfavrOvCFU8O+0GvojJEcoPeECIt9efCF1LGviXLpOJCdsQNfrS5m5bqtLmb4anUxw5fVDSawb3kGiDG0vkLy1YsrbO1jhmz3IcQ+9PmEln+I2EPLPwT/0MaLZupqG69GvNpy1sS5tz+UOpbBU7c2MR/GpV9tYg/pCLOMfdAUC5L2kVN3zqPHY8ApDakrjEYzz+ee3v8F/y+Emp+9R67LKjcZmqB9Py+rIql670nRVIlEP5R1md3V2+oe94uMuZsqxoptvoBKH8rKckOt+QBMH4qySk5+IjBZPZxavyir1cD6k8myA6D+c2tAsg8t02qZHUJNlR68c/keILlp1gfAwjS4gOt1ujm0hE05JNCYQ4rm0Qy85V3MLyO5kyO5LPONHM1w6pGgCd04Ubyfqv1PbWt7vZrU/jdcOe/j1xuK7p2Z5FaELsJLHYgXnfiRv5N0brvkGPJ120N9iJ8gDtva/kM8298qSQ7fsgESJd23ttfyO0gvENhM9ram/WLpWY/UDaff4+12vElseZM05G0DI95tYu+u/gPS0fylTc34H93+/Vvj390B320qO1t+ZXWyAgGfKEKgJ4vN4kf1BvyossjhcXEBPVFfQIclBui4ygAeFRqwv6k1sjosN2I1rDhydVR05Kpfd7P5iKWv",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "digits": "876914352"
+    },
+    "B": {
+      "column": 9,
+      "digits": "719682435"
+    }
+  },
+  "source": {
+    "booklet": "SM_202501_IB",
+    "date": "2025-02-14"
+  }
+}

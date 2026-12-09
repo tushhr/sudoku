@@ -1,0 +1,29 @@
+{
+  "slug": "even-sandwich-sudoku-6x6",
+  "name": "Even Sandwich Sudoku 6x6",
+  "variant": "Even Sandwich Sudoku",
+  "size": "6x6",
+  "variant_key": "evensandwich",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each digit outside the grid indicates that the digit is sandwiched between two even digits in its adjacent cells in the corresponding direction. All such digits are given.",
+  "tags": [
+    "converse",
+    "outside",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/moo-fc0-mp2",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=tVXtbts2FP3vpyAI9B9bSJRiW/qXpskwIM26JUNRCEbAyEyiVRI9Sm5cBSn2IHu6PUkPL5XKsl0MKzDYJq8O78e5pA7drJfm41rMxFxEcxGIEJ8oiEUUSxFJzPgFhAfiqmhLnbLTT7pml6pePhT5PbukBGy6mbLTjapWpRbH6/be2JSdv/2ZCfGuVLlmii2Lu6Jlt9ZULGStYVNW1Ji0QhJdrdrPLNdlCZC195rd2WLJGgNbtd7Hx6vVSivbML1ReVt+ZqZGcsSQizUPL+QJy025rmoGhkxuImbWbVnUesluzOYVeyHf4Hs6ZMRyUyz1ULWol0WuWt344g73nkXDmr5tl023Dxo70T6gCbcl5NQ4Mm5Syz/Qd91SV4S6RLmxVjcrgxL1HSKsztvC1K/YMVpv1s+kEG7BpkBaLLF//vr7JX6s0qpuWG1GnnpTNODm8oPtkFL8cnYmblXZ6Ekm/QkuJhkPueASv5AvvnB/+vwLwcli8tj9lj5212m2eBLd74M5H8zL9BHjRfrI5YynGT/mIhZ8yhdIO3fA6wGIpg4II47iPUIxqP8NoJiXBIQBIckuEgc7QXFIeY+2EKq0VehoKwatAqDK2x5UJx48pntUZntUEkq7VTg5csB0yBIGRO6bCzYrpC378LxlM8GVxat6fQmVtPB73rr9BYSdUbCk8QpHILqIxjc0BjQe0XhOPqcoE85w3HPwkOAzh6QT6e1EChlEZGMWMoy9HcZCSnTibHkkpDs4ik0Qi5YpFjmTPmcyzhkmPidm2D4nZth9zjBELe+PGXbPIdzhgCP1NjiEngNm2Ng3iebeU4snNMY0Tqn1mXs3J5MsntEF5j/TH7edUC7X9hYKhlT6K+7C2EqVw/OJsbW2W89Qu9UcKuKNKa+bPj4lDQrC6nV1g5BtqDRm5a6nEVjc1cbqg0sO1Mu7Q/43xi53sj+oshwBzZ9rXC0jKC9sXo6h1hajZ3otR0il2vsRcKNa/Ds098VqnAmbMibQqjFF9VHtVKuGnp8mfMMnPDfVik8yvF0icrdUknbHovvJXQLDdSa6X3FNvU27C3dLZZyUBVWQk4R5Opjvad1ZJx4MA9gXXsoxzA8wd1XavUuz7kpwV+o1JXAmr8wn0PVU3DPI3qChjG9tiV/pr9u+olP3MTF+XnjmPRt4RwNvZ3reztrl3TfmePsDvT7/H0gniyd/JMF/+q/YvgR/7E77V/FvetkZe1B5gA+ID+hBkfX4ns6A7ynKFdwXFdADugK6Ky1A++oCuCcwYN/RmMu6KzPHaldprtSe2Fypbb1liwlZXwE=",
+  "answer_key": {
+    "A": {
+      "column": 3,
+      "digits": "635142"
+    },
+    "B": {
+      "column": 4,
+      "digits": "261354"
+    }
+  },
+  "source": {
+    "booklet": "SM_202402_IB",
+    "date": "2024-03-08"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "arrow-or-thermo-sudoku-9x9",
+  "name": "Arrow or Thermo Sudoku 9x9",
+  "variant": "Arrow or Thermo Sudoku",
+  "size": "9x9",
+  "variant_key": "arroworthermo",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each line is either a Thermo from the given bulb, or an Arrow with the given head. Exactly half of the lines are Thermos and half are Arrows. Arrow Sudoku: Digits in the circled cells must be the sum of the digits along the arrow pointing out of it. Digits can repeat on the arrow. Thermo Sudoku: Digits along each thermometer are strictly increasing from its bulb to each of its ends.",
+  "tags": [
+    "line",
+    "math"
+  ],
+  "short_link": "https://logicmastersindia.com/s/pbb-9vl-xal",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVVRb9s2EH73rxj4fA8iKZGS3tKu2UvXrUuGohCEQEncxqgdZbLdFgrS397vjnJFyc6GPQwYbJGnT7y7746843Z/237ak074b3PCjF+qc3lM7uRJBE/ocrVbL8uf6Gy/u2s7CES/nZ/Th2a9XS4qXoGnXlRKK1IGj1b1t/7iW6UU6Xrx2P9RPvZXZVU/Uf/nKOajeFE+YnxTPirrVVmpF4pSUk7VpNKMgRSWxC4Ax0A2AplhAL5/AJYBGwEFA24E3HyFE7eRFy9u/QgUmgFEdwB0Iki0RCfCZLImZaSIEaEfsdVJPiOjE+Ebhai1IHmE2DlBnUpQsa9Uoop9ZcI5tpMJn7Mx4ToTrdh7JgxjLSdxRRnVTvj88IXt1LKp7w+b6kk1Xdd+ubrAIdrxyTh4z46+QO9ctI2Mlzgl1NuyqrKEXEo+p8LWVOWe8pzygrzDmzaWtDF4cJhtyojD0Uwd3oBqX8PIz2IqkTGT8bW4eAWaxhRkOIsGxzi1ZDgTLGeejEfmWPYatYFYWc4zMgV2huWiIKuDLmayJuhiJpsGXcxks0EXlAwfZfGFenNJkEHZeGRXfKXwhdyLr5wsny+2kxj4CrqYydqgixm+gi5m+Bp0HWraDTwdYvSDL8++orh8sI8Z8pAHjzzEfLgwREbsfuDvwd8P8XJD0UO8GvHqgbNmzlF+9MBTg6cONjFP49IHm8ihDrFghsyxYNPeyda9lDGV0cmWeu4qi0WVZtLX4h8Ow/8JQddEg1Tbdn213XcfmpulKqWvkmD3+831sptA67Z9WK/up+tWH+/bbnnyE4PL24+n1l+33e3M+pdmvZ4A27/2TTdVvll1N+sptOtWk3cp5wmyaXZ3E+C62eFW2d6tHqaWlve7KYFdM6XYfGpm3jZjzE8L9VUt1E27eVCLyuJqKvgCKsr+LfW/hAZ1uKKof4sb6Neyv+ALKFxW3A5kkYH4ahTfyXeWXg5dLoH8ZpAhvocYEnP1OiC/l1V/SYr9vBBtFtWm/QyugQe/g+k1oqlUlI/wJdzRh6bKLfHsebrohge6LAa6LJ2gy1H8x3SL+insRPKvbv/40njuCvj7Hv6PTeHrUG1td7LgAJ+oOaAna2vAj8oL+FEhscPjWgJ6opyAzisK0HFRATyqK2DPlBZbnVcXs5oXGLs6qjF2FZcZ2pZI3wE=",
+  "answer_key": {
+    "A": {
+      "row": 9,
+      "digits": "584279361"
+    },
+    "B": {
+      "column": 7,
+      "digits": "295186743"
+    }
+  },
+  "source": {
+    "booklet": "ISC2023_IB_v2",
+    "date": "2023-05-28"
+  }
+}

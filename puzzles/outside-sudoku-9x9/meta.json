@@ -1,0 +1,18 @@
+{
+  "slug": "outside-sudoku-9x9",
+  "name": "Outside Sudoku 9x9",
+  "variant": "Outside Sudoku",
+  "size": "9x9",
+  "variant_key": "outside",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each digit outside the grid appears within the first box in the corresponding direction.",
+  "tags": [
+    "outside",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/3fs-e6d-t61",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=7VbPb9s6DL7nr3jQWQdLlvzr1te1u3TduvWhKIygcFK3DerEnWOvhYP2by9J2SttpxgesAHv8JBYIT9R5EcqlLX93mRVLpXFrx9JTyr4BF5Ej4pAh6f/nK/qIk/+kgdNfVdWIEj5+fhY3mTFNp+lndV8lgpfSKHpmb+IbXNd3jfiJRVKSAXzu/ZrsmuvknT+LNt/3sToTfyW7GA8TXbCBCJJ0ZmSsH4uRaARMAzwEUDfPWARCBgQIgCkeiBSCMQMIKfcwiAQMYB4hAwgp5YB0YhHFI+WxGTBqMdkwZgqjxBGRKkxeaXIDeOm9Nix0hPPhvwwesrQKpaBMrSKe7aUNl8VEML5hLQBA4Sqx/mEtCes4ioa75JyJebRY/LMbeLxvmiPEJaF9saxtKL95jaKNpztjVYUi68yZMP+etpMbCx5ZpnqgBBWDe3+sTx6SDasqjqc8HFV5bFcVbnncNwcOhzvsg5plweeaZf5qpgqxrOIyQ+rs6+GlYf2VNSklzQe06ixYY2Sxnoi0VLArww0JAtyoPRPGW1Ad3IcSetBOJCttdIGEIhsDNgAMZJDkCERlANPmgBSgINJmDCWBhsPFesH0hpYQYoKpdVQH1JCI20EBSUl9uF0g+DkwAAr3HqnwAzm6RQLSufAmAAUIOkUOB5Vz8DEkBakG3lQgHM4vmTr0/iBRo9GS+MJFemIxgsaD2k0NAZkE+IBOJulxh3F733gwP5/9r89Cy9CeNeJbVlcbZvqJlvmIqFXpSRs06wXeSWSumo6pCjLh2K1GZqtbjdlle+dQjC/vt1nvyira3TOJh6zohgA7t0/gJaralkMobpaDfSsqsrHAbLO6rsBsMhquCds71YPQ0/5ph4SqLMhxew+G0Vbv+X8PBNPgp7Uh/IavEfESXsm24/uVOxvHLI9g4vEp6S/eOBtIhVwblEH0uGoQTxyqyIP5AsyQPSwOz0RPe1kEC9BdMW5OnHIlyRtz6XAcH/TahTFuvwBfGkZ6ctyvYCMUsFq4mY6cn0I6P+DX7H2O9ad6EijtIc05vKnSXvzZ7cp3r+60r335viNx+dT13dltbf1AO67b4jubbMOn3Qa4JOewoDTtgJ0T2cBOm4ugKb9BeCkxQB7p8vQ67jRkNW41zDUpN0wFO+4dD57BQ==&a=RZJRqkQhDEP3Mt9+aGqrrmV4+9/G1B7hwYVAjSdq7vf71/6/z+i9zU9LHW2UqkWptV06m5d6O6XRVLqale62ro6DX525Bvsk/DL4mvj1eArytci1zdwO+2bHPwfrU/inkTPf+abDn8E5fLHPN+t+WI8OPwa+ePcNgxuT3HD4K54u9q2Nbx34u+Pf775bcLfB3ZPc4/hOMD8L33m8cypH2cf1K/u4fGUfl6vs4+ZrcF8NZ33Em9OHxi6+so+bp+yjeNnHzVP2cfNk9CGbzI37ygK+8X7KPvAfuNlH5WUfxXfeT877yXk/OX3I3/myj8rJPion+yh+9uGf+zP+/QA=",
+  "source": {
+    "booklet": "M202501S_IB",
+    "date": "2025-01-01"
+  }
+}

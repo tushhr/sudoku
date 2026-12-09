@@ -1,0 +1,28 @@
+{
+  "slug": "running-start-sudoku-9x9",
+  "name": "Running Start Sudoku 9x9",
+  "variant": "Running Start Sudoku",
+  "size": "9x9",
+  "variant_key": "runningstart",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and outlined region. Each number outside the grid indicates the length of the contiguous run of increasing digits that starts in the first cell from the clue.",
+  "tags": [
+    "neighbour",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/043-rmm-e7j",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=zVZtb9s2EP7uX0EQKLCiRCfqzZKBfXBSp2uXpEmTIGsMI1Bs2VYriZ5eUtdB+9t7d5JjSnLabdiHwbZ8ekjePXckHzIvZ+pTKaTEr+0IQ4AlHNugn5Qm/QzCDXEZFXE4YO/LNI3SBbsogqxgF+SC+WufjdZBsopDMSyLpcoG7PjkjRBncTANWcBm0SIq2DxTCZOsUMxnUQp/YTBdsjBZFV/YNIxjAFmxDNkii2YsV2AHRdWnGh+sVmGQ5SxcB9Mi/sJUCs5hDHXJ1Odn5iGbqrhMUhakM2atLabKIo7ScMbu1Pole2a+gu8Iu6dlchdm2J5Hs3AXNkpn0TQowpygOEwXxZKpOb1NVVpEi1KVOcvKFNEonWZhkGNBiCKOAs45FiffpjOPsryoEqQKkKu4DF+Kd0dHYh7EeSjeflgeH6rh51fDP++94uZGvjbKN8b1x6OPL94nf7yJrEwenXpnJ2cnkbkY/n54cO6OXrhnZX5VhPfniTz4eHVzOT+7Xvjml9Hpjb25eWc4b2/mv94Pr37rjXFi4TPpjbnkgpvwk3zyjVdLgH8j2J/0HjbvBw+b28F48lVsrnamtzMvBg/wPB08cMvigzEfcmEL7vKJ4JaNADiX5B4Atw30EYBYj4DXAmyjDUgEDnZR7LYPl8K6GuC0wrrEw9cACutogI9Afwf0iYetAWYrbL/No08+rB3g0RCNmEfEtCE+Udd4+MRU4+ETU82HNIiZFkYabWrSIG5aBaTsjJIUWx8l2xlJsz2j0iSCuh+TGGrFlRbF0pKQFjHU/XRWgrSofDpi0yitOtKmAuqxHGLYQKiPXjGHOHs6Qpx1hg5F1+ZbupSFHt3tZOF26uzRptCz6Ey69Dq5e53cfVr2jwhsOUkb78N24/UFDzIQvdsLkNsC+m33SrcBhh3RYJOel7CRxcai5yt6GvR06HlMfUYQxnQNYfaBvQmK0XeE6UNF0PYNYRkVDv/CMisc/oVl1bgFuFPjDuC4J9F2Afdq3APcr/27FsSCWaFYHsSCHCmWBbEqHP4hVoXDP8SqcQtwp8YdwHF3UyzAcT4oFuC4l8iPCT5r3ED/sIbItpt5GbBuyHbBhjkju9/kY8DMke0LC/cY2hLykjAVaNvQ367729Dfrvvb0F+vj1P3dyTYsM7IBp56XrjWyQaeuMrJxjpXPG3gaSNPqCu3fDjTMQF8sSW04O6mF0i/foGJvqbpPqSnTU+XlkEf1b7XGwPn+vB4/PT/XwgeavU95FRlSRDD4Va/H6osDTPtPUyLLORwzvFcxbd5mc3hfnJL9wk+qE5ivaWBVTeGBhQrtcLrxR4P26YGGC1SlYV7mxAMZ4unXGHTHld3Kpu1OH0O4riZy19lAEnr0DTKpnETKrKo8U4S0kCSoFg2gLuggCthvoxWTU9Q5CYBuA01fX8KWtGSXTm+9via9/hUJSveG4Mq4Aw/bPzB5lxsXleauL3AiM05XExOBpsR3kvGvFLBpIyLCO6BCqLWGKgaDcT1ny3ufjFhq7Pt4zk6Gv2swzX5MsE6rIXZAPu0OmpsMD+A2VbkzdlgvLkUHB0ckAM0eaLuId0qFXyHZO+gIGOulVRY0FDfz+qAKORDSnjb8DfTBlfbBNGsUkGrnQrYmCGmUq2R2+P/Pg9/8rWaZPmP7pv6EfgvT7RHhcQ5DmiStz/5HHJ4FM0n2h919Kn2rbTubf+p2q5rXVLZD6Rp19iG9wgUoD/QKK11H/6EHGmtbbyjPUi2Kz+A7lEgQNsiBFBXhwDsSBFgT6gRem0LErJqaxKG6sgShtKVaTzpkfUd",
+  "answer_key": {
+    "A": {
+      "column": 1,
+      "digits": "917864235"
+    },
+    "B": {
+      "column": 9,
+      "digits": "285496713"
+    }
+  },
+  "source": {
+    "booklet": "SM_202602_IB",
+    "date": "2026-02-27"
+  }
+}

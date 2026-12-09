@@ -1,0 +1,31 @@
+{
+  "slug": "little-killer-region-sum-lines-sudoku-9x9",
+  "name": "Little Killer & Region Sum Lines Sudoku 9x9",
+  "variant": "Little Killer & Region Sum Lines Sudoku",
+  "size": "9x9",
+  "variant_key": "littlekillerregionsumlines",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each number outside the grid is the sum of digits in the direction pointed by its arrow. Digits can repeat along a sum. The digits on a grey line have an equal sum N within each separate instance where it passes through a 3x3 box.",
+  "tags": [
+    "diagonal",
+    "line",
+    "math",
+    "outside",
+    "region"
+  ],
+  "short_link": "https://logicmastersindia.com/s/zr1-qt4-nf0",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZhj9o4EP3Or7Ai9T5ZVZyEhPBtu92eTtfu9do9VRVClRe8EDVgLgldltX2t/fNOCkOUFX9dCfAGZ6dN29sz9j1dm4/b6VS9I1HMpSwZDJM+adUxL+w/dwUTWnG4nXR4Cn+LMrSVOI38c4sCrsW77crdK1NDYtYRb7LxdVOrzalkRfbZmkrvPvmDynflnpmhBbzYlE04q6yK6FEY0UuijUeRs+Wwqw2zYOYmbIEKJqlEYuqmIvawtaNG+Pe15uN0VUtzE7PmvJB2DXI8Q4Pqez9s+hSzGy5Xa2FXs9FvIuF3TYllM7Frd09F8+il/he0fD1dnWLmNBfF3NzcFvUbNcI0d45v3Wna15UZtbQDGws9BPrg6B+XcH7c/HSjZ7ptagMpEJxadcLxA+65875DXg6WhBpeDUPgjSKpf6CuUI4/251yQquxX3RLLsIa7PRlW4o5LrRFPv90lT424iNrmssR7Os7HaxBCvFziHLv169kne6rM1gQiuOz3QwCVQggwg/FUy/Bm5vBF8ZzqeDx/278eP+03gyfZL7fw7m6GC+Hz+ivR4/BnEUjCfUgjpIg6kM4pSQi0AmHTAi4MUBSBiAM7wCBQByAhwHA8OQWT1AEZB4APsdekBMQOoBCQGZBwwJGHkAK80PQMocHpCxW480Y+kex4g5PB05c3jSVcgk3jsqzHgCnCOeEhUysRegUszs6Vfq9LWIvXnuVXw8U8rNvxeESpja1+hmz3eWMo+3Jiplnh7C6+bzZLxwvnc3hb7CjJfO15OdeM948fw5y3j1vLVRGUfhbSM1YoWHzYg9qninfux26qQrcVQA0eItzt5PplgsG7zXbeCs63iPctZ1EP25DregLTfz/ojbrSFGfh/1w5EczM9HIrpXHGPE7Q0SVO5jbl9yG3I75PY15mGkZI65HGLvxjLHCsJSSSLVEA7Zhk9KjSHorvBClIYyoumPUDSyoYxyLDLZeSjj0OF4yjhyOJ4yjls8Bk7ZTPYQeNriKfBRi4+AkyTiTGP4ghD2NYIvbA32FcOXw/GEL4fjCV8tjnMtpo3MvoDThmVfwEctjpjjvOOJwNniIfFj07Gd9OMKMRlsp7CxfmxnfT0hJpLtXMaqjUshLoXtT3aC8VT32MZ4KnlsY7w/P1To2MYxTTWObej046LKxjZ0UlFjm+aZdGLRPvBOuOQ24Tbl1c+oeA8GE/hvz4Lvn+z/hdAZ1V4urm210iXOqvb/pa3WpvL+m3VTmQDHVlDb8lO9re5w6QjGfOhJxtxh34NKazd06vbAYrG2lTnbRaCZL86Nv7XV/Ij9XpdlD6hxpkOkD82Kalb2oaYqev8503vISjfLHnCr6YpWL4tNnwmT0hfQ6L5E/VkfeVsdYn4aBLtgEMzsahMMJjEKT0LXgny8v5D7313R7e4Pcv837gVvxvtruhZMAq5eKDR8UgxhXrnxEcwP3E/WZVu5UdBwjeDTIIH5EeZxdd2/HU/2NzIgVy+YgMxgZb9ArpNC/yH2FgFNAm9KXE97v2k9UsG8YMVdx7FujIoPusl0usn6z3Tn0ye3KuEv3c/8E/BXTwpX/n9aT3Zt5tnqbPIBPpN/QM/mWYufpBrwk6Qih6d5BfRMagE9zi5ApwkG8CTHgP0gzYj1ONNI1XGykauTfCNXfspNpgO2vgE=",
+  "answer_key": {
+    "A": {
+      "column": 4,
+      "digits": "431762985"
+    },
+    "B": {
+      "column": 6,
+      "digits": "682593147"
+    }
+  },
+  "source": {
+    "booklet": "SM_202302_IB",
+    "date": "2023-02-10"
+  }
+}

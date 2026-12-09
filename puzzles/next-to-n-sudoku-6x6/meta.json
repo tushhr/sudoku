@@ -1,0 +1,29 @@
+{
+  "slug": "next-to-n-sudoku-6x6",
+  "name": "Next to N Sudoku 6x6",
+  "variant": "Next to N Sudoku",
+  "size": "6x6",
+  "variant_key": "nextton",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. If there is a clue outside a row/column it gives all the digits directly before and/or directly after the 6 in that row or column.",
+  "tags": [
+    "neighbour",
+    "outside",
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/w7v-3ms-qyw",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=rVVtb9pIEP7Or1itVOmqrhrbgN+k+0AI9NJLKGkS5QJCyMACTm2WW9uEOEp/e2fHptiGtHe9E3gZPzvzzMy+PETJTHxJmAWfpsY0psOnoWn4mPjNUI3d+HHAXdLj25jEgvTINYYSc2uSztYL1wFnrSReCumSi8tzxvqBN+XEIzN/4cdkLkVIdBVpEn8FP9ybLgkP1/ETmfIgAJDES04W0p+RSIDtxZlPFu+t19yTEeFbbxoHT0SsgBxi0EWKxzdGm0xFkIQr4q1mxNjWiUjiwF/xGZmI7XvyxjiD7/lcZZEQGkFp0yDhyi3yZ6pSoDnJOSDjwt9wcILSVF1YRQQ/kmP+CZ8LoIFcJ0LuYW8ec4kBqs2sC6Al4JMxv2eful0294KIs4/3y4u2aD2etf7a2PFgoH/QknPt7qH78O5z+Oe5X5d6t2f3L/uXvrFo/dE+vTI778x+Et3GfHMV6qcPt4Obef9u4RhPnd6gkQ4+ac2Pg/nJpnX7e22odg2eUW1IdcqoAY9OR19ptuf0K8LOqPacfnaf07E7HL2w9HZv2nvz2n2Gsec+U6NJXQzUGTXpCGhNBJoFxEKkUUBshdSLiKOQFmWNHKhrCjjdA00EskRQNgBI2ygkMg2FQF87FxPzGIU8VpXFwsTFUmxkyWjRxcGY7x7QuI7t36v2VbjFqCdhV8fXcNpj8NvVfzgBYV0MNnC8geVkaR3HMxw1HJs4XqBPB9LoDZvpTchlQE1Nh+mqD2VbsKW2ntk2XFYHile2YzBDq6MNv8yA1UfctJiuVgVt4DRzTrPCaeWcFnBaOadlgJ1x6jb4q3XBXODv5P5OuQbdyf2dOth5DU4DbDg2qjZdg9og1tag0zvst41jA0cT18FSh65WG9ZN1KPs8x9sdQNyteoJGXoB3IT8vS3kisvCO1/FklO4FDQSwThK5BxUbIyqQ93s2hZnStgqCSdAVoQCIdZKhI4w7KZKoL9YgawcnVIgny1eo1JTR6gmQs4qNT2CppV7+TvxoOkiNPXlNChDsfRL73jSS0joxcsSMPFi+NOIlv66zASLXC4g9solel+8SrZwvxwvNbqlNToV4ZrCIWFw7JSIOW7aYumH7Lrv1I6lV6Bil27aUSI2pNllDZMg9kGPBWTNMbh8GGhrjMrF5DdDazCyG94qos7PHO6QywCrnWuOBnYPbBNkDcx7MKvCkfbdYXrDqCI4RQJl0lBsoN2sFfUOzU5gQYa0sKSsDhO5mOcJld60sOHdxD9sG6h2DSoza0VZ1VbAVh2qVrIzMr74//twRi/ZJuv/6s+pqNS/KLzfBUrtsYebvHv0t/SnmrXNdUPIH0jHfrIKHxEQQH+gIYXZY/grclGYreIH2qCKPZQHQI8oBKBVkQDoUCcAPJAKwF5RC8VaFQxVVVUzVKoD2VCpisoxHNXQ+gY=",
+  "answer_key": {
+    "A": {
+      "column": 5,
+      "digits": "532461"
+    },
+    "B": {
+      "column": 6,
+      "digits": "641532"
+    }
+  },
+  "source": {
+    "booklet": "SM_202602_IB",
+    "date": "2026-02-27"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "killer-sudoku-9x9",
+  "name": "Killer Sudoku 9x9",
+  "variant": "Killer Sudoku",
+  "size": "9x9",
+  "variant_key": "killer",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. The number at the top-left corner of each cage is the sum of digits inside the cage. Digits do not repeat within a cage.",
+  "tags": [
+    "math"
+  ],
+  "short_link": "https://logicmastersindia.com/s/m4l-tgc-t6g",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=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",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "925634718"
+    },
+    "B": {
+      "row": 9,
+      "digits": "671943852"
+    }
+  },
+  "source": {
+    "booklet": "SM_202502_IB",
+    "date": "2025-02-28"
+  }
+}

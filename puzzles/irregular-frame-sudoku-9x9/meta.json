@@ -1,0 +1,29 @@
+{
+  "slug": "irregular-frame-sudoku-9x9",
+  "name": "Irregular Frame Sudoku 9x9",
+  "variant": "Irregular Frame Sudoku",
+  "size": "9x9",
+  "variant_key": "irregularframe",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and outlined region. Each number outside the grid is the sum of digits until the first thick outline within the grid in the corresponding direction.",
+  "tags": [
+    "irregular",
+    "math",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/1em-ao4-efz",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZNj9s2EL37VxQ88yCKokTptkmzvaRpU28RBIJhyF4na0S2trLcBFpsfnveDGmLshwELVCgsE0/P83H45BD+nC8bz4dpVL01lZGEkgmJuWPUjF/iI3wutt29ab4Sd4cu4emBZDyt9tb+aGqD5tZSZ54LWalUEKKGB8lFl/7+ddSCOKf+j+Kp35ZlItn2f85QDvAefGE8U3xJLQWRSkyOEqRioUUOiFChYwhJg2IlIgXQiYnImOf0CQnJtYDk0SXcRNFjAkIDmMHwri4AZPGzAROGcd1BOoAwpkkgQmHCbRYJgKLnH1uhhmpyKUeTJTiRE4/J1LIcQ7jmcsZKFeaIJVys8wDxnD2oDLKTCL7iYeCUhc6jO1mGhpZXt9QkeXYYX7LCxzGcQUKqqwsL2hQQ5VzPYI1VzkvKBbaU9hiijfae9potGkyKaq2bT4v59jYHe1WX3szeQC3W3aOebzDxpW95vFnHiMeDY+v2eYV0sQml3GGKcZojSwBxuQYG2BoIJxqYOuwzWRsPc5SGdMkGFtgFI9wDt/c+1ordeR4fAO7XPgG9rlyNHnk7MGdMeIBu1w6ygJMMVFgn0vTViNegVeOx7fUseejFNjpBDdgihmjnMxDwwlH5Ot1KrJ3OsENmHLRYXDKRecAYQ0bOgHYPgbG1mAeubTXH0Mz9TfzmGPieQ3eeN4gr/E6cQJq43MlxPv4CfjU8wb6U19Dg5ipj5ki7xmTva+PQS46C5iH/jOGr19rncH3jOGbed8M9vZkj9par9NC2wlTXuvraekQ95g0UJMxj1zUXoxRN2osxkYmEcXHJn3HW/UljwmPKW/hjE7m2axEDfwJf35l/y8GNw8uGXFo6uXh2H6o1htR8N0kmdsfd6tNO6Lqpnmst/ux3fbjvmk3Vx8Rubn/eM1+1bT3F9E/V3U9Ig5/Hat27Lzetut6THXtdvSbz58Rs6u6hxGxqjrczIeH7eM40mbfjQV01Vhi9am6yLYb5vw8E1/ETKyb3aOYlRp/AHK6xPOifyv7X9x5frrmZf8Wt/ivRT+nS9xd+HT8sVEM+GqA7/g5oZf+UoiA33gM+B7QFWb52jG/F2V/JwXlecHeBMWu+RtanQ76DaUrzKYUQT3cE/c/53QH0Rl+8325epBL0MkldEUuzeI/lpsvnt1KRP/oH1R4yf27O+uHh8IX321Ne7XhQF/pObBXe8vzk/YCP2kkSjjtJbBX2gnsZUeBmjYVyElfgftOa1HUy+4iVZcNRqkmPUapwjbDscXoGw==",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "digits": "952836147"
+    },
+    "B": {
+      "column": 4,
+      "digits": "147853692"
+    }
+  },
+  "source": {
+    "booklet": "ISC2026IBv2",
+    "date": "2026-08-15"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "battenburg-sudoku-9x9",
+  "name": "Battenburg Sudoku 9x9",
+  "variant": "Battenburg Sudoku",
+  "size": "9x9",
+  "variant_key": "battenburg",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each 2x2 area with two odd digits and two even digits forming a checkerboard pattern is marked with a battenburg symbol (or circle). All such 2x2 areas are marked.",
+  "tags": [
+    "converse",
+    "neighbour",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/lql-7fg-s5z",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZRb9s2EH73ryAI9I0IRMqWLL0laToMaLNuyVAUhhHQMmMLkUWPkhvHQfvbe3eUK8lWMWzAgMEWef5E3n135N252i3t007IAL/hVMAMn7Gc0qOmET0B4YG4z+vCpOxK17UpFzu3Yne0nyX7hN3s9WZbGHG5q9fWpez9h1+F+FjozDDNlvkqr9mjsxsmWW1ZwvISJqOzNTObbf3CMlMUALJ6bdjK5UtWWZB17df4/Xq7NdpVzOx1VhcvzJagHPbQEmef36hrltlitymZLpcs3IfM7uoiL82SLez+gr1Rb29wrdorpp3R7Dmv16x+tswul95IRVsRMl9MecQerdvk5Qo8ydYmezJuYbVbsi1GwpUsr9hGuycwQwo1W7Qhql42C1tcsEvwr9p1jIMlZ5p9F+K3d+/Eoy4qM5phqOGZj2ZccsEVPJLPv3F/WPwbwcl89Hr4I309PKSz+Vdx+LMVp614l77CeJu+8nDM0xm/4mIseMTngo8nCIQcTKF6ACIEog4wRSDuAAkCkxaI5MmKiJROWyBWCFy2ZqcxAuN2RUI6wMkjIIPwxIwMiHyHmgyIbIe9DEgxROYHIoluF1GEJB3ER6Fr3TvZ1XzmpYzIqy7DiBh23JI+FD+swzFIOozPx8OIBdcObu3DHeRLDeuO4ZoMvFB0GKDKXwJTZw0+QTMDOFEcwGM0PYAnGL5zPJQY6CH8Z+uHeYYU+lMcwvGOgqJovIdLKw4hjW9pDGic0Pie1txA+JRKhBrDLVEYmFCoCZBBeRILFcNpoRxLqF0QHJSnE6ESIIBykohQ+r0wi1D5vTCLcOz3wixCDCyuDxXYgiCQLaiHUeDlKABbEEyyNQZb4DjZmoowgOCjnkCBLb8XZhGGfi/MYMvvhRlsNXsjqLlRwzMCH+PGVoy2On7hNSEZuMVNHGKIQ5dP3PCPwfe44R8D/7jxFwu+bPyV4K9sOEvk3ImPbHhK4Cm9Tpj7fuFlIBliiBeAZIgDZqCCQ/tER3dN45jGiI40xio1Gs3GE+o73U/0/0KwGN/t3CO0MyjHTdu7ha6gi/b3tXWlcZ3fpqyd4VCpeWWLh6rZn1Kdh1QArNxtFrClCxXWbrFn9cB8VVpnBl8haJarofUL65Yn2p91UfSA6q8d9KEelOUuK/pQ7fLebypQPWSj63UPwB5YmGqdb/uaICh9ArXuU9RP+sQa9N4jna8jvucjntnNlo9mIf5bwU6YpIdLcfjFV9xjyxSH36EVfkgPt9gJZ5xKEdQRWqRAvGnFT/QepeumbAcg3/q2MwbxM4inZfnwMZ0d7gVHU1ekAEW+sV+ArqeCv4HsAhya8U5I/JumpTcWsR5eEuPjiyPvacs7bHmj6HmjdMq7cQx5+wN9eP8fkE7mX/2RyH/0f6TbDv9dF/jbsrJv0s66wcwDeCD5AB1MsgY/yzPAzzIKDZ4nFaADeQXoaWoBdJ5dAJ4lGGA/yTHUeppmyOo009DUWbKhqW6+zeYjkr4D",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "259184736"
+    },
+    "B": {
+      "column": 4,
+      "digits": "731568249"
+    }
+  },
+  "source": {
+    "booklet": "SM_202503_IB",
+    "date": "2025-03-21"
+  }
+}

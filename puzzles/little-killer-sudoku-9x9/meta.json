@@ -1,0 +1,29 @@
+{
+  "slug": "little-killer-sudoku-9x9",
+  "name": "Little Killer Sudoku 9x9",
+  "variant": "Little Killer Sudoku",
+  "size": "9x9",
+  "variant_key": "littlekiller",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each number outside the grid is the sum of digits in the direction pointed by its arrow.",
+  "tags": [
+    "diagonal",
+    "math",
+    "outside"
+  ],
+  "short_link": "https://logicmastersindia.com/s/4cj-j10-xw6",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zZdtj9pGEMff8ylWlvJuFfkZm3eXy6WqmqRp76ooQujkAx9YMV5qm4bjlHz2/Gd2Oa+B9NxKlSrADD/Pzsw+zHhotgv1eSs9j95BIl0JSYZRzB/P8/lD1MXrpmjLfCLeFi2+xS9FWea1SHepuNpl602Zy4ttu1I1NN79LOWHMpvnIhOLYlm04r5Wa+GJVolUFBW+8my+Evl60z6IeV6WgKJd5WJZFwvRKMhZq3X0+GyzybO6Efkum7flg1AVjGMMq9Tqywv/UsxVuV1XIqsWItgFQm3bsqjyhbhTu5fihf8a7ytSr7brO0SO+02xyDu3RcNys10Lda/9Noe4FkWdz9tCVWKjED9ZfRB0P6vh/aV4rbXnWSXqHKEi4lJVS8wf5l7Cs/z1zRt5n5VNPprSIuM1G00dz5GOj4/nzL45ejucb4zT2ehx//vkcX87mc6+yv0fnZh04vXkEdf3k0cnCJ3JlGx50omdmXSCiIBnk/iEjHlQYJGECQJ4IimRMO5IyKMuHBkaELPvMWtgJgCskXRg7LIRC/gELKNjHYo2wiRh4rkdSXkQpvFEPJeRZw3zXD3Omqbn8hzSzj3ONZHIJnq9bKJDsgLw/FN3wRnEA7U7TfSSYY86FPE4e1jEy6hnpyOIeJi1sF7MC6k3zBDWedXthpfwTHpxJ7z1vr1yZnn1JhnEm+/1tHjlPOs8eKm1lyA4fx6fwk+HUzilatG9PAziNLnNi+WqxbjD6RykSJEPUqT5DFKkWQ5SpLkPUeTdjQ43rlEEzQ0+5bCgC6h5nbPAp99yxQPOKfKuDbHIuTLEok6hISZ1Zg2yyakzyCZn1CCbnGiDbB4fhR/b5J0bZJPTdZBNTshzp0EnprHx5PGsDc7XYZrWXJ/RtM79M5rWwf97Ta4Fz2uiOrzhGuHz9QYPL7kP+Pqary5fI76+ZZ0rVBM/dqU/xqL5eEqOI+mTO5JTVwau5viWAWodyz44VRaSA/DI8Ag8NjwGTwxPwFNjPw7gC0vEvhL4CoyvAL40xzd8aY5v+DIcvVMQGR6Bx4bH4InhCXh6sOPDpuEu2UfZZDnsz8vFMWA5hoyNZnncj4eebSynMsDDkmUP80LNZjmEfmj0Q+iHRj+Evr0+kdGP0ArSYWcZcdrzoicUy4gzMnFGtM4UJzbtI2/dJV9Dvsa8pWPqVkajKfyb5ufpNf5/EWrKrrkPE+9Vvc5KNGfm96Wqq7y2fudVW+cO+jSnUeVts63v0fI6E+7yJDPdavZQqdSG+tIeLJaVqvOztwjmi+U5/TtVL46sf8nKsgeaP7cZgrTRvKjnZR+1ddH7zenbI+usXfXAXUZ/A5pVselbwqL0A2izfojZ5+zI27qb89eRs3NGzlytN85oGqCaRNQHp5P9hdz/pPuzQ8Ms97+hEX43OfTN1A1PHS5MqCGs6kO8MiLhj6xA9NL0eihWaJ911wXxE8TjKrf/MJnub6RDHl+xARKdtfoLUeuI6DdivsO8po61MvqOic94pGJ48VzgQRc4iTpuko7jNpOkuPW+3r79D4JOZ1/1zrj/6E+J3Rr+u0fAszVlZ7JP1WcTEPhMDoKezTXDT9IN/CSxyOFpboGeSS/Q4wwDOk0ywJM8A/tBqpHV42yjqI4Tjlyd5By5stNuOhux9B0=",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "234517896"
+    },
+    "B": {
+      "row": 9,
+      "digits": "758391624"
+    }
+  },
+  "source": {
+    "booklet": "SM_202602_IB",
+    "date": "2026-02-27"
+  }
+}

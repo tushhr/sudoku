@@ -1,0 +1,18 @@
+{
+  "slug": "german-whispers-sudoku-9x9",
+  "name": "German Whispers Sudoku 9x9",
+  "variant": "German Whispers Sudoku",
+  "size": "9x9",
+  "variant_key": "germanwhispers",
+  "rules": "Classic sudoku rules apply. Adjacent digits along the line(s) must have a difference of at least 5.",
+  "tags": [
+    "line",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/5d3-ifq-kor",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVVNr9s2ELz7VxQ870EkJerjlqZ5vaRp074iCAThQfZz8ozIVirLTSDD+e2ZXdEVZbstivZQyKbHQ3Jm+bGr/eGx/XCgHI/NKCKNx2aRfLOYP5F/7jd9sy6+oWeH/qntAIh+vLujd3WzXy9KP6palEorUgZfraovatRXX4TW6D8OPxfH4aEoqxMNv04wm+AvxRHtq+KoTK6KUqWYKXKkrGUin4hYM2EDImGCzc6EaCCgM5GkTGQT4UQjcHEyJdBIxTZwyWRKEEcmtm4icpkSB4TYBnHoSEQCGx1drldrkQmC1eYyWm3EO7DS4zaFs6y4/zEG+6tll99KeyetkfYeh0CDlfY7aSNpE2lfypgXOBudOdI5AjZQzHMy2gjGLxkOibFJyNhsxLhfJkHwjBNNxsUjdjGZFOExTlMyeTTiHLcwwkJYP4N+5PUj6Guvr6FvvL6BPl8HxjH0E6+fQN95fQf9zOvjhhs+JfGy8HJeh+P3vLHAXsdAJ1yXOY93wF7fQD+Mhy+wYMRvva+Fr/VxOt4Hvy4HX+d9HXzD/XHe18HXeV8H33Bdzvs6+PINFgzflH1xaG/k6J5LG0vr5EjToiytpthSkpBLKyq1zpGrKeUJZZZSTUlOcUo2QV8KDj0YoFErsD9aaI2Va5tX1WmxKLFyriPhk/y/GNQplCK1b5uH/aF7V6/WqpBKRsLtDtvlulNF3x0807Ttx2azmw/bvN+13fpmF5Prx/e3xi/b7pHFg45PddPMiP1vh7qbT15tulUzp/puM/tfd137acZs6/5pRizrHmV8/7T5OFda7/p5AH09D7H+UF+4bac1nxbqs5JviQtBMZf5vBhe0/D9WOHOLwQaXqPO/1Cc3wtc7EuFqiSlRYYawBcTfCP9jJ77YhkBv/IY8C3guDcPL0fmp6IcUlLs9q3MZqi27e8Id4yG/6/a7RILKlWwJWOPj+1sgUR59ndB2ylohmPQjG4EzWu5HfT9fxZ0VJ3GM4n+0Qv3378W/rrOoDp89mnXdjczD/Q5+ebszSzz/FWigb9KKTa8ziqwNxIL7GVugbpOL5BXGQbuT5KMVS/zjKO6TDW2uso2tgoTrqwWXwE=&a=RdFdCgMhDATgu+xzHjT/nqX0/teoOxMoFAY1+Yzdz+cr/9+z15J85GaKIksM2eJv7iUHuWUjlfXbJZCH5zqOKh01aeTUabJfxzfl2ubcYvaTjjUdG9+X1E1tsLZwahtDXus1LvWSIw3kihI3MO7cTGBewLzRHpwkAkqwPRpYHNyX/DOSZhZKkpPWQntt0KWgy1FZgb7mG1phtuGiZkkn2ruANZ95ONIJrhLK4UjnXOz9it8f",
+  "source": {
+    "booklet": "M202501S_IB",
+    "date": "2025-01-01"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "antiking-sudoku-9x9",
+  "name": "Antiking Sudoku 9x9",
+  "variant": "Antiking Sudoku",
+  "size": "9x9",
+  "variant_key": "antiking",
+  "rules": "Classic sudoku rules apply. Digits placed in cells connected by a chess King's move must be different.",
+  "tags": [
+    "classiclookalike"
+  ],
+  "short_link": "https://logicmastersindia.com/s/wez-vvp-tuf",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVXRTtswFH3vV0x+9kPsJK6TN8ZgL4yNjQmhqEJpKVCRNixNB0oF3865N+7itJ3QNE2a0ri3x845x9e5t8vVdXm/kgmu0MpAKlyhDfi2EX0Cd53P6mKavpMHq/qurBBI+fn4WN7kxXI6yNyq0SATSkihcSsxehEtv3hhWGF+3XxN181Vmo2eZfO9C20XfkvXGE/TtdBWpJmweJLppIhCAsD+C4gICD3AEBB5wJCAuAPimACy4wCjCDAdYBnwZK3eIrXswyO1TOoZs+zDM2bZhyerAka8Z5Ri2qGH6G1vSrOX3hrOgc+s2Y23ARUFvR0gv4qzfMnjMY+ax3McgmxCHj/wGPAY83jCa45wNsoaqZJEpBqMSSK1gjHE+JaaDFCsY6lDHCLFeL90jO1QHCupDWxTbCKph0gFxcOh1AmsUpzgLQyQEOK34A8cfwB+5fgV+OklYS3wR44/An/s+GPwG8dvwG8dP95wnbT8+IYWTox5yL/DdYjY8Wjw+PvSm/UGsePX4Pf96DY/+EYenG4I3dD5NJQHty8DXeN0DXT9/Bina6BrnK6Brr8v43QNdI3TNdAdki4O7YKP7pDHiEfDRzqkqhsMMvil6vev+P9C0F3QQMSyLK6Wq+omn0xFyv1HMrZYzcfTSqR1tXJIUZYPxWzRXza7XZTVdO8UgdPr233rx2V1TeTexGNeFD1g+WOVV/2HJ7NqUvShupr1fudVVT72kHle3/WAcV6j+S7vZg99pumi7huo877F/D7fUpt3e34eiCfBdxYivRE15yRtzmTzse0nmzYumzN050/ppptTi84Eegk3BF6qER514QXPU3ToWlOA+NTFCC8Rtrm5OmmRL2nWnEtBau/5aQrFvPwJu60b+j0p52NsKBNeStoZ520jgdf74C3TYWeawtY0RXtM017+telg9NyeSfBHf5N/38zf7A5PruzKam/lAd4UXx/dW2UO3yk04DslRYK7VQV0T2EB3a4tQLvlBXCnwoD9psiIdbvOyNV2qZHUTrWRlF9w2WjwCg==&a=RVFLCgUhDLvLrLvQfu1Zhrn/NZ4mwgMh1KZJqu/7yf88cwzRRzZOCWCKAZcsYIsfnEMSeHlTpYEuE9i810G+Gvt69bToY0q+mRTQybO4/aSvFeds0deor41rG6hsork1z+yV3IrHYQueIFvv6DuZztQeoDh39MZcOAYiWRV6sWAUjbnkY6UiRHKlJCWZrAaka0KsFLbFZMVdKyC9Bqrl6C3u2WS2s2LO5g7NJ2mm7vMx5xe/Hw==",
+  "source": {
+    "booklet": "M202501S_IB",
+    "date": "2025-01-01"
+  }
+}

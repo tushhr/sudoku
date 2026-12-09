@@ -1,0 +1,29 @@
+{
+  "slug": "pointing-evens-sudoku-9x9",
+  "name": "Pointing Evens Sudoku 9x9",
+  "variant": "Pointing Evens Sudoku",
+  "size": "9x9",
+  "variant_key": "pointingevens",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Digits outside the grid indicate the number of even digits in the direction of the arrow.",
+  "tags": [
+    "direction",
+    "outside",
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/ix2-nac-kpt",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZtb9s2EP7uX0EQ6DeiEPVmSd/SvAwD0ixbMhSFYASKzdhCZdGT5NZ1kP723h3pmLK11hswYJBNnR49ujfekWzXM/1pLaTEX5AIT4Akwiimv5Q+/T173ZddpTJ2q8u6K+s5u/ys6pbdkQ6WblJ2uSmWq0qJs3W30E3Grt//KsRtVUwVK9isnJcde2r0kknWaZYyUKOZKqYLppar7iubqqoCkHULxeZNOWOtBrnoDMd8X6xWqmhapjbFtKu+Ml2DcviGKI3+8sY/Z1NdrZc1K+oZCzYB0+uuKms1Y49685a98S/gd4HKWnzVljO1t1jWs3JadAap18tH1TD9xBREahxodw7OykZNu1LX+B6BogHzb8VvV1fiqahaNcoxl3BNRjmXXHAf/pJPvnGTdf6N4HQyet7+kT1vH7J88iK2f+7FZC/eZc8w3mTPPAh4lvMzLkLBYz4RPBgjAJokqPcISRAJHST0EAlcRCLybq8mTB01CETEGDtA5ChBIPYP7cTkHAS6o4xJSeQAZCbeAwkpcewmZCbZA+mRmTQ+MJNSxM430qOsWAp9JOHW91/K8CBEKY+SKX0yZs0bhKw5MciAXLRhms8CCtTxUYYuySAUauogESXQRWLKoOv1cdplTMbcQMakyP1sTMbcOBIK360KmbjBWohS4r1CUIeSqvHjrhrHglPxP9xB13dA3FVlvls5zIW4IapyvtgRMZmnEKmGTyJixoZ8osQ5GiSOQxqo4k4hmjI7iUmVBUxi7K5BJhXTScxdQD9n0lRbP1/Zw0ysgNOYTuw/YEKlXFG9+DTew4ImtgGNFzR6NEY0XhPnEirLjz3hY836sHKOI+GnMP8op54IPIPDXQS+weEugsDiAeCRxSPAY4vHgCcWTwBPrf44AFtQiGQrAVtQ1mQrAFsGhzvYMjjcwZbFYdsMsG3JFuCxxWPAE4sngOMaRXp80GlxD/XD1JAc9uPyYCJIjkGGVJM87vvjQd+TnIoAlzeUJcQloQVQDoEfWn4IfFzkSQa+mx9c60mGU0AERUUy+OnGFVk/I/ATtwKSMc/oJ0zaB5q6cxpDGmOa0jHuYKNRDvbthvh6jf9fCG7U9jRzo5tlUcGGbZ/PdVOrxnlWddcoDns3b3X10K6bJzjl8Ix2fkGYOT30oErrFR5FemA5r3WjBl8hqGbzIf6jbmYH2r8UVdUD2r/WBTjpQtOymVZ9qGvK3jO1bw9ZFt2iBzwWHZwE20W56muCpPQd6Iq+i8Wn4sDach/zy4hv+IhP9XLFR3kAq0mIZ6M0256J7S9mW94dosT2dzgcvc+2N3g2yjktSbB6EMkH8XIvfqD3KJ3bvR1WKThL0RYegvgRxMPNYnub5dt7wdHUO1KAIl/qz+CucQWfwdlHCCjnTkrMG3vIsxZxFTwjj3cvBvwO9n6jaPxG6dBvGxj6bSb04fo/cDqdvJgp8f7RCdU9H/y7tf+ni8nGtp1uBjsP4IHmA3SwySx+1GeAH3UUGjxuKkAH+grQw9YC6Li7ADxqMMD+psdQ62GboVeHnYamjpoNTbn9lk9GJH0H",
+  "answer_key": {
+    "A": {
+      "column": 1,
+      "digits": "524167398"
+    },
+    "B": {
+      "column": 9,
+      "digits": "657941832"
+    }
+  },
+  "source": {
+    "booklet": "SM_202402_IB",
+    "date": "2024-03-08"
+  }
+}

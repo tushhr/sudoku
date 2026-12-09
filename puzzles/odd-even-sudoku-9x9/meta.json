@@ -1,0 +1,27 @@
+{
+  "slug": "odd-even-sudoku-9x9",
+  "name": "Odd Even Sudoku 9x9",
+  "variant": "Odd Even Sudoku",
+  "size": "9x9",
+  "variant_key": "oddeven",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Cells with shaded squares contain even digits. Cells with shaded circles contain odd digits.",
+  "tags": [
+    "parity"
+  ],
+  "short_link": "https://logicmastersindia.com/s/4at-05t-k5q",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZbb9tGE33Xr1gskLdFwF1eRPLNceyigHP5ahdBIAgGLdEWEYpUSSpWZDi/PWeG64i3D0GLPhSSqOHRzJkbZ0f1fl1+2SvtqEh5vnKUxsuLfNw4KnAD/jiMO+oma/I0Fh/Wa3HxNS3ENRuL6BCJ9JBsd3mqzvbNpqxicfXud6U+5skqFYlYZw9ZI+6rciu0aEoRiazAV5qsNiLd7ppvYpXmOUDRbFLxUGVrUZeQk6bVae2T3S5NqppcrZr8mygLkMOGVary8ZU5F6sy328LkRRr4R5cUe6bPCvStbgrD6/FK/MW73O4qsVj1mxEvUnW+LH+a59UaQ3jokmIkHJjn/VrMVZfZdUq76iXKIfVBr36cHmp7pO8TmcLW7flbCG1VNLgo+Xyu2yLLr8zHC1nT8c/4qfjbbxYPqvjnycxPInX8ROu7+Mn6ToyXsgzqTwlA7lU0vUICCRcET0AnwBQ/wQCAvwT4M0HGr4eaATsxesAzIEUXoC5O9CYM2mHI2TSeQcYuo1Yo0MaceidXLQzVNEO67hdJBp41pqj7eoYMwhXu8Pw9Khw2mOrN6dia2/E3BYz7CJhjxmN09y+zy/t85VMKjyyt9cYlgZ61BMycpVsn8bbK4tSaiPUJ5IRGlBCQNsH9CdKSY105/TQjHRDyztAbWR9NJrUjahgY3TSm3YmlbUz6U9rqvMoEW0ms9au5R5ou/TUTsA2wAHM7R83C6285IYavt5gRNXR5etbvjp89fl6xToXaL1xtDIa7TA4C7SvjEFzSTaRMh4CI9lzlfGRKcn+XJk50iN5DtvQ2oawjaxtFClXt7b4Vq6xto4HXygk+wqVoXqQ7Br4wjPMvgJlaNBJDhz4QhXYF2yp6ewrVC71ifgdA1+tLb6VS88y88DWs3F6iJPKxjL56uTlWX4P/J7NBUunFw9NE8vInUaCZcRPg8DxgDO0nCE4Q8sZUsyd+oSWMwQnnTssg7OTlwlfOFF/epy5nsiFjiWDpn3i1p3z1eNrwC2d05k8my1cWpb9V/DfQmj1XO+re+xhLB+7r9+X1TbJT/fnZVWkVec+LZoqldhLsi7z29rax7zVMCPAiv32DiZdKC/LHS3bHpg9FGWVTv5EYLp+mNK/K6v1gP0xyfMe0E5qD2pPgB7UVFnvnge5h2yTZtMD7pIG/3LqTbbrM6Eo/QCapB9i8iUZeNuecn6eyYOcyVW53cnZAs8wWhXS5o/i45k6/tbunZe/COr4P6z+d/HLPwXa/wvJhxLOE1Y1EC9O4if+naRzu8IcyO/bZepB/AxxuHOOH+PF8UZJcviGCUiU2/Irwm4DonsEfYfEFrJTmvYXG571SOfi2a/idk9xk9jGTdIwbpsYxd072v/doKPlc9sa52/9C+uu9H+2DX55vBzs+JXV5AQCnhhCoJPDZvHRvAEfTRY5HA8X0In5AjocMUDjKQM4GjRg/2fWiHU4bhTVcOLI1WjoyFV37hbLGUs/AA==",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "729615384"
+    },
+    "B": {
+      "row": 9,
+      "digits": "514387962"
+    }
+  },
+  "source": {
+    "booklet": "SM_202603_IB",
+    "date": "2026-03-27"
+  }
+}

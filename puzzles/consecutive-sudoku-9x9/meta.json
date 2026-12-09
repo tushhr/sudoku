@@ -1,0 +1,29 @@
+{
+  "slug": "consecutive-sudoku-9x9",
+  "name": "Consecutive Sudoku 9x9",
+  "variant": "Consecutive Sudoku",
+  "size": "9x9",
+  "variant_key": "consecutive",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Adjacent cells marked with a circle (or bar) contain consecutive digits. All possible circles (or bars) are marked.",
+  "tags": [
+    "consecutive",
+    "converse",
+    "neighbour"
+  ],
+  "short_link": "https://logicmastersindia.com/s/nqf-x77-ygh",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVXfb9s2EH73X0EQ6BsRmPpp6c1Nm2FAmnVLhqIQjIC2lViLJHqS3LgO0r+9H49MLNkeig19GGyTp0/347uj79hulvphI+TYfP2JwI5PICf08yYR/cbuc1N0ZZ6yc123+WLTFV9ydk0OWLJN2PutqtZlLqabbqWblF1++FWIj6Va5EyxZXFfdOyu0RWTrNMsYUWNLVeLFcurdfeVLfKyBMi6Vc7um2LJWg1ZdVbH2qv1OldNy/KtWnTlV6ZrOIcNqTT68Y13zha63FQ1U/WS+Vuf6U1XFnW+ZHO9PWNvvHf4Tpd/gVXdUcyWVap5gMJj0a3AdFE0izKHm7pTcI39NVki0Z6xKZiuddsWc6NI+i1TTe48nYnfLi7EnSrbfJRJqul4Nsq45IJ7+Ek++8Zt5fk3gpPZ6Gn3R/q0u02z2bPY/bkXJ3vxOn3CepU+cT/hacbfchEIHvGZ4EFoAJ8jlHEveDg2AKK9AtIAkx7gGSDcAxGZJD0gPvARk8l0H3ZCToO9xoSI9aJIj1R6XqVHOnEPCfwDN9LS7+Ujw8mh55D89BKQNoO+54jq8hod5ZNUxM8vRYwFVw3+ObfX+M92XHgvaYYnXkSBqQhc2TO/vb52OBX3FB6cxqNT+qB1QeQ8Wm9w6GLn0/qO1jGtIa2XpPMeaXheIjxTQQ//rsAXXgiSRg5j4cUIZORYopFRCyNPQuElyN3ISSJ8aW2xC9+zttiFH1hb7MIPna3vIVbkYmE4mIobORojFpKlWAFi4bQo1kT4Y5TT+Bl7iGVtsQvft7bYEcvaYkcsZxthAEWOZ4QcYxcrNrF6eZnjIhncYleHGHXo84kd/xi5x45/DP6xy9dMP+nylchXOs7ScO7VRzqeEjyl9Yl9mJd88YkaSpsLdsgmFxzaJzq6c1oDWiM60th0+WiUBSEN4f4n+n8hZpi5wX+lm0qVGGru+Vw3dd70njFmm5xjvvFWl7ftprnD6OUpTUdBWL2p5jDpQ6XWazO1B2BxX+smP/nKgPny/pT+XDfLA++PqiwHQPv3BtN7ANnOHEBdUwyeaTwMkEp1qwEwVx1uzHZVrIeeUJQhgU4NKaoHdRCt2uf8POJbPuILXa35KPNxwUTm/kjS3VTsfsG86100Yvc7LpAP6ct9Y26RjGMe0gwhVUwkDJJX8RO9N9K5BeUY8hXkCIMf4meIh6Nx9zHNdjeCm4BvyYEReaW/gLQlZJ5BeY60Mt4rjH3j6LmIZhZOf8Tb3/M2ouVtpEPeLjHD2w3cS+vop5JOZs/2YMb/6i7vX0n/7Qb44UjZuubTzcn+A3yiBYGebDWHH3Ub8KO+MgGPWwvoie4CethggI57DOBRmwH7h04zXg+bzbA67DcT6qjlTKh+12WzEUnfAQ==",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "digits": "652817394"
+    },
+    "B": {
+      "column": 9,
+      "digits": "724638519"
+    }
+  },
+  "source": {
+    "booklet": "SM_202304_IB",
+    "date": "2023-03-24"
+  }
+}

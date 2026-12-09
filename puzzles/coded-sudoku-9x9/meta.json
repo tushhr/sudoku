@@ -1,0 +1,17 @@
+{
+  "slug": "coded-sudoku-9x9",
+  "name": "Coded Sudoku 9x9",
+  "variant": "Coded Sudoku",
+  "size": "9x9",
+  "variant_key": "coded",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Some digits have been substituted by letters. All instances of the same letter must be substituted by the same digit and different letters must be substituted by different digits.",
+  "tags": [
+    "alphabet"
+  ],
+  "short_link": "https://logicmastersindia.com/s/uu3-j7a-u0b",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=zVZNj9s2EL37VxQ880BSEvVxSzfZHpomTeMgCITFQrurZI3Iq1SWm0CL5LfnzXBsfdhtURQoCtn0myfqvSGpIb3b37Uf9zrHFWXaaIsrygx/s5g+Rq71pm/q4gf9ZN/ftx2A1i8vL3Xf7etVKZ2uVqWySiuHr1VX31SQV9+Ytrj/OPxWPA7XRXn1VQ9vRpiN8HXxiPZF8ahcrorwJMtpFcVE+JGILRGwOxIREdFIJAkR8Uj45SMpExOXjDUmPTLWyEYiT4nIR8Iav7CxllUmuVq3NLKOhdMpw8oTKxvxJBy9MDUWU5MZQ/Rr0JSgZfu1RAlHbyRKHUUXIcotR08linlCRSX3GUUvQ2RNsBAZaxz3/fkQBhMRsiabdbbB5iBlEw4lP2uD0UHKGQ4lQ+uCEUthtO/4dbjk1nG7xnuih4jbp9wabhNun3OfZ5gjm3ltc0yfg2qea0dJAeNXO5p6wi7RLoI/YVSAS7BIhBOrnUcihH2sXYqFIZym2uUYK+EcdWKwzKSfQd+IvoG+FX0LfSf6Dvr0xhKOoZ+IfgJ9L/oe+jSXhFGDLg/6+IUXppx1KH/hXQQsOg4603G5Q38PLPoO+tN8qMYYI/9IfCP4RpKnp3mQcXn4evH18J3OjxdfD18vvh6+03HRsjOGrxdfD9+UfLFob3npLriNufW8pCltDKtViXxpf5peyf+LwQaIPU7t2uZ6t+/eV7e1Kt5Xza7WzD3stzd1N6Oatv3UbB7m/TYfHtquPnuLyPruw7n+N213t1D/XDXNjNj9vq+6+cO3m+62mVN9t5nFVde1n2fMturvZ8RN1eN82N1vPs2V6od+nkBfzVOsPlYLt+045q8r9UXxt4zodOITJC+GV3r4Keylh7NGD69whPxSHI4cOkdKxVsKtoRwJDjgZxP8lnsQupCN2QC/kB6A7wDD9Fw/D8yvRTmstSK/H/lpgmrb/oGMQz4U37bbG4ypVJNZCXcku6Md3vEnf5k3ukWStsCQNaFl1sA0mP8g67Au5h8d5+Hk+jc7+t9uEV+k9trubPmBPlQg/W05kmcLTfiTWgN/UlXkd1pYYM/UFthleYE6rTCQJ0UG7k/qjFSXpUZZLauNrE4KjqymNVderb4D&a=LZHJFcNACEN7yZnDDNtSS176byO2xEkPI74Y/P1+7jnSH3n0SkBr6956ZF69Rwp65UJVDOqi0GGth35VSaiJQ9enSa5t34xc274FOZbcw2r9TY4f5CvXM6bZhflhvoxFLukBvYPOPHdWgXFPjDvf7A20D8bDKdwjCr1oMGMAywNKKihJSjaWyEFQ0VK8VhmcRXQFKM03NH9AK3rt7CViuwBrpo/h4zgrUiYxNzzTzLPE7/cH",
+  "source": {
+    "booklet": "Happy_New_Year_2024_Sudoku_Contest_IB_v1.5",
+    "date": "2024-01-01"
+  }
+}

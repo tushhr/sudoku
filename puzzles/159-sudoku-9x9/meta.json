@@ -1,0 +1,27 @@
+{
+  "slug": "159-sudoku-9x9",
+  "name": "159 Sudoku 9x9",
+  "variant": "159 Sudoku",
+  "size": "9x9",
+  "variant_key": "159",
+  "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Digits in column 1 indicate the column in which the digit 1 appears in that row. The same applies to columns 5 and 9, with the digits 5 and 9 respectively.",
+  "tags": [
+    "placement"
+  ],
+  "short_link": "https://logicmastersindia.com/s/tw0-bbr-1g8",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZfb9s2EH/Xpxj4zAeRlERJb2nX9KXr1iVDUQhGICduY1SOMlleCwXpZ+/v7mhIslxsGDBgsM27+4n3V7yj94e79vNBm5i+Lteg+CQm55/NM/7FjMf6ets3m/InfXHo79sOjNa/Xl7qj3Wz30QV7cBvFVXKKK0sfkatvg1X3yqltFlFT8Pv5dNwU1arZz38MbL5yF6VTypJVWm1SgomqRMiUiZS5pl4kbxIuREiUiFSIcZMLKKJj7LYMybIJshWTBobZBdkJ1ZNEuQkyGmwmwY5C3JGdpHQWyREupV6oXSCyNUKqSUEXEyAnIAEVeKaId2YgHQEyG6FzSMAB1zoI+DZqBuBnG3kE4C94L0cgYJVJkZNjPRmfk3MwU+sGHNqxlj2NLXj7AJhX5MUDb3nSvkpgqLP96Tsa+o9m6eJEpvyCeuHY6G9VnXXtV9urnBGezp4oeDp4gHULlnZ8nqNM6gHx+vPvMa8pry+4T2v4MbaQttwEEC1DS8fVFsvBwAUrSOHC1TbQg4UqHZGdEG1s6ILql0iuqDapUHXWfjKgi+0Y4ZaE5/F8IW02FcCX6gU+8q1i1F9shNb+BJdUO2c6ILCl+iCwlfQzdDyWYgzQ44++PLka5KXF/ug4EMdPOowjceH+D1y9yF+j/hDszqaNybka5CvCTEbinlSHxPiNIgzNCvoPC9ztIka0ulkHnXgpsZLe8+v7iWvCa8Zv1JPQyeKqiTlsTf9ZP8vBEMV81Pt2+Zmf+g+1rcbVfLY1Yw9HHbrTTeDmrZ9bLYP833bTw9ttzn7iMDN3adz+9dtd3di/UvdNDNg/+eh7ubKt9vutplDfbedydyPM2RX9/czYF33uHT299vHuaXNQz8PoK/nIdaf6xNvuzHn50h9VZG6bXePKqocbq6C7qeiHN7p4bUM1uMNpod3uKB+KYcrup/kLqNxwJss2Fcj+56fE/cyTOcY/NvAg/0AVgpz80aQ38pquNaK/LxgbWLVrv0LsUocJCPSNbKp1KQe8kSu8ONlQDPt4sfhujFcYiVc4s6ES1n8x+EWq2d5E/E//HMgN+p06P+7Gf63Q+Fr6La2O9twgM/0HNCzvRXwRXsBXzQSOVz2EtAz7QT0tKMALZsK4KKvgP2gtcjqaXdRVKcNRq4WPUaupm2GscXcdw==",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "198465372"
+    },
+    "B": {
+      "column": 7,
+      "digits": "316985742"
+    }
+  },
+  "source": {
+    "booklet": "ISC2024IB",
+    "date": "2024-08-11"
+  }
+}
