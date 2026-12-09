@@ -1,0 +1,21 @@
+{
+  "_about": "Tags a puzzle can use in its meta.json. These are the 16 tags of vopani/sudokuib (Apache-2.0). Reuse one of these; propose a new tag in your PR only when none fits.",
+  "vocabulary": {
+    "alphabet": "Letters/symbols instead of (or as well as) digits",
+    "classic": "Plain classic sudoku",
+    "classiclookalike": "Looks like a classic grid but carries a hidden global constraint",
+    "consecutive": "Digits differing by 1 / runs of consecutive digits",
+    "converse": "Absence of a clue is also information (negative constraint)",
+    "diagonal": "Diagonals of the grid matter",
+    "direction": "Clues point in a direction (arrows, pointers)",
+    "hybrid": "Combines sudoku with another puzzle genre",
+    "irregular": "Non-standard regions or grid shape",
+    "line": "Lines drawn in the grid carry the constraint",
+    "math": "Sums, products, differences or other arithmetic",
+    "neighbour": "Relationship between adjacent cells",
+    "outside": "Clues placed outside the grid",
+    "parity": "Odd/even constraints",
+    "placement": "Clues say where digits are placed",
+    "region": "Extra or special regions"
+  }
+}
