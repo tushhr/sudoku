@@ -186,9 +186,31 @@
       flex: none
     }
 
-    .icon-btn:hover {
+    .icon-btn:hover,
+    .link-btn:hover {
       color: var(--ink);
       border-color: var(--ink)
+    }
+
+    .head-actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex: none
+    }
+
+    .link-btn {
+      display: inline-flex;
+      align-items: center;
+      height: 32px;
+      padding: 0 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--card);
+      color: var(--mute);
+      font-size: 13px;
+      text-decoration: none;
+      white-space: nowrap
     }
 
     .icon-btn.sm {
@@ -623,6 +645,10 @@
         height: 40px
       }
 
+      .link-btn {
+        height: 40px
+      }
+
       .icon-btn.sm {
         width: 34px;
         height: 34px
@@ -720,9 +746,13 @@
         <h1>Sudoku variant examples</h1>
         <div class="sub">rules, puzzle &amp; solution images</div>
       </div>
-      <button class="icon-btn" id="theme" title="Toggle dark mode" aria-label="Toggle dark mode"><svg class="i">
-          <use href="#i-moon" />
-        </svg></button>
+      <div class="head-actions">
+        <a class="link-btn" href="https://tushhr.github.io/puzzle">Puzzle
+          variants →</a>
+        <button class="icon-btn" id="theme" title="Toggle dark mode" aria-label="Toggle dark mode"><svg class="i">
+            <use href="#i-moon" />
+          </svg></button>
+      </div>
     </div>
     <div class="bar">
       <input class="search" id="q" type="search" placeholder="Search variants or rules…" autocomplete="off">
@@ -738,6 +768,7 @@
     <span>Free to use with credit. Code under the MIT License.</span>
     <nav aria-label="Project">
       <a href="#credits" id="open-about">Credits and license</a>
+      <a href="https://tushhr.github.io/puzzle">Puzzle variants</a>
       <a href="https://github.com/tushhr/sudoku/blob/main/CONTRIBUTING.md">Add a variant</a>
       <a href="https://github.com/tushhr/sudoku">GitHub</a>
     </nav>

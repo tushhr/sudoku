@@ -6,7 +6,8 @@ and the puzzle and solution as images.
 Useful when you're writing an instruction booklet, teaching a new variant, or just want to see what
 "Rossini" or "X-Sums" actually looks like.
 
-**[Browse the examples →](https://tushhr.github.io/sudoku)**
+**[Browse the examples →](https://tushhr.github.io/sudoku)** · Looking for other logic puzzles?
+They have their own page: **[tushhr.github.io/puzzle](https://tushhr.github.io/puzzle)**
 
 ## What you'll find
 
