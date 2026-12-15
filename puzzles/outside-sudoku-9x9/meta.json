@@ -5,14 +5,21 @@
   "size": "9x9",
   "variant_key": "outside",
   "rules": "Place a digit from 1 to 9 into each empty cell in the grid so that each digit appears exactly once in each row, column and 3x3 outlined box. Each digit outside the grid appears within the first box in the corresponding direction.",
-  "tags": [
-    "outside",
-    "placement"
-  ],
-  "short_link": "https://logicmastersindia.com/s/3fs-e6d-t61",
-  "penpa_link": "https://swaroopg92.github.io/penpa-edit/?m=solve&p=7VbPb9s6DL7nr3jQWQdLlvzr1te1u3TduvWhKIygcFK3DerEnWOvhYP2by9J2SttpxgesAHv8JBYIT9R5EcqlLX93mRVLpXFrx9JTyr4BF5Ej4pAh6f/nK/qIk/+kgdNfVdWIEj5+fhY3mTFNp+lndV8lgpfSKHpmb+IbXNd3jfiJRVKSAXzu/ZrsmuvknT+LNt/3sToTfyW7GA8TXbCBCJJ0ZmSsH4uRaARMAzwEUDfPWARCBgQIgCkeiBSCMQMIKfcwiAQMYB4hAwgp5YB0YhHFI+WxGTBqMdkwZgqjxBGRKkxeaXIDeOm9Nix0hPPhvwwesrQKpaBMrSKe7aUNl8VEML5hLQBA4Sqx/mEtCes4ioa75JyJebRY/LMbeLxvmiPEJaF9saxtKL95jaKNpztjVYUi68yZMP+etpMbCx5ZpnqgBBWDe3+sTx6SDasqjqc8HFV5bFcVbnncNwcOhzvsg5plweeaZf5qpgqxrOIyQ+rs6+GlYf2VNSklzQe06ixYY2Sxnoi0VLArww0JAtyoPRPGW1Ad3IcSetBOJCttdIGEIhsDNgAMZJDkCERlANPmgBSgINJmDCWBhsPFesH0hpYQYoKpdVQH1JCI20EBSUl9uF0g+DkwAAr3HqnwAzm6RQLSufAmAAUIOkUOB5Vz8DEkBakG3lQgHM4vmTr0/iBRo9GS+MJFemIxgsaD2k0NAZkE+IBOJulxh3F733gwP5/9r89Cy9CeNeJbVlcbZvqJlvmIqFXpSRs06wXeSWSumo6pCjLh2K1GZqtbjdlle+dQjC/vt1nvyira3TOJh6zohgA7t0/gJaralkMobpaDfSsqsrHAbLO6rsBsMhquCds71YPQ0/5ph4SqLMhxew+G0Vbv+X8PBNPgp7Uh/IavEfESXsm24/uVOxvHLI9g4vEp6S/eOBtIhVwblEH0uGoQTxyqyIP5AsyQPSwOz0RPe1kEC9BdMW5OnHIlyRtz6XAcH/TahTFuvwBfGkZ6ctyvYCMUsFq4mY6cn0I6P+DX7H2O9ad6EijtIc05vKnSXvzZ7cp3r+60r335viNx+dT13dltbf1AO67b4jubbMOn3Qa4JOewoDTtgJ0T2cBOm4ugKb9BeCkxQB7p8vQ67jRkNW41zDUpN0wFO+4dD57BQ==&a=RZJRqkQhDEP3Mt9+aGqrrmV4+9/G1B7hwYVAjSdq7vf71/6/z+i9zU9LHW2UqkWptV06m5d6O6XRVLqale62ro6DX525Bvsk/DL4mvj1eArytci1zdwO+2bHPwfrU/inkTPf+abDn8E5fLHPN+t+WI8OPwa+ePcNgxuT3HD4K54u9q2Nbx34u+Pf775bcLfB3ZPc4/hOMD8L33m8cypH2cf1K/u4fGUfl6vs4+ZrcF8NZ33Em9OHxi6+so+bp+yjeNnHzVP2cfNk9CGbzI37ygK+8X7KPvAfuNlH5WUfxXfeT877yXk/OX3I3/myj8rJPion+yh+9uGf+zP+/QA=",
+  "tags": ["outside", "placement"],
+  "short_link": "http://logicmastersindia.com/s/3ed-blb-tki",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=zVZvb9s4D3+fTyEI2DthsGTL/951XXs4oOu2aw/DEASFm7iNMcfK4zjXLEX32UdSTiPLOQx3wAMcksjMzxT5I2nS2mwX5ttWSI3fKBCBkPCJQcKfTO3P4oG4rbq6zNnHbbepFiW7oc0s22XsYles1nUpzrbd0rQ5u/rwuxCf6mJesoItqseqYw+tWTHJOsMyVjVwKYv5kpWrdfedzcu6BpB1y5I9ttWCbQzIRWd17P5ivS6LdsPKXTHv6u/MNGAc9pBKa57eqHM2N/V21bCiWbBwFzKz7eqqKRfs3uzesjfqPXwvUL3Zru7LFu9TIK9uV9vNwRF7qrplT+mhagEHIweOc9O25WZtmkXVPAK/tpx3lWneio+Xl+KhqDflZBoK+swmUy654Ap+ks9+cJty/oPgbDZ53v+RP+/v8unsRez/PIrpUbzJn2G9zp95FPJ8ykMO5UBrgscKgcgBSCN1gAgB8PUKaF8j9jUSBGIHSBHQRyAJPBup9DRSIpY5ABGDNLwCRMzVIGJOcCkRSxzAJ5YSsXdcRECSgMwzmhFwdtSQASFOuFJSNI5jKcmRE46U5MmJWIbEziEjQ9rl8JURIU55ZOSnUtr0u95t/t1dCeXK9ZX4VZQ2fa7lUf5kRlVxiiAz/4mSGflyvKuAEMeXCsiXk2YlyY6TVRX5j6ayT6/DUEV+XEr7tVCaHi3XTkyI68u2gROXSkjHtZyMdfxeUaM8q1GeVeLXSyV+3VVCVXYZJvTUud4zitTdlRFn17Ktl5tnW6/BLr+PVEac3YxlxNmNIiPOg13E2fEeSrL8Wi+YQZIm0VeYRNR5ieBFC7P37gamfgd6h4bToxuw7ZI2K1pvYbKJfUjre1oDWjWtV6RzgQMvikSEM00JDlcR4VxBOVVCB5AvkOEqtIJsoqwCoUOggHKYCa2BJ8o6FRrrhHKSCI0ZQTmLRSwhX2gzSsCXxeEKvno81eALckG+IvBl+cBVaHzKUY6ADz6XKMfAJ+35wOtTY0rIVwa+LJ8oS0XU43AF+71+APpuXEFvP8B4e78B+HX5YDeSjDz7uIIY5D5eDbjucQ24PuCQBzc/uuepgU/c84mBjxsXdhrJGG/PB+qi8TWjoGhfqHTntEa0xlTSBF9lk8lUQoB4xhh8RsB/AsJXd3/GuTbtqqjhFd7/PzdtU7bO/7Lp2pLD25xvTH232bYPcPbhOZ0FBGH2zDGAamPWeEAZgNVjY9ry5C0Ey8XjKf170y48609FXQ+Azf+2BZB0oXnVzush1LXV4D/18QBZFd1yANwXHRwMN8tqPbQESRkS6IohxeJb4XlbHWN+mfAdn/C5Wa35ZKqEiuEwiuelLN9/Fvvf7IA9HKzE/jMcmD7kh/MVnpqmnEYSjBNSVSBeHMUvdB+l835WByBf2/mvQfwKoj/e9p/y6f5WcHT4jgygyFfmL6BtCeF/IH0PgU25kxp7p6fXe8SxePYr3uGRN4qWN0o+7z4w5G0Le3f1fyCdzV5saYJ/dHZ13x7/7mXwy+my69vPtCc7EOATTQjoyWbr8VG/AT7qLHQ4bi5AT/QXoH6LATTuMgBHjQbY3/QaWvXbDVn5HYeuRk2Hrty+m84mJP0E",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "digits": "492856371"
+    },
+    "B": {
+      "col": 8,
+      "digits": "724358961"
+    }
+  },
   "source": {
-    "booklet": "M202501S_IB",
-    "date": "2025-01-01"
+    "booklet": "N202612S_IBv2",
+    "date": "2026-12-15"
   }
 }
