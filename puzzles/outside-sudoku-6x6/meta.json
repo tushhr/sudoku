@@ -1,0 +1,25 @@
+{
+  "slug": "outside-sudoku-6x6",
+  "name": "Outside Sudoku 6x6",
+  "variant": "Outside Sudoku",
+  "size": "6x6",
+  "variant_key": "outside",
+  "rules": "Place a digit from 1 to 6 into each empty cell in the grid so that each digit appears exactly once in each row, column and 2x3 outlined box. Each digit outside the grid appears within the first box in the corresponding direction.",
+  "tags": ["outside", "placement"],
+  "short_link": "http://logicmastersindia.com/s/mz7-7wd-prw",
+  "penpa_link": "https://logicmastersindia.com/penpa-edit/?m=solve&p=tVXxb5s4GP09f4Vlab9ZEzYJAX7ruvZ0Utftrj1NUxRVDnETNMA5A9eMqvvb930fpAGS03STTiTO42G/79nmOWW9tl9rEcI1nQlPSLim3oy+yovo6xHvifu0ykzMPtZVma4Nu6OhLNgH7Gqv811mxEVdba2L2c2H34X4lOnEMM3W6Sat2KOzOZOssixgaQE/RidbZvJd9Y0lJsuAZNXWsI1L16y0gHXV9mnH693OaFcys9dJlX1jtgBxGENdnH16oy5ZYrM6L5gu1kztfWbrKksLs2Yru3/L3qj38LnC7kWdr4zD5zSR17J5XR4Ksae02naWHlMHPIgcPCbWOVPubLFOiw34cyapUlu8FR+vr8WjzkozWeBCwrWcLLjkgiv4Sr78ztsF59+JjpaT5+bP+Ll5iBfLF9H8dYThEd7Fz9Dexs9czXlMAyWpgWyIBIi/EhES/pHwPSSmPUIi8Y6LqeABEQqJoNeDRHtVprOR6IxEL44aMzLWqxKQaG9IQMZmR2I+HVkPyVjPRxiMfET+SDQipz1R6ZHVnqqUJNvvI0mmpysleekJS0k6gz7k5lUZdkTSvnyBfaE1nQuuHbyJD3eQgQr6HRZqdvIAhl3TYEXtPeyzaHxq31PrUTuj9ob6XEEZOfeFDMGZAgvhTMgIlh1xNMegEqbQKvCDWEmhfJgtYt8XCjeS+k9h7AGjDsyNcDDQlLi+hEPArT78Qi2YFmrKUCjZ1ZVYt+OVN/Sg4G0grAB3fhT4UbDuCib3maZ4Se2U2oCmPscATCYLP2rTRBf4+lWMaeyOrVvrcp1BKrv7S+sK43r3pqic4RBQXtrsoazdIxxnPKZ4C+LaY2RAZdbu8MwZkOmmsM6cfYSkWW/O9V9Ztx6pP+ksGxDl37UGk30qSV2SDanKpYN7ehkHTK6r7YBY6QrO+nKb7oZKsChDA5UeWtRf9ahafpzzy4Tv+YQnNt/xyQLeBXjdQjwCo7i5EM1vbeIOZ6Vo/oAz8EN8ODLxIFxwyhVkgroqgFdH+JmeI7rswusBvm1PlSnALwDHGW0+xYvmXnAs+I4EEPLc/gO2W0N4D6ZXMLEF7y1N+6Sz11XEbF/8zLd/9I2w9Y1o7LubGPpuN/bh5n8wHS1f2q3x/tPfUf8I/LUT7afR33fxs+5sAoE+E0Jgz4at40/yBvxJsrDgabiAPZMvYMcRA+o0ZUCeBA24f8kaqo7jhq7GicNSJ6HDUv3cLZYTQj8A",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "digits": "623451"
+    },
+    "B": {
+      "col": 5,
+      "digits": "352641"
+    }
+  },
+  "source": {
+    "booklet": "N202612S_IBv2",
+    "date": "2026-12-15"
+  }
+}
